@@ -1,0 +1,7051 @@
+{
+  "dim": "heart_rate_bpm",
+  "name": "Circadian heart rate \u2014 Subject 16272",
+  "notes": "Healthy adult, 24h ambulatory ECG.",
+  "unit": "beats per minute (bpm)",
+  "cadence": "per-minute average",
+  "sampling_hz": 128,
+  "duration_hours": 23.443,
+  "rows": [
+    {
+      "minute": 0,
+      "hour_of_day": 0.0,
+      "heart_rate_bpm": 64.6
+    },
+    {
+      "minute": 1,
+      "hour_of_day": 0.017,
+      "heart_rate_bpm": 63.7
+    },
+    {
+      "minute": 2,
+      "hour_of_day": 0.033,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 3,
+      "hour_of_day": 0.05,
+      "heart_rate_bpm": 60.3
+    },
+    {
+      "minute": 4,
+      "hour_of_day": 0.067,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 5,
+      "hour_of_day": 0.083,
+      "heart_rate_bpm": 62.4
+    },
+    {
+      "minute": 6,
+      "hour_of_day": 0.1,
+      "heart_rate_bpm": 63.6
+    },
+    {
+      "minute": 7,
+      "hour_of_day": 0.117,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 8,
+      "hour_of_day": 0.133,
+      "heart_rate_bpm": 63.3
+    },
+    {
+      "minute": 9,
+      "hour_of_day": 0.15,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 10,
+      "hour_of_day": 0.167,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 11,
+      "hour_of_day": 0.183,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 12,
+      "hour_of_day": 0.2,
+      "heart_rate_bpm": 58.3
+    },
+    {
+      "minute": 13,
+      "hour_of_day": 0.217,
+      "heart_rate_bpm": 59.3
+    },
+    {
+      "minute": 14,
+      "hour_of_day": 0.233,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 15,
+      "hour_of_day": 0.25,
+      "heart_rate_bpm": 60.0
+    },
+    {
+      "minute": 16,
+      "hour_of_day": 0.267,
+      "heart_rate_bpm": 58.2
+    },
+    {
+      "minute": 17,
+      "hour_of_day": 0.283,
+      "heart_rate_bpm": 56.6
+    },
+    {
+      "minute": 18,
+      "hour_of_day": 0.3,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 19,
+      "hour_of_day": 0.317,
+      "heart_rate_bpm": 56.3
+    },
+    {
+      "minute": 20,
+      "hour_of_day": 0.333,
+      "heart_rate_bpm": 56.8
+    },
+    {
+      "minute": 21,
+      "hour_of_day": 0.35,
+      "heart_rate_bpm": 56.2
+    },
+    {
+      "minute": 22,
+      "hour_of_day": 0.367,
+      "heart_rate_bpm": 55.5
+    },
+    {
+      "minute": 23,
+      "hour_of_day": 0.383,
+      "heart_rate_bpm": 58.4
+    },
+    {
+      "minute": 24,
+      "hour_of_day": 0.4,
+      "heart_rate_bpm": 57.7
+    },
+    {
+      "minute": 25,
+      "hour_of_day": 0.417,
+      "heart_rate_bpm": 57.0
+    },
+    {
+      "minute": 26,
+      "hour_of_day": 0.433,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 27,
+      "hour_of_day": 0.45,
+      "heart_rate_bpm": 55.9
+    },
+    {
+      "minute": 28,
+      "hour_of_day": 0.467,
+      "heart_rate_bpm": 55.8
+    },
+    {
+      "minute": 29,
+      "hour_of_day": 0.483,
+      "heart_rate_bpm": 55.4
+    },
+    {
+      "minute": 30,
+      "hour_of_day": 0.5,
+      "heart_rate_bpm": 54.8
+    },
+    {
+      "minute": 31,
+      "hour_of_day": 0.517,
+      "heart_rate_bpm": 55.0
+    },
+    {
+      "minute": 32,
+      "hour_of_day": 0.533,
+      "heart_rate_bpm": 55.1
+    },
+    {
+      "minute": 33,
+      "hour_of_day": 0.55,
+      "heart_rate_bpm": 55.0
+    },
+    {
+      "minute": 34,
+      "hour_of_day": 0.567,
+      "heart_rate_bpm": 54.9
+    },
+    {
+      "minute": 35,
+      "hour_of_day": 0.583,
+      "heart_rate_bpm": 55.0
+    },
+    {
+      "minute": 36,
+      "hour_of_day": 0.6,
+      "heart_rate_bpm": 54.9
+    },
+    {
+      "minute": 37,
+      "hour_of_day": 0.617,
+      "heart_rate_bpm": 55.1
+    },
+    {
+      "minute": 38,
+      "hour_of_day": 0.633,
+      "heart_rate_bpm": 55.0
+    },
+    {
+      "minute": 39,
+      "hour_of_day": 0.65,
+      "heart_rate_bpm": 54.8
+    },
+    {
+      "minute": 40,
+      "hour_of_day": 0.667,
+      "heart_rate_bpm": 54.8
+    },
+    {
+      "minute": 41,
+      "hour_of_day": 0.683,
+      "heart_rate_bpm": 55.2
+    },
+    {
+      "minute": 42,
+      "hour_of_day": 0.7,
+      "heart_rate_bpm": 55.4
+    },
+    {
+      "minute": 43,
+      "hour_of_day": 0.717,
+      "heart_rate_bpm": 55.3
+    },
+    {
+      "minute": 44,
+      "hour_of_day": 0.733,
+      "heart_rate_bpm": 55.1
+    },
+    {
+      "minute": 45,
+      "hour_of_day": 0.75,
+      "heart_rate_bpm": 55.5
+    },
+    {
+      "minute": 46,
+      "hour_of_day": 0.767,
+      "heart_rate_bpm": 55.6
+    },
+    {
+      "minute": 47,
+      "hour_of_day": 0.783,
+      "heart_rate_bpm": 56.0
+    },
+    {
+      "minute": 48,
+      "hour_of_day": 0.8,
+      "heart_rate_bpm": 56.3
+    },
+    {
+      "minute": 49,
+      "hour_of_day": 0.817,
+      "heart_rate_bpm": 56.4
+    },
+    {
+      "minute": 50,
+      "hour_of_day": 0.833,
+      "heart_rate_bpm": 56.4
+    },
+    {
+      "minute": 51,
+      "hour_of_day": 0.85,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 52,
+      "hour_of_day": 0.867,
+      "heart_rate_bpm": 56.3
+    },
+    {
+      "minute": 53,
+      "hour_of_day": 0.883,
+      "heart_rate_bpm": 56.3
+    },
+    {
+      "minute": 54,
+      "hour_of_day": 0.9,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 55,
+      "hour_of_day": 0.917,
+      "heart_rate_bpm": 57.1
+    },
+    {
+      "minute": 56,
+      "hour_of_day": 0.933,
+      "heart_rate_bpm": 57.2
+    },
+    {
+      "minute": 57,
+      "hour_of_day": 0.95,
+      "heart_rate_bpm": 57.3
+    },
+    {
+      "minute": 58,
+      "hour_of_day": 0.967,
+      "heart_rate_bpm": 57.4
+    },
+    {
+      "minute": 59,
+      "hour_of_day": 0.983,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 60,
+      "hour_of_day": 1.0,
+      "heart_rate_bpm": 58.0
+    },
+    {
+      "minute": 61,
+      "hour_of_day": 1.017,
+      "heart_rate_bpm": 58.4
+    },
+    {
+      "minute": 62,
+      "hour_of_day": 1.033,
+      "heart_rate_bpm": 58.6
+    },
+    {
+      "minute": 63,
+      "hour_of_day": 1.05,
+      "heart_rate_bpm": 59.2
+    },
+    {
+      "minute": 64,
+      "hour_of_day": 1.067,
+      "heart_rate_bpm": 59.7
+    },
+    {
+      "minute": 65,
+      "hour_of_day": 1.083,
+      "heart_rate_bpm": 59.8
+    },
+    {
+      "minute": 66,
+      "hour_of_day": 1.1,
+      "heart_rate_bpm": 59.7
+    },
+    {
+      "minute": 67,
+      "hour_of_day": 1.117,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 68,
+      "hour_of_day": 1.133,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 69,
+      "hour_of_day": 1.15,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 70,
+      "hour_of_day": 1.167,
+      "heart_rate_bpm": 59.4
+    },
+    {
+      "minute": 71,
+      "hour_of_day": 1.183,
+      "heart_rate_bpm": 59.0
+    },
+    {
+      "minute": 72,
+      "hour_of_day": 1.2,
+      "heart_rate_bpm": 58.7
+    },
+    {
+      "minute": 73,
+      "hour_of_day": 1.217,
+      "heart_rate_bpm": 59.3
+    },
+    {
+      "minute": 74,
+      "hour_of_day": 1.233,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 75,
+      "hour_of_day": 1.25,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 76,
+      "hour_of_day": 1.267,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 77,
+      "hour_of_day": 1.283,
+      "heart_rate_bpm": 60.8
+    },
+    {
+      "minute": 78,
+      "hour_of_day": 1.3,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 79,
+      "hour_of_day": 1.317,
+      "heart_rate_bpm": 60.9
+    },
+    {
+      "minute": 80,
+      "hour_of_day": 1.333,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 81,
+      "hour_of_day": 1.35,
+      "heart_rate_bpm": 60.8
+    },
+    {
+      "minute": 82,
+      "hour_of_day": 1.367,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 83,
+      "hour_of_day": 1.383,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 84,
+      "hour_of_day": 1.4,
+      "heart_rate_bpm": 60.8
+    },
+    {
+      "minute": 85,
+      "hour_of_day": 1.417,
+      "heart_rate_bpm": 58.8
+    },
+    {
+      "minute": 86,
+      "hour_of_day": 1.433,
+      "heart_rate_bpm": 58.4
+    },
+    {
+      "minute": 87,
+      "hour_of_day": 1.45,
+      "heart_rate_bpm": 59.1
+    },
+    {
+      "minute": 88,
+      "hour_of_day": 1.467,
+      "heart_rate_bpm": 60.0
+    },
+    {
+      "minute": 89,
+      "hour_of_day": 1.483,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 90,
+      "hour_of_day": 1.5,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 91,
+      "hour_of_day": 1.517,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 92,
+      "hour_of_day": 1.533,
+      "heart_rate_bpm": 62.4
+    },
+    {
+      "minute": 93,
+      "hour_of_day": 1.55,
+      "heart_rate_bpm": 62.6
+    },
+    {
+      "minute": 94,
+      "hour_of_day": 1.567,
+      "heart_rate_bpm": 62.8
+    },
+    {
+      "minute": 95,
+      "hour_of_day": 1.583,
+      "heart_rate_bpm": 63.0
+    },
+    {
+      "minute": 96,
+      "hour_of_day": 1.6,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 97,
+      "hour_of_day": 1.617,
+      "heart_rate_bpm": 63.0
+    },
+    {
+      "minute": 98,
+      "hour_of_day": 1.633,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 99,
+      "hour_of_day": 1.65,
+      "heart_rate_bpm": 62.3
+    },
+    {
+      "minute": 100,
+      "hour_of_day": 1.667,
+      "heart_rate_bpm": 63.0
+    },
+    {
+      "minute": 101,
+      "hour_of_day": 1.683,
+      "heart_rate_bpm": 62.9
+    },
+    {
+      "minute": 102,
+      "hour_of_day": 1.7,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 103,
+      "hour_of_day": 1.717,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 104,
+      "hour_of_day": 1.733,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 105,
+      "hour_of_day": 1.75,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 106,
+      "hour_of_day": 1.767,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 107,
+      "hour_of_day": 1.783,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 108,
+      "hour_of_day": 1.8,
+      "heart_rate_bpm": 62.0
+    },
+    {
+      "minute": 109,
+      "hour_of_day": 1.817,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 110,
+      "hour_of_day": 1.833,
+      "heart_rate_bpm": 62.3
+    },
+    {
+      "minute": 111,
+      "hour_of_day": 1.85,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 112,
+      "hour_of_day": 1.867,
+      "heart_rate_bpm": 60.9
+    },
+    {
+      "minute": 113,
+      "hour_of_day": 1.883,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 114,
+      "hour_of_day": 1.9,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 115,
+      "hour_of_day": 1.917,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 116,
+      "hour_of_day": 1.933,
+      "heart_rate_bpm": 60.3
+    },
+    {
+      "minute": 117,
+      "hour_of_day": 1.95,
+      "heart_rate_bpm": 60.1
+    },
+    {
+      "minute": 118,
+      "hour_of_day": 1.967,
+      "heart_rate_bpm": 60.0
+    },
+    {
+      "minute": 119,
+      "hour_of_day": 1.983,
+      "heart_rate_bpm": 60.3
+    },
+    {
+      "minute": 120,
+      "hour_of_day": 2.0,
+      "heart_rate_bpm": 59.8
+    },
+    {
+      "minute": 121,
+      "hour_of_day": 2.017,
+      "heart_rate_bpm": 60.0
+    },
+    {
+      "minute": 122,
+      "hour_of_day": 2.033,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 123,
+      "hour_of_day": 2.05,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 124,
+      "hour_of_day": 2.067,
+      "heart_rate_bpm": 62.2
+    },
+    {
+      "minute": 125,
+      "hour_of_day": 2.083,
+      "heart_rate_bpm": 62.6
+    },
+    {
+      "minute": 126,
+      "hour_of_day": 2.1,
+      "heart_rate_bpm": 63.1
+    },
+    {
+      "minute": 127,
+      "hour_of_day": 2.117,
+      "heart_rate_bpm": 63.8
+    },
+    {
+      "minute": 128,
+      "hour_of_day": 2.133,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 129,
+      "hour_of_day": 2.15,
+      "heart_rate_bpm": 64.6
+    },
+    {
+      "minute": 130,
+      "hour_of_day": 2.167,
+      "heart_rate_bpm": 64.8
+    },
+    {
+      "minute": 131,
+      "hour_of_day": 2.183,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 132,
+      "hour_of_day": 2.2,
+      "heart_rate_bpm": 65.6
+    },
+    {
+      "minute": 133,
+      "hour_of_day": 2.217,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 134,
+      "hour_of_day": 2.233,
+      "heart_rate_bpm": 66.4
+    },
+    {
+      "minute": 135,
+      "hour_of_day": 2.25,
+      "heart_rate_bpm": 66.8
+    },
+    {
+      "minute": 136,
+      "hour_of_day": 2.267,
+      "heart_rate_bpm": 67.2
+    },
+    {
+      "minute": 137,
+      "hour_of_day": 2.283,
+      "heart_rate_bpm": 67.0
+    },
+    {
+      "minute": 138,
+      "hour_of_day": 2.3,
+      "heart_rate_bpm": 67.3
+    },
+    {
+      "minute": 139,
+      "hour_of_day": 2.317,
+      "heart_rate_bpm": 67.5
+    },
+    {
+      "minute": 140,
+      "hour_of_day": 2.333,
+      "heart_rate_bpm": 67.5
+    },
+    {
+      "minute": 141,
+      "hour_of_day": 2.35,
+      "heart_rate_bpm": 68.0
+    },
+    {
+      "minute": 142,
+      "hour_of_day": 2.367,
+      "heart_rate_bpm": 68.2
+    },
+    {
+      "minute": 143,
+      "hour_of_day": 2.383,
+      "heart_rate_bpm": 69.3
+    },
+    {
+      "minute": 144,
+      "hour_of_day": 2.4,
+      "heart_rate_bpm": 69.7
+    },
+    {
+      "minute": 145,
+      "hour_of_day": 2.417,
+      "heart_rate_bpm": 68.5
+    },
+    {
+      "minute": 146,
+      "hour_of_day": 2.433,
+      "heart_rate_bpm": 68.4
+    },
+    {
+      "minute": 147,
+      "hour_of_day": 2.45,
+      "heart_rate_bpm": 68.5
+    },
+    {
+      "minute": 148,
+      "hour_of_day": 2.467,
+      "heart_rate_bpm": 68.7
+    },
+    {
+      "minute": 149,
+      "hour_of_day": 2.483,
+      "heart_rate_bpm": 68.4
+    },
+    {
+      "minute": 150,
+      "hour_of_day": 2.5,
+      "heart_rate_bpm": 68.3
+    },
+    {
+      "minute": 151,
+      "hour_of_day": 2.517,
+      "heart_rate_bpm": 68.4
+    },
+    {
+      "minute": 152,
+      "hour_of_day": 2.533,
+      "heart_rate_bpm": 68.0
+    },
+    {
+      "minute": 153,
+      "hour_of_day": 2.55,
+      "heart_rate_bpm": 67.8
+    },
+    {
+      "minute": 154,
+      "hour_of_day": 2.567,
+      "heart_rate_bpm": 66.6
+    },
+    {
+      "minute": 155,
+      "hour_of_day": 2.583,
+      "heart_rate_bpm": 66.3
+    },
+    {
+      "minute": 156,
+      "hour_of_day": 2.6,
+      "heart_rate_bpm": 67.4
+    },
+    {
+      "minute": 157,
+      "hour_of_day": 2.617,
+      "heart_rate_bpm": 68.1
+    },
+    {
+      "minute": 158,
+      "hour_of_day": 2.633,
+      "heart_rate_bpm": 67.8
+    },
+    {
+      "minute": 159,
+      "hour_of_day": 2.65,
+      "heart_rate_bpm": 67.8
+    },
+    {
+      "minute": 160,
+      "hour_of_day": 2.667,
+      "heart_rate_bpm": 67.5
+    },
+    {
+      "minute": 161,
+      "hour_of_day": 2.683,
+      "heart_rate_bpm": 67.9
+    },
+    {
+      "minute": 162,
+      "hour_of_day": 2.7,
+      "heart_rate_bpm": 68.1
+    },
+    {
+      "minute": 163,
+      "hour_of_day": 2.717,
+      "heart_rate_bpm": 68.5
+    },
+    {
+      "minute": 164,
+      "hour_of_day": 2.733,
+      "heart_rate_bpm": 68.9
+    },
+    {
+      "minute": 165,
+      "hour_of_day": 2.75,
+      "heart_rate_bpm": 69.2
+    },
+    {
+      "minute": 166,
+      "hour_of_day": 2.767,
+      "heart_rate_bpm": 68.7
+    },
+    {
+      "minute": 167,
+      "hour_of_day": 2.783,
+      "heart_rate_bpm": 67.9
+    },
+    {
+      "minute": 168,
+      "hour_of_day": 2.8,
+      "heart_rate_bpm": 66.4
+    },
+    {
+      "minute": 169,
+      "hour_of_day": 2.817,
+      "heart_rate_bpm": 66.0
+    },
+    {
+      "minute": 170,
+      "hour_of_day": 2.833,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 171,
+      "hour_of_day": 2.85,
+      "heart_rate_bpm": 64.6
+    },
+    {
+      "minute": 172,
+      "hour_of_day": 2.867,
+      "heart_rate_bpm": 63.8
+    },
+    {
+      "minute": 173,
+      "hour_of_day": 2.883,
+      "heart_rate_bpm": 62.7
+    },
+    {
+      "minute": 174,
+      "hour_of_day": 2.9,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 175,
+      "hour_of_day": 2.917,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 176,
+      "hour_of_day": 2.933,
+      "heart_rate_bpm": 59.6
+    },
+    {
+      "minute": 177,
+      "hour_of_day": 2.95,
+      "heart_rate_bpm": 59.3
+    },
+    {
+      "minute": 178,
+      "hour_of_day": 2.967,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 179,
+      "hour_of_day": 2.983,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 180,
+      "hour_of_day": 3.0,
+      "heart_rate_bpm": 59.2
+    },
+    {
+      "minute": 181,
+      "hour_of_day": 3.017,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 182,
+      "hour_of_day": 3.033,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 183,
+      "hour_of_day": 3.05,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 184,
+      "hour_of_day": 3.067,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 185,
+      "hour_of_day": 3.083,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 186,
+      "hour_of_day": 3.1,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 187,
+      "hour_of_day": 3.117,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 188,
+      "hour_of_day": 3.133,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 189,
+      "hour_of_day": 3.15,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 190,
+      "hour_of_day": 3.167,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 191,
+      "hour_of_day": 3.183,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 192,
+      "hour_of_day": 3.2,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 193,
+      "hour_of_day": 3.217,
+      "heart_rate_bpm": 60.8
+    },
+    {
+      "minute": 194,
+      "hour_of_day": 3.233,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 195,
+      "hour_of_day": 3.25,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 196,
+      "hour_of_day": 3.267,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 197,
+      "hour_of_day": 3.283,
+      "heart_rate_bpm": 62.2
+    },
+    {
+      "minute": 198,
+      "hour_of_day": 3.3,
+      "heart_rate_bpm": 62.8
+    },
+    {
+      "minute": 199,
+      "hour_of_day": 3.317,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 200,
+      "hour_of_day": 3.333,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 201,
+      "hour_of_day": 3.35,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 202,
+      "hour_of_day": 3.367,
+      "heart_rate_bpm": 63.3
+    },
+    {
+      "minute": 203,
+      "hour_of_day": 3.383,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 204,
+      "hour_of_day": 3.4,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 205,
+      "hour_of_day": 3.417,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 206,
+      "hour_of_day": 3.433,
+      "heart_rate_bpm": 63.4
+    },
+    {
+      "minute": 207,
+      "hour_of_day": 3.45,
+      "heart_rate_bpm": 62.6
+    },
+    {
+      "minute": 208,
+      "hour_of_day": 3.467,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 209,
+      "hour_of_day": 3.483,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 210,
+      "hour_of_day": 3.5,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 211,
+      "hour_of_day": 3.517,
+      "heart_rate_bpm": 61.8
+    },
+    {
+      "minute": 212,
+      "hour_of_day": 3.533,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 213,
+      "hour_of_day": 3.55,
+      "heart_rate_bpm": 60.9
+    },
+    {
+      "minute": 214,
+      "hour_of_day": 3.567,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 215,
+      "hour_of_day": 3.583,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 216,
+      "hour_of_day": 3.6,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 217,
+      "hour_of_day": 3.617,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 218,
+      "hour_of_day": 3.633,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 219,
+      "hour_of_day": 3.65,
+      "heart_rate_bpm": 62.2
+    },
+    {
+      "minute": 220,
+      "hour_of_day": 3.667,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 221,
+      "hour_of_day": 3.683,
+      "heart_rate_bpm": 62.2
+    },
+    {
+      "minute": 222,
+      "hour_of_day": 3.7,
+      "heart_rate_bpm": 62.0
+    },
+    {
+      "minute": 223,
+      "hour_of_day": 3.717,
+      "heart_rate_bpm": 62.3
+    },
+    {
+      "minute": 224,
+      "hour_of_day": 3.733,
+      "heart_rate_bpm": 63.1
+    },
+    {
+      "minute": 225,
+      "hour_of_day": 3.75,
+      "heart_rate_bpm": 62.6
+    },
+    {
+      "minute": 226,
+      "hour_of_day": 3.767,
+      "heart_rate_bpm": 62.0
+    },
+    {
+      "minute": 227,
+      "hour_of_day": 3.783,
+      "heart_rate_bpm": 62.2
+    },
+    {
+      "minute": 228,
+      "hour_of_day": 3.8,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 229,
+      "hour_of_day": 3.817,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 230,
+      "hour_of_day": 3.833,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 231,
+      "hour_of_day": 3.85,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 232,
+      "hour_of_day": 3.867,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 233,
+      "hour_of_day": 3.883,
+      "heart_rate_bpm": 59.9
+    },
+    {
+      "minute": 234,
+      "hour_of_day": 3.9,
+      "heart_rate_bpm": 59.4
+    },
+    {
+      "minute": 235,
+      "hour_of_day": 3.917,
+      "heart_rate_bpm": 59.2
+    },
+    {
+      "minute": 236,
+      "hour_of_day": 3.933,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 237,
+      "hour_of_day": 3.95,
+      "heart_rate_bpm": 59.8
+    },
+    {
+      "minute": 238,
+      "hour_of_day": 3.967,
+      "heart_rate_bpm": 59.8
+    },
+    {
+      "minute": 239,
+      "hour_of_day": 3.983,
+      "heart_rate_bpm": 60.0
+    },
+    {
+      "minute": 240,
+      "hour_of_day": 4.0,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 241,
+      "hour_of_day": 4.017,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 242,
+      "hour_of_day": 4.033,
+      "heart_rate_bpm": 60.0
+    },
+    {
+      "minute": 243,
+      "hour_of_day": 4.05,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 244,
+      "hour_of_day": 4.067,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 245,
+      "hour_of_day": 4.083,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 246,
+      "hour_of_day": 4.1,
+      "heart_rate_bpm": 61.9
+    },
+    {
+      "minute": 247,
+      "hour_of_day": 4.117,
+      "heart_rate_bpm": 62.2
+    },
+    {
+      "minute": 248,
+      "hour_of_day": 4.133,
+      "heart_rate_bpm": 62.2
+    },
+    {
+      "minute": 249,
+      "hour_of_day": 4.15,
+      "heart_rate_bpm": 61.9
+    },
+    {
+      "minute": 250,
+      "hour_of_day": 4.167,
+      "heart_rate_bpm": 61.9
+    },
+    {
+      "minute": 251,
+      "hour_of_day": 4.183,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 252,
+      "hour_of_day": 4.2,
+      "heart_rate_bpm": 60.8
+    },
+    {
+      "minute": 253,
+      "hour_of_day": 4.217,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 254,
+      "hour_of_day": 4.233,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 255,
+      "hour_of_day": 4.25,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 256,
+      "hour_of_day": 4.267,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 257,
+      "hour_of_day": 4.283,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 258,
+      "hour_of_day": 4.3,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 259,
+      "hour_of_day": 4.317,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 260,
+      "hour_of_day": 4.333,
+      "heart_rate_bpm": 61.2
+    },
+    {
+      "minute": 261,
+      "hour_of_day": 4.35,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 262,
+      "hour_of_day": 4.367,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 263,
+      "hour_of_day": 4.383,
+      "heart_rate_bpm": 60.8
+    },
+    {
+      "minute": 264,
+      "hour_of_day": 4.4,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 265,
+      "hour_of_day": 4.417,
+      "heart_rate_bpm": 60.4
+    },
+    {
+      "minute": 266,
+      "hour_of_day": 4.433,
+      "heart_rate_bpm": 58.8
+    },
+    {
+      "minute": 267,
+      "hour_of_day": 4.45,
+      "heart_rate_bpm": 58.9
+    },
+    {
+      "minute": 268,
+      "hour_of_day": 4.467,
+      "heart_rate_bpm": 58.7
+    },
+    {
+      "minute": 269,
+      "hour_of_day": 4.483,
+      "heart_rate_bpm": 58.7
+    },
+    {
+      "minute": 270,
+      "hour_of_day": 4.5,
+      "heart_rate_bpm": 58.8
+    },
+    {
+      "minute": 271,
+      "hour_of_day": 4.517,
+      "heart_rate_bpm": 59.1
+    },
+    {
+      "minute": 272,
+      "hour_of_day": 4.533,
+      "heart_rate_bpm": 60.1
+    },
+    {
+      "minute": 273,
+      "hour_of_day": 4.55,
+      "heart_rate_bpm": 60.3
+    },
+    {
+      "minute": 274,
+      "hour_of_day": 4.567,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 275,
+      "hour_of_day": 4.583,
+      "heart_rate_bpm": 61.2
+    },
+    {
+      "minute": 276,
+      "hour_of_day": 4.6,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 277,
+      "hour_of_day": 4.617,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 278,
+      "hour_of_day": 4.633,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 279,
+      "hour_of_day": 4.65,
+      "heart_rate_bpm": 62.4
+    },
+    {
+      "minute": 280,
+      "hour_of_day": 4.667,
+      "heart_rate_bpm": 63.4
+    },
+    {
+      "minute": 281,
+      "hour_of_day": 4.683,
+      "heart_rate_bpm": 66.4
+    },
+    {
+      "minute": 282,
+      "hour_of_day": 4.7,
+      "heart_rate_bpm": 67.1
+    },
+    {
+      "minute": 283,
+      "hour_of_day": 4.717,
+      "heart_rate_bpm": 65.8
+    },
+    {
+      "minute": 284,
+      "hour_of_day": 4.733,
+      "heart_rate_bpm": 66.4
+    },
+    {
+      "minute": 285,
+      "hour_of_day": 4.75,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 286,
+      "hour_of_day": 4.767,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 287,
+      "hour_of_day": 4.783,
+      "heart_rate_bpm": 64.6
+    },
+    {
+      "minute": 288,
+      "hour_of_day": 4.8,
+      "heart_rate_bpm": 66.6
+    },
+    {
+      "minute": 289,
+      "hour_of_day": 4.817,
+      "heart_rate_bpm": 67.2
+    },
+    {
+      "minute": 290,
+      "hour_of_day": 4.833,
+      "heart_rate_bpm": 69.5
+    },
+    {
+      "minute": 291,
+      "hour_of_day": 4.85,
+      "heart_rate_bpm": 69.9
+    },
+    {
+      "minute": 292,
+      "hour_of_day": 4.867,
+      "heart_rate_bpm": 63.8
+    },
+    {
+      "minute": 293,
+      "hour_of_day": 4.883,
+      "heart_rate_bpm": 62.2
+    },
+    {
+      "minute": 294,
+      "hour_of_day": 4.9,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 295,
+      "hour_of_day": 4.917,
+      "heart_rate_bpm": 59.6
+    },
+    {
+      "minute": 296,
+      "hour_of_day": 4.933,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 297,
+      "hour_of_day": 4.95,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 298,
+      "hour_of_day": 4.967,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 299,
+      "hour_of_day": 4.983,
+      "heart_rate_bpm": 59.2
+    },
+    {
+      "minute": 300,
+      "hour_of_day": 5.0,
+      "heart_rate_bpm": 58.8
+    },
+    {
+      "minute": 301,
+      "hour_of_day": 5.017,
+      "heart_rate_bpm": 55.7
+    },
+    {
+      "minute": 302,
+      "hour_of_day": 5.033,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 303,
+      "hour_of_day": 5.05,
+      "heart_rate_bpm": 57.7
+    },
+    {
+      "minute": 304,
+      "hour_of_day": 5.067,
+      "heart_rate_bpm": 58.6
+    },
+    {
+      "minute": 305,
+      "hour_of_day": 5.083,
+      "heart_rate_bpm": 60.4
+    },
+    {
+      "minute": 306,
+      "hour_of_day": 5.1,
+      "heart_rate_bpm": 60.4
+    },
+    {
+      "minute": 307,
+      "hour_of_day": 5.117,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 308,
+      "hour_of_day": 5.133,
+      "heart_rate_bpm": 60.0
+    },
+    {
+      "minute": 309,
+      "hour_of_day": 5.15,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 310,
+      "hour_of_day": 5.167,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 311,
+      "hour_of_day": 5.183,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 312,
+      "hour_of_day": 5.2,
+      "heart_rate_bpm": 55.5
+    },
+    {
+      "minute": 313,
+      "hour_of_day": 5.217,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 314,
+      "hour_of_day": 5.233,
+      "heart_rate_bpm": 54.9
+    },
+    {
+      "minute": 315,
+      "hour_of_day": 5.25,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 316,
+      "hour_of_day": 5.267,
+      "heart_rate_bpm": 53.9
+    },
+    {
+      "minute": 317,
+      "hour_of_day": 5.283,
+      "heart_rate_bpm": 53.5
+    },
+    {
+      "minute": 318,
+      "hour_of_day": 5.3,
+      "heart_rate_bpm": 54.1
+    },
+    {
+      "minute": 319,
+      "hour_of_day": 5.317,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 320,
+      "hour_of_day": 5.333,
+      "heart_rate_bpm": 54.8
+    },
+    {
+      "minute": 321,
+      "hour_of_day": 5.35,
+      "heart_rate_bpm": 54.2
+    },
+    {
+      "minute": 322,
+      "hour_of_day": 5.367,
+      "heart_rate_bpm": 55.7
+    },
+    {
+      "minute": 323,
+      "hour_of_day": 5.383,
+      "heart_rate_bpm": 58.2
+    },
+    {
+      "minute": 324,
+      "hour_of_day": 5.4,
+      "heart_rate_bpm": 58.5
+    },
+    {
+      "minute": 325,
+      "hour_of_day": 5.417,
+      "heart_rate_bpm": 58.8
+    },
+    {
+      "minute": 326,
+      "hour_of_day": 5.433,
+      "heart_rate_bpm": 58.5
+    },
+    {
+      "minute": 327,
+      "hour_of_day": 5.45,
+      "heart_rate_bpm": 58.0
+    },
+    {
+      "minute": 328,
+      "hour_of_day": 5.467,
+      "heart_rate_bpm": 59.0
+    },
+    {
+      "minute": 329,
+      "hour_of_day": 5.483,
+      "heart_rate_bpm": 58.8
+    },
+    {
+      "minute": 330,
+      "hour_of_day": 5.5,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 331,
+      "hour_of_day": 5.517,
+      "heart_rate_bpm": 54.7
+    },
+    {
+      "minute": 332,
+      "hour_of_day": 5.533,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 333,
+      "hour_of_day": 5.55,
+      "heart_rate_bpm": 51.4
+    },
+    {
+      "minute": 334,
+      "hour_of_day": 5.567,
+      "heart_rate_bpm": 46.6
+    },
+    {
+      "minute": 335,
+      "hour_of_day": 5.583,
+      "heart_rate_bpm": 46.0
+    },
+    {
+      "minute": 336,
+      "hour_of_day": 5.6,
+      "heart_rate_bpm": 44.2
+    },
+    {
+      "minute": 337,
+      "hour_of_day": 5.617,
+      "heart_rate_bpm": 44.7
+    },
+    {
+      "minute": 338,
+      "hour_of_day": 5.633,
+      "heart_rate_bpm": 46.1
+    },
+    {
+      "minute": 339,
+      "hour_of_day": 5.65,
+      "heart_rate_bpm": 45.5
+    },
+    {
+      "minute": 340,
+      "hour_of_day": 5.667,
+      "heart_rate_bpm": 43.9
+    },
+    {
+      "minute": 341,
+      "hour_of_day": 5.683,
+      "heart_rate_bpm": 45.7
+    },
+    {
+      "minute": 342,
+      "hour_of_day": 5.7,
+      "heart_rate_bpm": 47.1
+    },
+    {
+      "minute": 343,
+      "hour_of_day": 5.717,
+      "heart_rate_bpm": 49.3
+    },
+    {
+      "minute": 344,
+      "hour_of_day": 5.733,
+      "heart_rate_bpm": 53.5
+    },
+    {
+      "minute": 345,
+      "hour_of_day": 5.75,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 346,
+      "hour_of_day": 5.767,
+      "heart_rate_bpm": 58.8
+    },
+    {
+      "minute": 347,
+      "hour_of_day": 5.783,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 348,
+      "hour_of_day": 5.8,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 349,
+      "hour_of_day": 5.817,
+      "heart_rate_bpm": 63.7
+    },
+    {
+      "minute": 350,
+      "hour_of_day": 5.833,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 351,
+      "hour_of_day": 5.85,
+      "heart_rate_bpm": 65.8
+    },
+    {
+      "minute": 352,
+      "hour_of_day": 5.867,
+      "heart_rate_bpm": 65.8
+    },
+    {
+      "minute": 353,
+      "hour_of_day": 5.883,
+      "heart_rate_bpm": 69.1
+    },
+    {
+      "minute": 354,
+      "hour_of_day": 5.9,
+      "heart_rate_bpm": 68.3
+    },
+    {
+      "minute": 355,
+      "hour_of_day": 5.917,
+      "heart_rate_bpm": 68.6
+    },
+    {
+      "minute": 356,
+      "hour_of_day": 5.933,
+      "heart_rate_bpm": 69.6
+    },
+    {
+      "minute": 357,
+      "hour_of_day": 5.95,
+      "heart_rate_bpm": 68.2
+    },
+    {
+      "minute": 358,
+      "hour_of_day": 5.967,
+      "heart_rate_bpm": 66.8
+    },
+    {
+      "minute": 359,
+      "hour_of_day": 5.983,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 360,
+      "hour_of_day": 6.0,
+      "heart_rate_bpm": 62.0
+    },
+    {
+      "minute": 361,
+      "hour_of_day": 6.017,
+      "heart_rate_bpm": 61.2
+    },
+    {
+      "minute": 362,
+      "hour_of_day": 6.033,
+      "heart_rate_bpm": 60.3
+    },
+    {
+      "minute": 363,
+      "hour_of_day": 6.05,
+      "heart_rate_bpm": 58.0
+    },
+    {
+      "minute": 364,
+      "hour_of_day": 6.067,
+      "heart_rate_bpm": 55.8
+    },
+    {
+      "minute": 365,
+      "hour_of_day": 6.083,
+      "heart_rate_bpm": 54.7
+    },
+    {
+      "minute": 366,
+      "hour_of_day": 6.1,
+      "heart_rate_bpm": 54.1
+    },
+    {
+      "minute": 367,
+      "hour_of_day": 6.117,
+      "heart_rate_bpm": 55.2
+    },
+    {
+      "minute": 368,
+      "hour_of_day": 6.133,
+      "heart_rate_bpm": 54.9
+    },
+    {
+      "minute": 369,
+      "hour_of_day": 6.15,
+      "heart_rate_bpm": 56.9
+    },
+    {
+      "minute": 370,
+      "hour_of_day": 6.167,
+      "heart_rate_bpm": 60.1
+    },
+    {
+      "minute": 371,
+      "hour_of_day": 6.183,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 372,
+      "hour_of_day": 6.2,
+      "heart_rate_bpm": 62.8
+    },
+    {
+      "minute": 373,
+      "hour_of_day": 6.217,
+      "heart_rate_bpm": 64.9
+    },
+    {
+      "minute": 374,
+      "hour_of_day": 6.233,
+      "heart_rate_bpm": 64.9
+    },
+    {
+      "minute": 375,
+      "hour_of_day": 6.25,
+      "heart_rate_bpm": 66.0
+    },
+    {
+      "minute": 376,
+      "hour_of_day": 6.267,
+      "heart_rate_bpm": 65.8
+    },
+    {
+      "minute": 377,
+      "hour_of_day": 6.283,
+      "heart_rate_bpm": 66.6
+    },
+    {
+      "minute": 378,
+      "hour_of_day": 6.3,
+      "heart_rate_bpm": 63.1
+    },
+    {
+      "minute": 379,
+      "hour_of_day": 6.317,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 380,
+      "hour_of_day": 6.333,
+      "heart_rate_bpm": 62.7
+    },
+    {
+      "minute": 381,
+      "hour_of_day": 6.35,
+      "heart_rate_bpm": 62.4
+    },
+    {
+      "minute": 382,
+      "hour_of_day": 6.367,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 383,
+      "hour_of_day": 6.383,
+      "heart_rate_bpm": 62.0
+    },
+    {
+      "minute": 384,
+      "hour_of_day": 6.4,
+      "heart_rate_bpm": 62.8
+    },
+    {
+      "minute": 385,
+      "hour_of_day": 6.417,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 386,
+      "hour_of_day": 6.433,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 387,
+      "hour_of_day": 6.45,
+      "heart_rate_bpm": 57.6
+    },
+    {
+      "minute": 388,
+      "hour_of_day": 6.467,
+      "heart_rate_bpm": 52.1
+    },
+    {
+      "minute": 389,
+      "hour_of_day": 6.483,
+      "heart_rate_bpm": 51.4
+    },
+    {
+      "minute": 390,
+      "hour_of_day": 6.5,
+      "heart_rate_bpm": 52.9
+    },
+    {
+      "minute": 391,
+      "hour_of_day": 6.517,
+      "heart_rate_bpm": 51.3
+    },
+    {
+      "minute": 392,
+      "hour_of_day": 6.533,
+      "heart_rate_bpm": 52.5
+    },
+    {
+      "minute": 393,
+      "hour_of_day": 6.55,
+      "heart_rate_bpm": 53.9
+    },
+    {
+      "minute": 394,
+      "hour_of_day": 6.567,
+      "heart_rate_bpm": 53.7
+    },
+    {
+      "minute": 395,
+      "hour_of_day": 6.583,
+      "heart_rate_bpm": 52.7
+    },
+    {
+      "minute": 396,
+      "hour_of_day": 6.6,
+      "heart_rate_bpm": 52.6
+    },
+    {
+      "minute": 397,
+      "hour_of_day": 6.617,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 398,
+      "hour_of_day": 6.633,
+      "heart_rate_bpm": 62.0
+    },
+    {
+      "minute": 399,
+      "hour_of_day": 6.65,
+      "heart_rate_bpm": 65.9
+    },
+    {
+      "minute": 400,
+      "hour_of_day": 6.667,
+      "heart_rate_bpm": 69.8
+    },
+    {
+      "minute": 401,
+      "hour_of_day": 6.683,
+      "heart_rate_bpm": 67.2
+    },
+    {
+      "minute": 402,
+      "hour_of_day": 6.7,
+      "heart_rate_bpm": 69.3
+    },
+    {
+      "minute": 403,
+      "hour_of_day": 6.717,
+      "heart_rate_bpm": 66.9
+    },
+    {
+      "minute": 404,
+      "hour_of_day": 6.733,
+      "heart_rate_bpm": 65.0
+    },
+    {
+      "minute": 405,
+      "hour_of_day": 6.75,
+      "heart_rate_bpm": 63.2
+    },
+    {
+      "minute": 406,
+      "hour_of_day": 6.767,
+      "heart_rate_bpm": 58.3
+    },
+    {
+      "minute": 407,
+      "hour_of_day": 6.783,
+      "heart_rate_bpm": 55.4
+    },
+    {
+      "minute": 408,
+      "hour_of_day": 6.8,
+      "heart_rate_bpm": 46.9
+    },
+    {
+      "minute": 409,
+      "hour_of_day": 6.817,
+      "heart_rate_bpm": 40.0
+    },
+    {
+      "minute": 410,
+      "hour_of_day": 6.833,
+      "heart_rate_bpm": 42.1
+    },
+    {
+      "minute": 411,
+      "hour_of_day": 6.85,
+      "heart_rate_bpm": 43.2
+    },
+    {
+      "minute": 412,
+      "hour_of_day": 6.867,
+      "heart_rate_bpm": 44.7
+    },
+    {
+      "minute": 413,
+      "hour_of_day": 6.883,
+      "heart_rate_bpm": 44.9
+    },
+    {
+      "minute": 414,
+      "hour_of_day": 6.9,
+      "heart_rate_bpm": 46.4
+    },
+    {
+      "minute": 415,
+      "hour_of_day": 6.917,
+      "heart_rate_bpm": 47.6
+    },
+    {
+      "minute": 416,
+      "hour_of_day": 6.933,
+      "heart_rate_bpm": 50.1
+    },
+    {
+      "minute": 417,
+      "hour_of_day": 6.95,
+      "heart_rate_bpm": 55.5
+    },
+    {
+      "minute": 418,
+      "hour_of_day": 6.967,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 419,
+      "hour_of_day": 6.983,
+      "heart_rate_bpm": 68.6
+    },
+    {
+      "minute": 420,
+      "hour_of_day": 7.0,
+      "heart_rate_bpm": 74.5
+    },
+    {
+      "minute": 421,
+      "hour_of_day": 7.017,
+      "heart_rate_bpm": 74.0
+    },
+    {
+      "minute": 422,
+      "hour_of_day": 7.033,
+      "heart_rate_bpm": 73.5
+    },
+    {
+      "minute": 423,
+      "hour_of_day": 7.05,
+      "heart_rate_bpm": 73.7
+    },
+    {
+      "minute": 424,
+      "hour_of_day": 7.067,
+      "heart_rate_bpm": 73.6
+    },
+    {
+      "minute": 425,
+      "hour_of_day": 7.083,
+      "heart_rate_bpm": 72.5
+    },
+    {
+      "minute": 426,
+      "hour_of_day": 7.1,
+      "heart_rate_bpm": 72.0
+    },
+    {
+      "minute": 427,
+      "hour_of_day": 7.117,
+      "heart_rate_bpm": 71.5
+    },
+    {
+      "minute": 428,
+      "hour_of_day": 7.133,
+      "heart_rate_bpm": 71.5
+    },
+    {
+      "minute": 429,
+      "hour_of_day": 7.15,
+      "heart_rate_bpm": 71.5
+    },
+    {
+      "minute": 430,
+      "hour_of_day": 7.167,
+      "heart_rate_bpm": 71.5
+    },
+    {
+      "minute": 431,
+      "hour_of_day": 7.183,
+      "heart_rate_bpm": 71.5
+    },
+    {
+      "minute": 432,
+      "hour_of_day": 7.2,
+      "heart_rate_bpm": 71.5
+    },
+    {
+      "minute": 433,
+      "hour_of_day": 7.217,
+      "heart_rate_bpm": 71.3
+    },
+    {
+      "minute": 434,
+      "hour_of_day": 7.233,
+      "heart_rate_bpm": 71.2
+    },
+    {
+      "minute": 435,
+      "hour_of_day": 7.25,
+      "heart_rate_bpm": 71.7
+    },
+    {
+      "minute": 436,
+      "hour_of_day": 7.267,
+      "heart_rate_bpm": 72.5
+    },
+    {
+      "minute": 437,
+      "hour_of_day": 7.283,
+      "heart_rate_bpm": 72.8
+    },
+    {
+      "minute": 438,
+      "hour_of_day": 7.3,
+      "heart_rate_bpm": 73.2
+    },
+    {
+      "minute": 439,
+      "hour_of_day": 7.317,
+      "heart_rate_bpm": 73.4
+    },
+    {
+      "minute": 440,
+      "hour_of_day": 7.333,
+      "heart_rate_bpm": 69.8
+    },
+    {
+      "minute": 441,
+      "hour_of_day": 7.35,
+      "heart_rate_bpm": 68.5
+    },
+    {
+      "minute": 442,
+      "hour_of_day": 7.367,
+      "heart_rate_bpm": 68.0
+    },
+    {
+      "minute": 443,
+      "hour_of_day": 7.383,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 444,
+      "hour_of_day": 7.4,
+      "heart_rate_bpm": 66.8
+    },
+    {
+      "minute": 445,
+      "hour_of_day": 7.417,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 446,
+      "hour_of_day": 7.433,
+      "heart_rate_bpm": 66.1
+    },
+    {
+      "minute": 447,
+      "hour_of_day": 7.45,
+      "heart_rate_bpm": 65.9
+    },
+    {
+      "minute": 448,
+      "hour_of_day": 7.467,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 449,
+      "hour_of_day": 7.483,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 450,
+      "hour_of_day": 7.5,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 451,
+      "hour_of_day": 7.517,
+      "heart_rate_bpm": 66.4
+    },
+    {
+      "minute": 452,
+      "hour_of_day": 7.533,
+      "heart_rate_bpm": 67.1
+    },
+    {
+      "minute": 453,
+      "hour_of_day": 7.55,
+      "heart_rate_bpm": 66.8
+    },
+    {
+      "minute": 454,
+      "hour_of_day": 7.567,
+      "heart_rate_bpm": 67.6
+    },
+    {
+      "minute": 455,
+      "hour_of_day": 7.583,
+      "heart_rate_bpm": 66.6
+    },
+    {
+      "minute": 456,
+      "hour_of_day": 7.6,
+      "heart_rate_bpm": 66.2
+    },
+    {
+      "minute": 457,
+      "hour_of_day": 7.617,
+      "heart_rate_bpm": 65.2
+    },
+    {
+      "minute": 458,
+      "hour_of_day": 7.633,
+      "heart_rate_bpm": 64.6
+    },
+    {
+      "minute": 459,
+      "hour_of_day": 7.65,
+      "heart_rate_bpm": 64.1
+    },
+    {
+      "minute": 460,
+      "hour_of_day": 7.667,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 461,
+      "hour_of_day": 7.683,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 462,
+      "hour_of_day": 7.7,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 463,
+      "hour_of_day": 7.717,
+      "heart_rate_bpm": 64.4
+    },
+    {
+      "minute": 464,
+      "hour_of_day": 7.733,
+      "heart_rate_bpm": 64.3
+    },
+    {
+      "minute": 465,
+      "hour_of_day": 7.75,
+      "heart_rate_bpm": 64.3
+    },
+    {
+      "minute": 466,
+      "hour_of_day": 7.767,
+      "heart_rate_bpm": 64.7
+    },
+    {
+      "minute": 467,
+      "hour_of_day": 7.783,
+      "heart_rate_bpm": 64.9
+    },
+    {
+      "minute": 468,
+      "hour_of_day": 7.8,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 469,
+      "hour_of_day": 7.817,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 470,
+      "hour_of_day": 7.833,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 471,
+      "hour_of_day": 7.85,
+      "heart_rate_bpm": 65.1
+    },
+    {
+      "minute": 472,
+      "hour_of_day": 7.867,
+      "heart_rate_bpm": 65.0
+    },
+    {
+      "minute": 473,
+      "hour_of_day": 7.883,
+      "heart_rate_bpm": 65.1
+    },
+    {
+      "minute": 474,
+      "hour_of_day": 7.9,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 475,
+      "hour_of_day": 7.917,
+      "heart_rate_bpm": 66.3
+    },
+    {
+      "minute": 476,
+      "hour_of_day": 7.933,
+      "heart_rate_bpm": 66.7
+    },
+    {
+      "minute": 477,
+      "hour_of_day": 7.95,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 478,
+      "hour_of_day": 7.967,
+      "heart_rate_bpm": 66.4
+    },
+    {
+      "minute": 479,
+      "hour_of_day": 7.983,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 480,
+      "hour_of_day": 8.0,
+      "heart_rate_bpm": 67.0
+    },
+    {
+      "minute": 481,
+      "hour_of_day": 8.017,
+      "heart_rate_bpm": 67.3
+    },
+    {
+      "minute": 482,
+      "hour_of_day": 8.033,
+      "heart_rate_bpm": 68.6
+    },
+    {
+      "minute": 483,
+      "hour_of_day": 8.05,
+      "heart_rate_bpm": 67.9
+    },
+    {
+      "minute": 484,
+      "hour_of_day": 8.067,
+      "heart_rate_bpm": 68.7
+    },
+    {
+      "minute": 485,
+      "hour_of_day": 8.083,
+      "heart_rate_bpm": 68.7
+    },
+    {
+      "minute": 486,
+      "hour_of_day": 8.1,
+      "heart_rate_bpm": 68.9
+    },
+    {
+      "minute": 487,
+      "hour_of_day": 8.117,
+      "heart_rate_bpm": 69.5
+    },
+    {
+      "minute": 488,
+      "hour_of_day": 8.133,
+      "heart_rate_bpm": 69.8
+    },
+    {
+      "minute": 489,
+      "hour_of_day": 8.15,
+      "heart_rate_bpm": 70.2
+    },
+    {
+      "minute": 490,
+      "hour_of_day": 8.167,
+      "heart_rate_bpm": 70.3
+    },
+    {
+      "minute": 491,
+      "hour_of_day": 8.183,
+      "heart_rate_bpm": 70.2
+    },
+    {
+      "minute": 492,
+      "hour_of_day": 8.2,
+      "heart_rate_bpm": 70.0
+    },
+    {
+      "minute": 493,
+      "hour_of_day": 8.217,
+      "heart_rate_bpm": 70.5
+    },
+    {
+      "minute": 494,
+      "hour_of_day": 8.233,
+      "heart_rate_bpm": 71.5
+    },
+    {
+      "minute": 495,
+      "hour_of_day": 8.25,
+      "heart_rate_bpm": 71.6
+    },
+    {
+      "minute": 496,
+      "hour_of_day": 8.267,
+      "heart_rate_bpm": 71.8
+    },
+    {
+      "minute": 497,
+      "hour_of_day": 8.283,
+      "heart_rate_bpm": 71.8
+    },
+    {
+      "minute": 498,
+      "hour_of_day": 8.3,
+      "heart_rate_bpm": 72.0
+    },
+    {
+      "minute": 499,
+      "hour_of_day": 8.317,
+      "heart_rate_bpm": 71.9
+    },
+    {
+      "minute": 500,
+      "hour_of_day": 8.333,
+      "heart_rate_bpm": 71.7
+    },
+    {
+      "minute": 501,
+      "hour_of_day": 8.35,
+      "heart_rate_bpm": 71.9
+    },
+    {
+      "minute": 502,
+      "hour_of_day": 8.367,
+      "heart_rate_bpm": 72.7
+    },
+    {
+      "minute": 503,
+      "hour_of_day": 8.383,
+      "heart_rate_bpm": 73.3
+    },
+    {
+      "minute": 504,
+      "hour_of_day": 8.4,
+      "heart_rate_bpm": 72.8
+    },
+    {
+      "minute": 505,
+      "hour_of_day": 8.417,
+      "heart_rate_bpm": 73.0
+    },
+    {
+      "minute": 506,
+      "hour_of_day": 8.433,
+      "heart_rate_bpm": 73.2
+    },
+    {
+      "minute": 507,
+      "hour_of_day": 8.45,
+      "heart_rate_bpm": 73.6
+    },
+    {
+      "minute": 508,
+      "hour_of_day": 8.467,
+      "heart_rate_bpm": 74.9
+    },
+    {
+      "minute": 509,
+      "hour_of_day": 8.483,
+      "heart_rate_bpm": 75.1
+    },
+    {
+      "minute": 510,
+      "hour_of_day": 8.5,
+      "heart_rate_bpm": 75.8
+    },
+    {
+      "minute": 511,
+      "hour_of_day": 8.517,
+      "heart_rate_bpm": 76.3
+    },
+    {
+      "minute": 512,
+      "hour_of_day": 8.533,
+      "heart_rate_bpm": 75.7
+    },
+    {
+      "minute": 513,
+      "hour_of_day": 8.55,
+      "heart_rate_bpm": 74.5
+    },
+    {
+      "minute": 514,
+      "hour_of_day": 8.567,
+      "heart_rate_bpm": 73.5
+    },
+    {
+      "minute": 515,
+      "hour_of_day": 8.583,
+      "heart_rate_bpm": 72.4
+    },
+    {
+      "minute": 516,
+      "hour_of_day": 8.6,
+      "heart_rate_bpm": 71.9
+    },
+    {
+      "minute": 517,
+      "hour_of_day": 8.617,
+      "heart_rate_bpm": 70.6
+    },
+    {
+      "minute": 518,
+      "hour_of_day": 8.633,
+      "heart_rate_bpm": 69.7
+    },
+    {
+      "minute": 519,
+      "hour_of_day": 8.65,
+      "heart_rate_bpm": 67.8
+    },
+    {
+      "minute": 520,
+      "hour_of_day": 8.667,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 521,
+      "hour_of_day": 8.683,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 522,
+      "hour_of_day": 8.7,
+      "heart_rate_bpm": 65.2
+    },
+    {
+      "minute": 523,
+      "hour_of_day": 8.717,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 524,
+      "hour_of_day": 8.733,
+      "heart_rate_bpm": 65.1
+    },
+    {
+      "minute": 525,
+      "hour_of_day": 8.75,
+      "heart_rate_bpm": 64.9
+    },
+    {
+      "minute": 526,
+      "hour_of_day": 8.767,
+      "heart_rate_bpm": 64.4
+    },
+    {
+      "minute": 527,
+      "hour_of_day": 8.783,
+      "heart_rate_bpm": 64.1
+    },
+    {
+      "minute": 528,
+      "hour_of_day": 8.8,
+      "heart_rate_bpm": 64.0
+    },
+    {
+      "minute": 529,
+      "hour_of_day": 8.817,
+      "heart_rate_bpm": 63.7
+    },
+    {
+      "minute": 530,
+      "hour_of_day": 8.833,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 531,
+      "hour_of_day": 8.85,
+      "heart_rate_bpm": 64.3
+    },
+    {
+      "minute": 532,
+      "hour_of_day": 8.867,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 533,
+      "hour_of_day": 8.883,
+      "heart_rate_bpm": 62.8
+    },
+    {
+      "minute": 534,
+      "hour_of_day": 8.9,
+      "heart_rate_bpm": 62.3
+    },
+    {
+      "minute": 535,
+      "hour_of_day": 8.917,
+      "heart_rate_bpm": 61.8
+    },
+    {
+      "minute": 536,
+      "hour_of_day": 8.933,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 537,
+      "hour_of_day": 8.95,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 538,
+      "hour_of_day": 8.967,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 539,
+      "hour_of_day": 8.983,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 540,
+      "hour_of_day": 9.0,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 541,
+      "hour_of_day": 9.017,
+      "heart_rate_bpm": 60.1
+    },
+    {
+      "minute": 542,
+      "hour_of_day": 9.033,
+      "heart_rate_bpm": 58.6
+    },
+    {
+      "minute": 543,
+      "hour_of_day": 9.05,
+      "heart_rate_bpm": 58.8
+    },
+    {
+      "minute": 544,
+      "hour_of_day": 9.067,
+      "heart_rate_bpm": 58.8
+    },
+    {
+      "minute": 545,
+      "hour_of_day": 9.083,
+      "heart_rate_bpm": 58.6
+    },
+    {
+      "minute": 546,
+      "hour_of_day": 9.1,
+      "heart_rate_bpm": 59.1
+    },
+    {
+      "minute": 547,
+      "hour_of_day": 9.117,
+      "heart_rate_bpm": 59.3
+    },
+    {
+      "minute": 548,
+      "hour_of_day": 9.133,
+      "heart_rate_bpm": 59.1
+    },
+    {
+      "minute": 549,
+      "hour_of_day": 9.15,
+      "heart_rate_bpm": 60.1
+    },
+    {
+      "minute": 550,
+      "hour_of_day": 9.167,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 551,
+      "hour_of_day": 9.183,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 552,
+      "hour_of_day": 9.2,
+      "heart_rate_bpm": 60.9
+    },
+    {
+      "minute": 553,
+      "hour_of_day": 9.217,
+      "heart_rate_bpm": 60.9
+    },
+    {
+      "minute": 554,
+      "hour_of_day": 9.233,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 555,
+      "hour_of_day": 9.25,
+      "heart_rate_bpm": 64.0
+    },
+    {
+      "minute": 556,
+      "hour_of_day": 9.267,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 557,
+      "hour_of_day": 9.283,
+      "heart_rate_bpm": 63.9
+    },
+    {
+      "minute": 558,
+      "hour_of_day": 9.3,
+      "heart_rate_bpm": 64.3
+    },
+    {
+      "minute": 559,
+      "hour_of_day": 9.317,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 560,
+      "hour_of_day": 9.333,
+      "heart_rate_bpm": 64.7
+    },
+    {
+      "minute": 561,
+      "hour_of_day": 9.35,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 562,
+      "hour_of_day": 9.367,
+      "heart_rate_bpm": 63.2
+    },
+    {
+      "minute": 563,
+      "hour_of_day": 9.383,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 564,
+      "hour_of_day": 9.4,
+      "heart_rate_bpm": 64.7
+    },
+    {
+      "minute": 565,
+      "hour_of_day": 9.417,
+      "heart_rate_bpm": 64.6
+    },
+    {
+      "minute": 566,
+      "hour_of_day": 9.433,
+      "heart_rate_bpm": 61.9
+    },
+    {
+      "minute": 567,
+      "hour_of_day": 9.45,
+      "heart_rate_bpm": 61.9
+    },
+    {
+      "minute": 568,
+      "hour_of_day": 9.467,
+      "heart_rate_bpm": 61.9
+    },
+    {
+      "minute": 569,
+      "hour_of_day": 9.483,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 570,
+      "hour_of_day": 9.5,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 571,
+      "hour_of_day": 9.517,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 572,
+      "hour_of_day": 9.533,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 573,
+      "hour_of_day": 9.55,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 574,
+      "hour_of_day": 9.567,
+      "heart_rate_bpm": 60.9
+    },
+    {
+      "minute": 575,
+      "hour_of_day": 9.583,
+      "heart_rate_bpm": 60.8
+    },
+    {
+      "minute": 576,
+      "hour_of_day": 9.6,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 577,
+      "hour_of_day": 9.617,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 578,
+      "hour_of_day": 9.633,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 579,
+      "hour_of_day": 9.65,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 580,
+      "hour_of_day": 9.667,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 581,
+      "hour_of_day": 9.683,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 582,
+      "hour_of_day": 9.7,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 583,
+      "hour_of_day": 9.717,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 584,
+      "hour_of_day": 9.733,
+      "heart_rate_bpm": 60.3
+    },
+    {
+      "minute": 585,
+      "hour_of_day": 9.75,
+      "heart_rate_bpm": 60.3
+    },
+    {
+      "minute": 586,
+      "hour_of_day": 9.767,
+      "heart_rate_bpm": 60.4
+    },
+    {
+      "minute": 587,
+      "hour_of_day": 9.783,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 588,
+      "hour_of_day": 9.8,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 589,
+      "hour_of_day": 9.817,
+      "heart_rate_bpm": 66.7
+    },
+    {
+      "minute": 590,
+      "hour_of_day": 9.833,
+      "heart_rate_bpm": 67.5
+    },
+    {
+      "minute": 591,
+      "hour_of_day": 9.85,
+      "heart_rate_bpm": 68.5
+    },
+    {
+      "minute": 592,
+      "hour_of_day": 9.867,
+      "heart_rate_bpm": 69.1
+    },
+    {
+      "minute": 593,
+      "hour_of_day": 9.883,
+      "heart_rate_bpm": 70.8
+    },
+    {
+      "minute": 594,
+      "hour_of_day": 9.9,
+      "heart_rate_bpm": 74.4
+    },
+    {
+      "minute": 595,
+      "hour_of_day": 9.917,
+      "heart_rate_bpm": 74.5
+    },
+    {
+      "minute": 596,
+      "hour_of_day": 9.933,
+      "heart_rate_bpm": 74.5
+    },
+    {
+      "minute": 597,
+      "hour_of_day": 9.95,
+      "heart_rate_bpm": 74.3
+    },
+    {
+      "minute": 598,
+      "hour_of_day": 9.967,
+      "heart_rate_bpm": 73.1
+    },
+    {
+      "minute": 599,
+      "hour_of_day": 9.983,
+      "heart_rate_bpm": 69.5
+    },
+    {
+      "minute": 600,
+      "hour_of_day": 10.0,
+      "heart_rate_bpm": 68.1
+    },
+    {
+      "minute": 601,
+      "hour_of_day": 10.017,
+      "heart_rate_bpm": 67.3
+    },
+    {
+      "minute": 602,
+      "hour_of_day": 10.033,
+      "heart_rate_bpm": 66.6
+    },
+    {
+      "minute": 603,
+      "hour_of_day": 10.05,
+      "heart_rate_bpm": 65.8
+    },
+    {
+      "minute": 604,
+      "hour_of_day": 10.067,
+      "heart_rate_bpm": 64.1
+    },
+    {
+      "minute": 605,
+      "hour_of_day": 10.083,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 606,
+      "hour_of_day": 10.1,
+      "heart_rate_bpm": 63.1
+    },
+    {
+      "minute": 607,
+      "hour_of_day": 10.117,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 608,
+      "hour_of_day": 10.133,
+      "heart_rate_bpm": 67.2
+    },
+    {
+      "minute": 609,
+      "hour_of_day": 10.15,
+      "heart_rate_bpm": 67.4
+    },
+    {
+      "minute": 610,
+      "hour_of_day": 10.167,
+      "heart_rate_bpm": 67.6
+    },
+    {
+      "minute": 611,
+      "hour_of_day": 10.183,
+      "heart_rate_bpm": 68.1
+    },
+    {
+      "minute": 612,
+      "hour_of_day": 10.2,
+      "heart_rate_bpm": 68.6
+    },
+    {
+      "minute": 613,
+      "hour_of_day": 10.217,
+      "heart_rate_bpm": 68.7
+    },
+    {
+      "minute": 614,
+      "hour_of_day": 10.233,
+      "heart_rate_bpm": 69.1
+    },
+    {
+      "minute": 615,
+      "hour_of_day": 10.25,
+      "heart_rate_bpm": 69.5
+    },
+    {
+      "minute": 616,
+      "hour_of_day": 10.267,
+      "heart_rate_bpm": 69.6
+    },
+    {
+      "minute": 617,
+      "hour_of_day": 10.283,
+      "heart_rate_bpm": 68.9
+    },
+    {
+      "minute": 618,
+      "hour_of_day": 10.3,
+      "heart_rate_bpm": 66.3
+    },
+    {
+      "minute": 619,
+      "hour_of_day": 10.317,
+      "heart_rate_bpm": 65.4
+    },
+    {
+      "minute": 620,
+      "hour_of_day": 10.333,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 621,
+      "hour_of_day": 10.35,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 622,
+      "hour_of_day": 10.367,
+      "heart_rate_bpm": 65.8
+    },
+    {
+      "minute": 623,
+      "hour_of_day": 10.383,
+      "heart_rate_bpm": 65.9
+    },
+    {
+      "minute": 624,
+      "hour_of_day": 10.4,
+      "heart_rate_bpm": 65.4
+    },
+    {
+      "minute": 625,
+      "hour_of_day": 10.417,
+      "heart_rate_bpm": 64.9
+    },
+    {
+      "minute": 626,
+      "hour_of_day": 10.433,
+      "heart_rate_bpm": 64.4
+    },
+    {
+      "minute": 627,
+      "hour_of_day": 10.45,
+      "heart_rate_bpm": 63.6
+    },
+    {
+      "minute": 628,
+      "hour_of_day": 10.467,
+      "heart_rate_bpm": 62.0
+    },
+    {
+      "minute": 629,
+      "hour_of_day": 10.483,
+      "heart_rate_bpm": 61.2
+    },
+    {
+      "minute": 630,
+      "hour_of_day": 10.5,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 631,
+      "hour_of_day": 10.517,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 632,
+      "hour_of_day": 10.533,
+      "heart_rate_bpm": 61.2
+    },
+    {
+      "minute": 633,
+      "hour_of_day": 10.55,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 634,
+      "hour_of_day": 10.567,
+      "heart_rate_bpm": 59.7
+    },
+    {
+      "minute": 635,
+      "hour_of_day": 10.583,
+      "heart_rate_bpm": 60.0
+    },
+    {
+      "minute": 636,
+      "hour_of_day": 10.6,
+      "heart_rate_bpm": 60.1
+    },
+    {
+      "minute": 637,
+      "hour_of_day": 10.617,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 638,
+      "hour_of_day": 10.633,
+      "heart_rate_bpm": 60.3
+    },
+    {
+      "minute": 639,
+      "hour_of_day": 10.65,
+      "heart_rate_bpm": 60.4
+    },
+    {
+      "minute": 640,
+      "hour_of_day": 10.667,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 641,
+      "hour_of_day": 10.683,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 642,
+      "hour_of_day": 10.7,
+      "heart_rate_bpm": 60.9
+    },
+    {
+      "minute": 643,
+      "hour_of_day": 10.717,
+      "heart_rate_bpm": 60.9
+    },
+    {
+      "minute": 644,
+      "hour_of_day": 10.733,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 645,
+      "hour_of_day": 10.75,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 646,
+      "hour_of_day": 10.767,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 647,
+      "hour_of_day": 10.783,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 648,
+      "hour_of_day": 10.8,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 649,
+      "hour_of_day": 10.817,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 650,
+      "hour_of_day": 10.833,
+      "heart_rate_bpm": 62.2
+    },
+    {
+      "minute": 651,
+      "hour_of_day": 10.85,
+      "heart_rate_bpm": 62.9
+    },
+    {
+      "minute": 652,
+      "hour_of_day": 10.867,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 653,
+      "hour_of_day": 10.883,
+      "heart_rate_bpm": 63.1
+    },
+    {
+      "minute": 654,
+      "hour_of_day": 10.9,
+      "heart_rate_bpm": 63.1
+    },
+    {
+      "minute": 655,
+      "hour_of_day": 10.917,
+      "heart_rate_bpm": 63.1
+    },
+    {
+      "minute": 656,
+      "hour_of_day": 10.933,
+      "heart_rate_bpm": 63.0
+    },
+    {
+      "minute": 657,
+      "hour_of_day": 10.95,
+      "heart_rate_bpm": 63.1
+    },
+    {
+      "minute": 658,
+      "hour_of_day": 10.967,
+      "heart_rate_bpm": 62.9
+    },
+    {
+      "minute": 659,
+      "hour_of_day": 10.983,
+      "heart_rate_bpm": 62.7
+    },
+    {
+      "minute": 660,
+      "hour_of_day": 11.0,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 661,
+      "hour_of_day": 11.017,
+      "heart_rate_bpm": 61.8
+    },
+    {
+      "minute": 662,
+      "hour_of_day": 11.033,
+      "heart_rate_bpm": 60.9
+    },
+    {
+      "minute": 663,
+      "hour_of_day": 11.05,
+      "heart_rate_bpm": 60.0
+    },
+    {
+      "minute": 664,
+      "hour_of_day": 11.067,
+      "heart_rate_bpm": 59.7
+    },
+    {
+      "minute": 665,
+      "hour_of_day": 11.083,
+      "heart_rate_bpm": 59.3
+    },
+    {
+      "minute": 666,
+      "hour_of_day": 11.1,
+      "heart_rate_bpm": 58.9
+    },
+    {
+      "minute": 667,
+      "hour_of_day": 11.117,
+      "heart_rate_bpm": 58.5
+    },
+    {
+      "minute": 668,
+      "hour_of_day": 11.133,
+      "heart_rate_bpm": 58.0
+    },
+    {
+      "minute": 669,
+      "hour_of_day": 11.15,
+      "heart_rate_bpm": 57.6
+    },
+    {
+      "minute": 670,
+      "hour_of_day": 11.167,
+      "heart_rate_bpm": 57.1
+    },
+    {
+      "minute": 671,
+      "hour_of_day": 11.183,
+      "heart_rate_bpm": 57.0
+    },
+    {
+      "minute": 672,
+      "hour_of_day": 11.2,
+      "heart_rate_bpm": 56.8
+    },
+    {
+      "minute": 673,
+      "hour_of_day": 11.217,
+      "heart_rate_bpm": 56.6
+    },
+    {
+      "minute": 674,
+      "hour_of_day": 11.233,
+      "heart_rate_bpm": 56.8
+    },
+    {
+      "minute": 675,
+      "hour_of_day": 11.25,
+      "heart_rate_bpm": 56.7
+    },
+    {
+      "minute": 676,
+      "hour_of_day": 11.267,
+      "heart_rate_bpm": 56.8
+    },
+    {
+      "minute": 677,
+      "hour_of_day": 11.283,
+      "heart_rate_bpm": 56.7
+    },
+    {
+      "minute": 678,
+      "hour_of_day": 11.3,
+      "heart_rate_bpm": 56.7
+    },
+    {
+      "minute": 679,
+      "hour_of_day": 11.317,
+      "heart_rate_bpm": 56.7
+    },
+    {
+      "minute": 680,
+      "hour_of_day": 11.333,
+      "heart_rate_bpm": 56.7
+    },
+    {
+      "minute": 681,
+      "hour_of_day": 11.35,
+      "heart_rate_bpm": 56.8
+    },
+    {
+      "minute": 682,
+      "hour_of_day": 11.367,
+      "heart_rate_bpm": 56.9
+    },
+    {
+      "minute": 683,
+      "hour_of_day": 11.383,
+      "heart_rate_bpm": 57.0
+    },
+    {
+      "minute": 684,
+      "hour_of_day": 11.4,
+      "heart_rate_bpm": 57.4
+    },
+    {
+      "minute": 685,
+      "hour_of_day": 11.417,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 686,
+      "hour_of_day": 11.433,
+      "heart_rate_bpm": 57.8
+    },
+    {
+      "minute": 687,
+      "hour_of_day": 11.45,
+      "heart_rate_bpm": 58.0
+    },
+    {
+      "minute": 688,
+      "hour_of_day": 11.467,
+      "heart_rate_bpm": 58.4
+    },
+    {
+      "minute": 689,
+      "hour_of_day": 11.483,
+      "heart_rate_bpm": 58.7
+    },
+    {
+      "minute": 690,
+      "hour_of_day": 11.5,
+      "heart_rate_bpm": 59.0
+    },
+    {
+      "minute": 691,
+      "hour_of_day": 11.517,
+      "heart_rate_bpm": 59.4
+    },
+    {
+      "minute": 692,
+      "hour_of_day": 11.533,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 693,
+      "hour_of_day": 11.55,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 694,
+      "hour_of_day": 11.567,
+      "heart_rate_bpm": 59.6
+    },
+    {
+      "minute": 695,
+      "hour_of_day": 11.583,
+      "heart_rate_bpm": 59.6
+    },
+    {
+      "minute": 696,
+      "hour_of_day": 11.6,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 697,
+      "hour_of_day": 11.617,
+      "heart_rate_bpm": 59.3
+    },
+    {
+      "minute": 698,
+      "hour_of_day": 11.633,
+      "heart_rate_bpm": 59.7
+    },
+    {
+      "minute": 699,
+      "hour_of_day": 11.65,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 700,
+      "hour_of_day": 11.667,
+      "heart_rate_bpm": 59.4
+    },
+    {
+      "minute": 701,
+      "hour_of_day": 11.683,
+      "heart_rate_bpm": 59.8
+    },
+    {
+      "minute": 702,
+      "hour_of_day": 11.7,
+      "heart_rate_bpm": 59.8
+    },
+    {
+      "minute": 703,
+      "hour_of_day": 11.717,
+      "heart_rate_bpm": 59.9
+    },
+    {
+      "minute": 704,
+      "hour_of_day": 11.733,
+      "heart_rate_bpm": 60.0
+    },
+    {
+      "minute": 705,
+      "hour_of_day": 11.75,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 706,
+      "hour_of_day": 11.767,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 707,
+      "hour_of_day": 11.783,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 708,
+      "hour_of_day": 11.8,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 709,
+      "hour_of_day": 11.817,
+      "heart_rate_bpm": 60.1
+    },
+    {
+      "minute": 710,
+      "hour_of_day": 11.833,
+      "heart_rate_bpm": 60.4
+    },
+    {
+      "minute": 711,
+      "hour_of_day": 11.85,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 712,
+      "hour_of_day": 11.867,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 713,
+      "hour_of_day": 11.883,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 714,
+      "hour_of_day": 11.9,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 715,
+      "hour_of_day": 11.917,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 716,
+      "hour_of_day": 11.933,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 717,
+      "hour_of_day": 11.95,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 718,
+      "hour_of_day": 11.967,
+      "heart_rate_bpm": 61.2
+    },
+    {
+      "minute": 719,
+      "hour_of_day": 11.983,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 720,
+      "hour_of_day": 12.0,
+      "heart_rate_bpm": 62.3
+    },
+    {
+      "minute": 721,
+      "hour_of_day": 12.017,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 722,
+      "hour_of_day": 12.033,
+      "heart_rate_bpm": 61.9
+    },
+    {
+      "minute": 723,
+      "hour_of_day": 12.05,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 724,
+      "hour_of_day": 12.067,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 725,
+      "hour_of_day": 12.083,
+      "heart_rate_bpm": 60.9
+    },
+    {
+      "minute": 726,
+      "hour_of_day": 12.1,
+      "heart_rate_bpm": 60.8
+    },
+    {
+      "minute": 727,
+      "hour_of_day": 12.117,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 728,
+      "hour_of_day": 12.133,
+      "heart_rate_bpm": 60.8
+    },
+    {
+      "minute": 729,
+      "hour_of_day": 12.15,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 730,
+      "hour_of_day": 12.167,
+      "heart_rate_bpm": 59.4
+    },
+    {
+      "minute": 731,
+      "hour_of_day": 12.183,
+      "heart_rate_bpm": 59.0
+    },
+    {
+      "minute": 732,
+      "hour_of_day": 12.2,
+      "heart_rate_bpm": 58.7
+    },
+    {
+      "minute": 733,
+      "hour_of_day": 12.217,
+      "heart_rate_bpm": 58.5
+    },
+    {
+      "minute": 734,
+      "hour_of_day": 12.233,
+      "heart_rate_bpm": 58.7
+    },
+    {
+      "minute": 735,
+      "hour_of_day": 12.25,
+      "heart_rate_bpm": 58.5
+    },
+    {
+      "minute": 736,
+      "hour_of_day": 12.267,
+      "heart_rate_bpm": 58.3
+    },
+    {
+      "minute": 737,
+      "hour_of_day": 12.283,
+      "heart_rate_bpm": 58.2
+    },
+    {
+      "minute": 738,
+      "hour_of_day": 12.3,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 739,
+      "hour_of_day": 12.317,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 740,
+      "hour_of_day": 12.333,
+      "heart_rate_bpm": 57.7
+    },
+    {
+      "minute": 741,
+      "hour_of_day": 12.35,
+      "heart_rate_bpm": 58.1
+    },
+    {
+      "minute": 742,
+      "hour_of_day": 12.367,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 743,
+      "hour_of_day": 12.383,
+      "heart_rate_bpm": 58.0
+    },
+    {
+      "minute": 744,
+      "hour_of_day": 12.4,
+      "heart_rate_bpm": 58.7
+    },
+    {
+      "minute": 745,
+      "hour_of_day": 12.417,
+      "heart_rate_bpm": 59.0
+    },
+    {
+      "minute": 746,
+      "hour_of_day": 12.433,
+      "heart_rate_bpm": 59.4
+    },
+    {
+      "minute": 747,
+      "hour_of_day": 12.45,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 748,
+      "hour_of_day": 12.467,
+      "heart_rate_bpm": 59.6
+    },
+    {
+      "minute": 749,
+      "hour_of_day": 12.483,
+      "heart_rate_bpm": 59.9
+    },
+    {
+      "minute": 750,
+      "hour_of_day": 12.5,
+      "heart_rate_bpm": 60.3
+    },
+    {
+      "minute": 751,
+      "hour_of_day": 12.517,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 752,
+      "hour_of_day": 12.533,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 753,
+      "hour_of_day": 12.55,
+      "heart_rate_bpm": 61.2
+    },
+    {
+      "minute": 754,
+      "hour_of_day": 12.567,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 755,
+      "hour_of_day": 12.583,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 756,
+      "hour_of_day": 12.6,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 757,
+      "hour_of_day": 12.617,
+      "heart_rate_bpm": 61.2
+    },
+    {
+      "minute": 758,
+      "hour_of_day": 12.633,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 759,
+      "hour_of_day": 12.65,
+      "heart_rate_bpm": 61.8
+    },
+    {
+      "minute": 760,
+      "hour_of_day": 12.667,
+      "heart_rate_bpm": 61.8
+    },
+    {
+      "minute": 761,
+      "hour_of_day": 12.683,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 762,
+      "hour_of_day": 12.7,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 763,
+      "hour_of_day": 12.717,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 764,
+      "hour_of_day": 12.733,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 765,
+      "hour_of_day": 12.75,
+      "heart_rate_bpm": 61.9
+    },
+    {
+      "minute": 766,
+      "hour_of_day": 12.767,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 767,
+      "hour_of_day": 12.783,
+      "heart_rate_bpm": 62.6
+    },
+    {
+      "minute": 768,
+      "hour_of_day": 12.8,
+      "heart_rate_bpm": 63.1
+    },
+    {
+      "minute": 769,
+      "hour_of_day": 12.817,
+      "heart_rate_bpm": 63.3
+    },
+    {
+      "minute": 770,
+      "hour_of_day": 12.833,
+      "heart_rate_bpm": 63.3
+    },
+    {
+      "minute": 771,
+      "hour_of_day": 12.85,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 772,
+      "hour_of_day": 12.867,
+      "heart_rate_bpm": 63.7
+    },
+    {
+      "minute": 773,
+      "hour_of_day": 12.883,
+      "heart_rate_bpm": 64.4
+    },
+    {
+      "minute": 774,
+      "hour_of_day": 12.9,
+      "heart_rate_bpm": 64.6
+    },
+    {
+      "minute": 775,
+      "hour_of_day": 12.917,
+      "heart_rate_bpm": 65.0
+    },
+    {
+      "minute": 776,
+      "hour_of_day": 12.933,
+      "heart_rate_bpm": 64.7
+    },
+    {
+      "minute": 777,
+      "hour_of_day": 12.95,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 778,
+      "hour_of_day": 12.967,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 779,
+      "hour_of_day": 12.983,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 780,
+      "hour_of_day": 13.0,
+      "heart_rate_bpm": 64.1
+    },
+    {
+      "minute": 781,
+      "hour_of_day": 13.017,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 782,
+      "hour_of_day": 13.033,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 783,
+      "hour_of_day": 13.05,
+      "heart_rate_bpm": 64.6
+    },
+    {
+      "minute": 784,
+      "hour_of_day": 13.067,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 785,
+      "hour_of_day": 13.083,
+      "heart_rate_bpm": 64.8
+    },
+    {
+      "minute": 786,
+      "hour_of_day": 13.1,
+      "heart_rate_bpm": 65.0
+    },
+    {
+      "minute": 787,
+      "hour_of_day": 13.117,
+      "heart_rate_bpm": 65.1
+    },
+    {
+      "minute": 788,
+      "hour_of_day": 13.133,
+      "heart_rate_bpm": 65.2
+    },
+    {
+      "minute": 789,
+      "hour_of_day": 13.15,
+      "heart_rate_bpm": 65.2
+    },
+    {
+      "minute": 790,
+      "hour_of_day": 13.167,
+      "heart_rate_bpm": 65.2
+    },
+    {
+      "minute": 791,
+      "hour_of_day": 13.183,
+      "heart_rate_bpm": 65.2
+    },
+    {
+      "minute": 792,
+      "hour_of_day": 13.2,
+      "heart_rate_bpm": 65.4
+    },
+    {
+      "minute": 793,
+      "hour_of_day": 13.217,
+      "heart_rate_bpm": 65.6
+    },
+    {
+      "minute": 794,
+      "hour_of_day": 13.233,
+      "heart_rate_bpm": 65.9
+    },
+    {
+      "minute": 795,
+      "hour_of_day": 13.25,
+      "heart_rate_bpm": 66.1
+    },
+    {
+      "minute": 796,
+      "hour_of_day": 13.267,
+      "heart_rate_bpm": 66.3
+    },
+    {
+      "minute": 797,
+      "hour_of_day": 13.283,
+      "heart_rate_bpm": 66.4
+    },
+    {
+      "minute": 798,
+      "hour_of_day": 13.3,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 799,
+      "hour_of_day": 13.317,
+      "heart_rate_bpm": 66.6
+    },
+    {
+      "minute": 800,
+      "hour_of_day": 13.333,
+      "heart_rate_bpm": 66.7
+    },
+    {
+      "minute": 801,
+      "hour_of_day": 13.35,
+      "heart_rate_bpm": 67.0
+    },
+    {
+      "minute": 802,
+      "hour_of_day": 13.367,
+      "heart_rate_bpm": 67.0
+    },
+    {
+      "minute": 803,
+      "hour_of_day": 13.383,
+      "heart_rate_bpm": 66.9
+    },
+    {
+      "minute": 804,
+      "hour_of_day": 13.4,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 805,
+      "hour_of_day": 13.417,
+      "heart_rate_bpm": 66.3
+    },
+    {
+      "minute": 806,
+      "hour_of_day": 13.433,
+      "heart_rate_bpm": 66.6
+    },
+    {
+      "minute": 807,
+      "hour_of_day": 13.45,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 808,
+      "hour_of_day": 13.467,
+      "heart_rate_bpm": 66.1
+    },
+    {
+      "minute": 809,
+      "hour_of_day": 13.483,
+      "heart_rate_bpm": 66.2
+    },
+    {
+      "minute": 810,
+      "hour_of_day": 13.5,
+      "heart_rate_bpm": 66.0
+    },
+    {
+      "minute": 811,
+      "hour_of_day": 13.517,
+      "heart_rate_bpm": 66.0
+    },
+    {
+      "minute": 812,
+      "hour_of_day": 13.533,
+      "heart_rate_bpm": 66.1
+    },
+    {
+      "minute": 813,
+      "hour_of_day": 13.55,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 814,
+      "hour_of_day": 13.567,
+      "heart_rate_bpm": 66.7
+    },
+    {
+      "minute": 815,
+      "hour_of_day": 13.583,
+      "heart_rate_bpm": 67.1
+    },
+    {
+      "minute": 816,
+      "hour_of_day": 13.6,
+      "heart_rate_bpm": 67.4
+    },
+    {
+      "minute": 817,
+      "hour_of_day": 13.617,
+      "heart_rate_bpm": 66.9
+    },
+    {
+      "minute": 818,
+      "hour_of_day": 13.633,
+      "heart_rate_bpm": 66.9
+    },
+    {
+      "minute": 819,
+      "hour_of_day": 13.65,
+      "heart_rate_bpm": 67.1
+    },
+    {
+      "minute": 820,
+      "hour_of_day": 13.667,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 821,
+      "hour_of_day": 13.683,
+      "heart_rate_bpm": 66.1
+    },
+    {
+      "minute": 822,
+      "hour_of_day": 13.7,
+      "heart_rate_bpm": 65.8
+    },
+    {
+      "minute": 823,
+      "hour_of_day": 13.717,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 824,
+      "hour_of_day": 13.733,
+      "heart_rate_bpm": 65.4
+    },
+    {
+      "minute": 825,
+      "hour_of_day": 13.75,
+      "heart_rate_bpm": 65.7
+    },
+    {
+      "minute": 826,
+      "hour_of_day": 13.767,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 827,
+      "hour_of_day": 13.783,
+      "heart_rate_bpm": 65.1
+    },
+    {
+      "minute": 828,
+      "hour_of_day": 13.8,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 829,
+      "hour_of_day": 13.817,
+      "heart_rate_bpm": 64.4
+    },
+    {
+      "minute": 830,
+      "hour_of_day": 13.833,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 831,
+      "hour_of_day": 13.85,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 832,
+      "hour_of_day": 13.867,
+      "heart_rate_bpm": 64.3
+    },
+    {
+      "minute": 833,
+      "hour_of_day": 13.883,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 834,
+      "hour_of_day": 13.9,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 835,
+      "hour_of_day": 13.917,
+      "heart_rate_bpm": 64.1
+    },
+    {
+      "minute": 836,
+      "hour_of_day": 13.933,
+      "heart_rate_bpm": 63.4
+    },
+    {
+      "minute": 837,
+      "hour_of_day": 13.95,
+      "heart_rate_bpm": 63.6
+    },
+    {
+      "minute": 838,
+      "hour_of_day": 13.967,
+      "heart_rate_bpm": 63.3
+    },
+    {
+      "minute": 839,
+      "hour_of_day": 13.983,
+      "heart_rate_bpm": 63.6
+    },
+    {
+      "minute": 840,
+      "hour_of_day": 14.0,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 841,
+      "hour_of_day": 14.017,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 842,
+      "hour_of_day": 14.033,
+      "heart_rate_bpm": 63.7
+    },
+    {
+      "minute": 843,
+      "hour_of_day": 14.05,
+      "heart_rate_bpm": 63.9
+    },
+    {
+      "minute": 844,
+      "hour_of_day": 14.067,
+      "heart_rate_bpm": 64.1
+    },
+    {
+      "minute": 845,
+      "hour_of_day": 14.083,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 846,
+      "hour_of_day": 14.1,
+      "heart_rate_bpm": 64.3
+    },
+    {
+      "minute": 847,
+      "hour_of_day": 14.117,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 848,
+      "hour_of_day": 14.133,
+      "heart_rate_bpm": 64.6
+    },
+    {
+      "minute": 849,
+      "hour_of_day": 14.15,
+      "heart_rate_bpm": 64.9
+    },
+    {
+      "minute": 850,
+      "hour_of_day": 14.167,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 851,
+      "hour_of_day": 14.183,
+      "heart_rate_bpm": 65.9
+    },
+    {
+      "minute": 852,
+      "hour_of_day": 14.2,
+      "heart_rate_bpm": 66.1
+    },
+    {
+      "minute": 853,
+      "hour_of_day": 14.217,
+      "heart_rate_bpm": 66.2
+    },
+    {
+      "minute": 854,
+      "hour_of_day": 14.233,
+      "heart_rate_bpm": 66.2
+    },
+    {
+      "minute": 855,
+      "hour_of_day": 14.25,
+      "heart_rate_bpm": 66.3
+    },
+    {
+      "minute": 856,
+      "hour_of_day": 14.267,
+      "heart_rate_bpm": 66.6
+    },
+    {
+      "minute": 857,
+      "hour_of_day": 14.283,
+      "heart_rate_bpm": 66.6
+    },
+    {
+      "minute": 858,
+      "hour_of_day": 14.3,
+      "heart_rate_bpm": 66.4
+    },
+    {
+      "minute": 859,
+      "hour_of_day": 14.317,
+      "heart_rate_bpm": 66.3
+    },
+    {
+      "minute": 860,
+      "hour_of_day": 14.333,
+      "heart_rate_bpm": 65.8
+    },
+    {
+      "minute": 861,
+      "hour_of_day": 14.35,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 862,
+      "hour_of_day": 14.367,
+      "heart_rate_bpm": 64.8
+    },
+    {
+      "minute": 863,
+      "hour_of_day": 14.383,
+      "heart_rate_bpm": 64.4
+    },
+    {
+      "minute": 864,
+      "hour_of_day": 14.4,
+      "heart_rate_bpm": 64.1
+    },
+    {
+      "minute": 865,
+      "hour_of_day": 14.417,
+      "heart_rate_bpm": 64.1
+    },
+    {
+      "minute": 866,
+      "hour_of_day": 14.433,
+      "heart_rate_bpm": 64.3
+    },
+    {
+      "minute": 867,
+      "hour_of_day": 14.45,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 868,
+      "hour_of_day": 14.467,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 869,
+      "hour_of_day": 14.483,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 870,
+      "hour_of_day": 14.5,
+      "heart_rate_bpm": 63.3
+    },
+    {
+      "minute": 871,
+      "hour_of_day": 14.517,
+      "heart_rate_bpm": 63.7
+    },
+    {
+      "minute": 872,
+      "hour_of_day": 14.533,
+      "heart_rate_bpm": 63.4
+    },
+    {
+      "minute": 873,
+      "hour_of_day": 14.55,
+      "heart_rate_bpm": 63.6
+    },
+    {
+      "minute": 874,
+      "hour_of_day": 14.567,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 875,
+      "hour_of_day": 14.583,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 876,
+      "hour_of_day": 14.6,
+      "heart_rate_bpm": 64.7
+    },
+    {
+      "minute": 877,
+      "hour_of_day": 14.617,
+      "heart_rate_bpm": 64.9
+    },
+    {
+      "minute": 878,
+      "hour_of_day": 14.633,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 879,
+      "hour_of_day": 14.65,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 880,
+      "hour_of_day": 14.667,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 881,
+      "hour_of_day": 14.683,
+      "heart_rate_bpm": 65.6
+    },
+    {
+      "minute": 882,
+      "hour_of_day": 14.7,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 883,
+      "hour_of_day": 14.717,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 884,
+      "hour_of_day": 14.733,
+      "heart_rate_bpm": 65.4
+    },
+    {
+      "minute": 885,
+      "hour_of_day": 14.75,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 886,
+      "hour_of_day": 14.767,
+      "heart_rate_bpm": 65.4
+    },
+    {
+      "minute": 887,
+      "hour_of_day": 14.783,
+      "heart_rate_bpm": 65.2
+    },
+    {
+      "minute": 888,
+      "hour_of_day": 14.8,
+      "heart_rate_bpm": 64.7
+    },
+    {
+      "minute": 889,
+      "hour_of_day": 14.817,
+      "heart_rate_bpm": 64.7
+    },
+    {
+      "minute": 890,
+      "hour_of_day": 14.833,
+      "heart_rate_bpm": 64.5
+    },
+    {
+      "minute": 891,
+      "hour_of_day": 14.85,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 892,
+      "hour_of_day": 14.867,
+      "heart_rate_bpm": 64.1
+    },
+    {
+      "minute": 893,
+      "hour_of_day": 14.883,
+      "heart_rate_bpm": 63.8
+    },
+    {
+      "minute": 894,
+      "hour_of_day": 14.9,
+      "heart_rate_bpm": 63.6
+    },
+    {
+      "minute": 895,
+      "hour_of_day": 14.917,
+      "heart_rate_bpm": 63.7
+    },
+    {
+      "minute": 896,
+      "hour_of_day": 14.933,
+      "heart_rate_bpm": 63.1
+    },
+    {
+      "minute": 897,
+      "hour_of_day": 14.95,
+      "heart_rate_bpm": 62.6
+    },
+    {
+      "minute": 898,
+      "hour_of_day": 14.967,
+      "heart_rate_bpm": 62.3
+    },
+    {
+      "minute": 899,
+      "hour_of_day": 14.983,
+      "heart_rate_bpm": 62.0
+    },
+    {
+      "minute": 900,
+      "hour_of_day": 15.0,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 901,
+      "hour_of_day": 15.017,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 902,
+      "hour_of_day": 15.033,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 903,
+      "hour_of_day": 15.05,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 904,
+      "hour_of_day": 15.067,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 905,
+      "hour_of_day": 15.083,
+      "heart_rate_bpm": 61.4
+    },
+    {
+      "minute": 906,
+      "hour_of_day": 15.1,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 907,
+      "hour_of_day": 15.117,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 908,
+      "hour_of_day": 15.133,
+      "heart_rate_bpm": 61.2
+    },
+    {
+      "minute": 909,
+      "hour_of_day": 15.15,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 910,
+      "hour_of_day": 15.167,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 911,
+      "hour_of_day": 15.183,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 912,
+      "hour_of_day": 15.2,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 913,
+      "hour_of_day": 15.217,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 914,
+      "hour_of_day": 15.233,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 915,
+      "hour_of_day": 15.25,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 916,
+      "hour_of_day": 15.267,
+      "heart_rate_bpm": 62.4
+    },
+    {
+      "minute": 917,
+      "hour_of_day": 15.283,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 918,
+      "hour_of_day": 15.3,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 919,
+      "hour_of_day": 15.317,
+      "heart_rate_bpm": 62.4
+    },
+    {
+      "minute": 920,
+      "hour_of_day": 15.333,
+      "heart_rate_bpm": 62.3
+    },
+    {
+      "minute": 921,
+      "hour_of_day": 15.35,
+      "heart_rate_bpm": 62.2
+    },
+    {
+      "minute": 922,
+      "hour_of_day": 15.367,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 923,
+      "hour_of_day": 15.383,
+      "heart_rate_bpm": 62.2
+    },
+    {
+      "minute": 924,
+      "hour_of_day": 15.4,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 925,
+      "hour_of_day": 15.417,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 926,
+      "hour_of_day": 15.433,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 927,
+      "hour_of_day": 15.45,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 928,
+      "hour_of_day": 15.467,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 929,
+      "hour_of_day": 15.483,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 930,
+      "hour_of_day": 15.5,
+      "heart_rate_bpm": 62.3
+    },
+    {
+      "minute": 931,
+      "hour_of_day": 15.517,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 932,
+      "hour_of_day": 15.533,
+      "heart_rate_bpm": 62.6
+    },
+    {
+      "minute": 933,
+      "hour_of_day": 15.55,
+      "heart_rate_bpm": 62.9
+    },
+    {
+      "minute": 934,
+      "hour_of_day": 15.567,
+      "heart_rate_bpm": 62.9
+    },
+    {
+      "minute": 935,
+      "hour_of_day": 15.583,
+      "heart_rate_bpm": 62.9
+    },
+    {
+      "minute": 936,
+      "hour_of_day": 15.6,
+      "heart_rate_bpm": 63.1
+    },
+    {
+      "minute": 937,
+      "hour_of_day": 15.617,
+      "heart_rate_bpm": 63.4
+    },
+    {
+      "minute": 938,
+      "hour_of_day": 15.633,
+      "heart_rate_bpm": 63.2
+    },
+    {
+      "minute": 939,
+      "hour_of_day": 15.65,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 940,
+      "hour_of_day": 15.667,
+      "heart_rate_bpm": 62.3
+    },
+    {
+      "minute": 941,
+      "hour_of_day": 15.683,
+      "heart_rate_bpm": 62.0
+    },
+    {
+      "minute": 942,
+      "hour_of_day": 15.7,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 943,
+      "hour_of_day": 15.717,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 944,
+      "hour_of_day": 15.733,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 945,
+      "hour_of_day": 15.75,
+      "heart_rate_bpm": 60.8
+    },
+    {
+      "minute": 946,
+      "hour_of_day": 15.767,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 947,
+      "hour_of_day": 15.783,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 948,
+      "hour_of_day": 15.8,
+      "heart_rate_bpm": 59.7
+    },
+    {
+      "minute": 949,
+      "hour_of_day": 15.817,
+      "heart_rate_bpm": 59.5
+    },
+    {
+      "minute": 950,
+      "hour_of_day": 15.833,
+      "heart_rate_bpm": 60.1
+    },
+    {
+      "minute": 951,
+      "hour_of_day": 15.85,
+      "heart_rate_bpm": 60.0
+    },
+    {
+      "minute": 952,
+      "hour_of_day": 15.867,
+      "heart_rate_bpm": 60.1
+    },
+    {
+      "minute": 953,
+      "hour_of_day": 15.883,
+      "heart_rate_bpm": 60.3
+    },
+    {
+      "minute": 954,
+      "hour_of_day": 15.9,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 955,
+      "hour_of_day": 15.917,
+      "heart_rate_bpm": 60.3
+    },
+    {
+      "minute": 956,
+      "hour_of_day": 15.933,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 957,
+      "hour_of_day": 15.95,
+      "heart_rate_bpm": 61.2
+    },
+    {
+      "minute": 958,
+      "hour_of_day": 15.967,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 959,
+      "hour_of_day": 15.983,
+      "heart_rate_bpm": 62.1
+    },
+    {
+      "minute": 960,
+      "hour_of_day": 16.0,
+      "heart_rate_bpm": 62.6
+    },
+    {
+      "minute": 961,
+      "hour_of_day": 16.017,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 962,
+      "hour_of_day": 16.033,
+      "heart_rate_bpm": 63.5
+    },
+    {
+      "minute": 963,
+      "hour_of_day": 16.05,
+      "heart_rate_bpm": 64.9
+    },
+    {
+      "minute": 964,
+      "hour_of_day": 16.067,
+      "heart_rate_bpm": 64.9
+    },
+    {
+      "minute": 965,
+      "hour_of_day": 16.083,
+      "heart_rate_bpm": 65.0
+    },
+    {
+      "minute": 966,
+      "hour_of_day": 16.1,
+      "heart_rate_bpm": 64.9
+    },
+    {
+      "minute": 967,
+      "hour_of_day": 16.117,
+      "heart_rate_bpm": 64.4
+    },
+    {
+      "minute": 968,
+      "hour_of_day": 16.133,
+      "heart_rate_bpm": 63.6
+    },
+    {
+      "minute": 969,
+      "hour_of_day": 16.15,
+      "heart_rate_bpm": 63.2
+    },
+    {
+      "minute": 970,
+      "hour_of_day": 16.167,
+      "heart_rate_bpm": 62.6
+    },
+    {
+      "minute": 971,
+      "hour_of_day": 16.183,
+      "heart_rate_bpm": 62.4
+    },
+    {
+      "minute": 972,
+      "hour_of_day": 16.2,
+      "heart_rate_bpm": 62.0
+    },
+    {
+      "minute": 973,
+      "hour_of_day": 16.217,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 974,
+      "hour_of_day": 16.233,
+      "heart_rate_bpm": 59.3
+    },
+    {
+      "minute": 975,
+      "hour_of_day": 16.25,
+      "heart_rate_bpm": 58.9
+    },
+    {
+      "minute": 976,
+      "hour_of_day": 16.267,
+      "heart_rate_bpm": 58.8
+    },
+    {
+      "minute": 977,
+      "hour_of_day": 16.283,
+      "heart_rate_bpm": 58.7
+    },
+    {
+      "minute": 978,
+      "hour_of_day": 16.3,
+      "heart_rate_bpm": 58.5
+    },
+    {
+      "minute": 979,
+      "hour_of_day": 16.317,
+      "heart_rate_bpm": 59.0
+    },
+    {
+      "minute": 980,
+      "hour_of_day": 16.333,
+      "heart_rate_bpm": 59.2
+    },
+    {
+      "minute": 981,
+      "hour_of_day": 16.35,
+      "heart_rate_bpm": 59.6
+    },
+    {
+      "minute": 982,
+      "hour_of_day": 16.367,
+      "heart_rate_bpm": 59.6
+    },
+    {
+      "minute": 983,
+      "hour_of_day": 16.383,
+      "heart_rate_bpm": 60.1
+    },
+    {
+      "minute": 984,
+      "hour_of_day": 16.4,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 985,
+      "hour_of_day": 16.417,
+      "heart_rate_bpm": 60.8
+    },
+    {
+      "minute": 986,
+      "hour_of_day": 16.433,
+      "heart_rate_bpm": 61.3
+    },
+    {
+      "minute": 987,
+      "hour_of_day": 16.45,
+      "heart_rate_bpm": 61.6
+    },
+    {
+      "minute": 988,
+      "hour_of_day": 16.467,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 989,
+      "hour_of_day": 16.483,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 990,
+      "hour_of_day": 16.5,
+      "heart_rate_bpm": 61.5
+    },
+    {
+      "minute": 991,
+      "hour_of_day": 16.517,
+      "heart_rate_bpm": 61.1
+    },
+    {
+      "minute": 992,
+      "hour_of_day": 16.533,
+      "heart_rate_bpm": 61.0
+    },
+    {
+      "minute": 993,
+      "hour_of_day": 16.55,
+      "heart_rate_bpm": 60.9
+    },
+    {
+      "minute": 994,
+      "hour_of_day": 16.567,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 995,
+      "hour_of_day": 16.583,
+      "heart_rate_bpm": 60.2
+    },
+    {
+      "minute": 996,
+      "hour_of_day": 16.6,
+      "heart_rate_bpm": 59.7
+    },
+    {
+      "minute": 997,
+      "hour_of_day": 16.617,
+      "heart_rate_bpm": 59.2
+    },
+    {
+      "minute": 998,
+      "hour_of_day": 16.633,
+      "heart_rate_bpm": 58.7
+    },
+    {
+      "minute": 999,
+      "hour_of_day": 16.65,
+      "heart_rate_bpm": 59.2
+    },
+    {
+      "minute": 1000,
+      "hour_of_day": 16.667,
+      "heart_rate_bpm": 59.0
+    },
+    {
+      "minute": 1001,
+      "hour_of_day": 16.683,
+      "heart_rate_bpm": 58.8
+    },
+    {
+      "minute": 1002,
+      "hour_of_day": 16.7,
+      "heart_rate_bpm": 59.0
+    },
+    {
+      "minute": 1003,
+      "hour_of_day": 16.717,
+      "heart_rate_bpm": 58.4
+    },
+    {
+      "minute": 1004,
+      "hour_of_day": 16.733,
+      "heart_rate_bpm": 58.6
+    },
+    {
+      "minute": 1005,
+      "hour_of_day": 16.75,
+      "heart_rate_bpm": 58.6
+    },
+    {
+      "minute": 1006,
+      "hour_of_day": 16.767,
+      "heart_rate_bpm": 58.7
+    },
+    {
+      "minute": 1007,
+      "hour_of_day": 16.783,
+      "heart_rate_bpm": 58.7
+    },
+    {
+      "minute": 1008,
+      "hour_of_day": 16.8,
+      "heart_rate_bpm": 59.0
+    },
+    {
+      "minute": 1009,
+      "hour_of_day": 16.817,
+      "heart_rate_bpm": 59.0
+    },
+    {
+      "minute": 1010,
+      "hour_of_day": 16.833,
+      "heart_rate_bpm": 58.5
+    },
+    {
+      "minute": 1011,
+      "hour_of_day": 16.85,
+      "heart_rate_bpm": 58.5
+    },
+    {
+      "minute": 1012,
+      "hour_of_day": 16.867,
+      "heart_rate_bpm": 58.4
+    },
+    {
+      "minute": 1013,
+      "hour_of_day": 16.883,
+      "heart_rate_bpm": 58.2
+    },
+    {
+      "minute": 1014,
+      "hour_of_day": 16.9,
+      "heart_rate_bpm": 58.2
+    },
+    {
+      "minute": 1015,
+      "hour_of_day": 16.917,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 1016,
+      "hour_of_day": 16.933,
+      "heart_rate_bpm": 57.3
+    },
+    {
+      "minute": 1017,
+      "hour_of_day": 16.95,
+      "heart_rate_bpm": 57.0
+    },
+    {
+      "minute": 1018,
+      "hour_of_day": 16.967,
+      "heart_rate_bpm": 56.7
+    },
+    {
+      "minute": 1019,
+      "hour_of_day": 16.983,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 1020,
+      "hour_of_day": 17.0,
+      "heart_rate_bpm": 56.4
+    },
+    {
+      "minute": 1021,
+      "hour_of_day": 17.017,
+      "heart_rate_bpm": 56.3
+    },
+    {
+      "minute": 1022,
+      "hour_of_day": 17.033,
+      "heart_rate_bpm": 56.2
+    },
+    {
+      "minute": 1023,
+      "hour_of_day": 17.05,
+      "heart_rate_bpm": 56.1
+    },
+    {
+      "minute": 1024,
+      "hour_of_day": 17.067,
+      "heart_rate_bpm": 56.0
+    },
+    {
+      "minute": 1025,
+      "hour_of_day": 17.083,
+      "heart_rate_bpm": 56.1
+    },
+    {
+      "minute": 1026,
+      "hour_of_day": 17.1,
+      "heart_rate_bpm": 56.1
+    },
+    {
+      "minute": 1027,
+      "hour_of_day": 17.117,
+      "heart_rate_bpm": 56.1
+    },
+    {
+      "minute": 1028,
+      "hour_of_day": 17.133,
+      "heart_rate_bpm": 56.2
+    },
+    {
+      "minute": 1029,
+      "hour_of_day": 17.15,
+      "heart_rate_bpm": 56.4
+    },
+    {
+      "minute": 1030,
+      "hour_of_day": 17.167,
+      "heart_rate_bpm": 56.3
+    },
+    {
+      "minute": 1031,
+      "hour_of_day": 17.183,
+      "heart_rate_bpm": 56.4
+    },
+    {
+      "minute": 1032,
+      "hour_of_day": 17.2,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 1033,
+      "hour_of_day": 17.217,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 1034,
+      "hour_of_day": 17.233,
+      "heart_rate_bpm": 56.6
+    },
+    {
+      "minute": 1035,
+      "hour_of_day": 17.25,
+      "heart_rate_bpm": 56.7
+    },
+    {
+      "minute": 1036,
+      "hour_of_day": 17.267,
+      "heart_rate_bpm": 56.7
+    },
+    {
+      "minute": 1037,
+      "hour_of_day": 17.283,
+      "heart_rate_bpm": 56.8
+    },
+    {
+      "minute": 1038,
+      "hour_of_day": 17.3,
+      "heart_rate_bpm": 56.9
+    },
+    {
+      "minute": 1039,
+      "hour_of_day": 17.317,
+      "heart_rate_bpm": 56.9
+    },
+    {
+      "minute": 1040,
+      "hour_of_day": 17.333,
+      "heart_rate_bpm": 56.9
+    },
+    {
+      "minute": 1041,
+      "hour_of_day": 17.35,
+      "heart_rate_bpm": 57.0
+    },
+    {
+      "minute": 1042,
+      "hour_of_day": 17.367,
+      "heart_rate_bpm": 57.1
+    },
+    {
+      "minute": 1043,
+      "hour_of_day": 17.383,
+      "heart_rate_bpm": 57.1
+    },
+    {
+      "minute": 1044,
+      "hour_of_day": 17.4,
+      "heart_rate_bpm": 57.6
+    },
+    {
+      "minute": 1045,
+      "hour_of_day": 17.417,
+      "heart_rate_bpm": 57.6
+    },
+    {
+      "minute": 1046,
+      "hour_of_day": 17.433,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 1047,
+      "hour_of_day": 17.45,
+      "heart_rate_bpm": 57.8
+    },
+    {
+      "minute": 1048,
+      "hour_of_day": 17.467,
+      "heart_rate_bpm": 57.7
+    },
+    {
+      "minute": 1049,
+      "hour_of_day": 17.483,
+      "heart_rate_bpm": 57.6
+    },
+    {
+      "minute": 1050,
+      "hour_of_day": 17.5,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 1051,
+      "hour_of_day": 17.517,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 1052,
+      "hour_of_day": 17.533,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 1053,
+      "hour_of_day": 17.55,
+      "heart_rate_bpm": 57.3
+    },
+    {
+      "minute": 1054,
+      "hour_of_day": 17.567,
+      "heart_rate_bpm": 57.3
+    },
+    {
+      "minute": 1055,
+      "hour_of_day": 17.583,
+      "heart_rate_bpm": 56.8
+    },
+    {
+      "minute": 1056,
+      "hour_of_day": 17.6,
+      "heart_rate_bpm": 56.8
+    },
+    {
+      "minute": 1057,
+      "hour_of_day": 17.617,
+      "heart_rate_bpm": 56.8
+    },
+    {
+      "minute": 1058,
+      "hour_of_day": 17.633,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 1059,
+      "hour_of_day": 17.65,
+      "heart_rate_bpm": 56.9
+    },
+    {
+      "minute": 1060,
+      "hour_of_day": 17.667,
+      "heart_rate_bpm": 57.1
+    },
+    {
+      "minute": 1061,
+      "hour_of_day": 17.683,
+      "heart_rate_bpm": 57.1
+    },
+    {
+      "minute": 1062,
+      "hour_of_day": 17.7,
+      "heart_rate_bpm": 57.0
+    },
+    {
+      "minute": 1063,
+      "hour_of_day": 17.717,
+      "heart_rate_bpm": 56.9
+    },
+    {
+      "minute": 1064,
+      "hour_of_day": 17.733,
+      "heart_rate_bpm": 56.7
+    },
+    {
+      "minute": 1065,
+      "hour_of_day": 17.75,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 1066,
+      "hour_of_day": 17.767,
+      "heart_rate_bpm": 56.4
+    },
+    {
+      "minute": 1067,
+      "hour_of_day": 17.783,
+      "heart_rate_bpm": 56.1
+    },
+    {
+      "minute": 1068,
+      "hour_of_day": 17.8,
+      "heart_rate_bpm": 56.1
+    },
+    {
+      "minute": 1069,
+      "hour_of_day": 17.817,
+      "heart_rate_bpm": 56.0
+    },
+    {
+      "minute": 1070,
+      "hour_of_day": 17.833,
+      "heart_rate_bpm": 55.6
+    },
+    {
+      "minute": 1071,
+      "hour_of_day": 17.85,
+      "heart_rate_bpm": 55.5
+    },
+    {
+      "minute": 1072,
+      "hour_of_day": 17.867,
+      "heart_rate_bpm": 55.5
+    },
+    {
+      "minute": 1073,
+      "hour_of_day": 17.883,
+      "heart_rate_bpm": 56.0
+    },
+    {
+      "minute": 1074,
+      "hour_of_day": 17.9,
+      "heart_rate_bpm": 55.9
+    },
+    {
+      "minute": 1075,
+      "hour_of_day": 17.917,
+      "heart_rate_bpm": 56.3
+    },
+    {
+      "minute": 1076,
+      "hour_of_day": 17.933,
+      "heart_rate_bpm": 56.2
+    },
+    {
+      "minute": 1077,
+      "hour_of_day": 17.95,
+      "heart_rate_bpm": 56.0
+    },
+    {
+      "minute": 1078,
+      "hour_of_day": 17.967,
+      "heart_rate_bpm": 55.9
+    },
+    {
+      "minute": 1079,
+      "hour_of_day": 17.983,
+      "heart_rate_bpm": 55.7
+    },
+    {
+      "minute": 1080,
+      "hour_of_day": 18.0,
+      "heart_rate_bpm": 55.4
+    },
+    {
+      "minute": 1081,
+      "hour_of_day": 18.017,
+      "heart_rate_bpm": 55.8
+    },
+    {
+      "minute": 1082,
+      "hour_of_day": 18.033,
+      "heart_rate_bpm": 55.4
+    },
+    {
+      "minute": 1083,
+      "hour_of_day": 18.05,
+      "heart_rate_bpm": 55.1
+    },
+    {
+      "minute": 1084,
+      "hour_of_day": 18.067,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1085,
+      "hour_of_day": 18.083,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1086,
+      "hour_of_day": 18.1,
+      "heart_rate_bpm": 53.9
+    },
+    {
+      "minute": 1087,
+      "hour_of_day": 18.117,
+      "heart_rate_bpm": 53.9
+    },
+    {
+      "minute": 1088,
+      "hour_of_day": 18.133,
+      "heart_rate_bpm": 53.8
+    },
+    {
+      "minute": 1089,
+      "hour_of_day": 18.15,
+      "heart_rate_bpm": 53.8
+    },
+    {
+      "minute": 1090,
+      "hour_of_day": 18.167,
+      "heart_rate_bpm": 53.8
+    },
+    {
+      "minute": 1091,
+      "hour_of_day": 18.183,
+      "heart_rate_bpm": 54.0
+    },
+    {
+      "minute": 1092,
+      "hour_of_day": 18.2,
+      "heart_rate_bpm": 53.5
+    },
+    {
+      "minute": 1093,
+      "hour_of_day": 18.217,
+      "heart_rate_bpm": 53.9
+    },
+    {
+      "minute": 1094,
+      "hour_of_day": 18.233,
+      "heart_rate_bpm": 53.9
+    },
+    {
+      "minute": 1095,
+      "hour_of_day": 18.25,
+      "heart_rate_bpm": 54.0
+    },
+    {
+      "minute": 1096,
+      "hour_of_day": 18.267,
+      "heart_rate_bpm": 54.0
+    },
+    {
+      "minute": 1097,
+      "hour_of_day": 18.283,
+      "heart_rate_bpm": 54.2
+    },
+    {
+      "minute": 1098,
+      "hour_of_day": 18.3,
+      "heart_rate_bpm": 54.2
+    },
+    {
+      "minute": 1099,
+      "hour_of_day": 18.317,
+      "heart_rate_bpm": 54.3
+    },
+    {
+      "minute": 1100,
+      "hour_of_day": 18.333,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1101,
+      "hour_of_day": 18.35,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1102,
+      "hour_of_day": 18.367,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1103,
+      "hour_of_day": 18.383,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1104,
+      "hour_of_day": 18.4,
+      "heart_rate_bpm": 54.7
+    },
+    {
+      "minute": 1105,
+      "hour_of_day": 18.417,
+      "heart_rate_bpm": 55.1
+    },
+    {
+      "minute": 1106,
+      "hour_of_day": 18.433,
+      "heart_rate_bpm": 55.4
+    },
+    {
+      "minute": 1107,
+      "hour_of_day": 18.45,
+      "heart_rate_bpm": 55.6
+    },
+    {
+      "minute": 1108,
+      "hour_of_day": 18.467,
+      "heart_rate_bpm": 56.1
+    },
+    {
+      "minute": 1109,
+      "hour_of_day": 18.483,
+      "heart_rate_bpm": 56.6
+    },
+    {
+      "minute": 1110,
+      "hour_of_day": 18.5,
+      "heart_rate_bpm": 56.8
+    },
+    {
+      "minute": 1111,
+      "hour_of_day": 18.517,
+      "heart_rate_bpm": 57.0
+    },
+    {
+      "minute": 1112,
+      "hour_of_day": 18.533,
+      "heart_rate_bpm": 57.2
+    },
+    {
+      "minute": 1113,
+      "hour_of_day": 18.55,
+      "heart_rate_bpm": 57.2
+    },
+    {
+      "minute": 1114,
+      "hour_of_day": 18.567,
+      "heart_rate_bpm": 57.4
+    },
+    {
+      "minute": 1115,
+      "hour_of_day": 18.583,
+      "heart_rate_bpm": 57.1
+    },
+    {
+      "minute": 1116,
+      "hour_of_day": 18.6,
+      "heart_rate_bpm": 56.8
+    },
+    {
+      "minute": 1117,
+      "hour_of_day": 18.617,
+      "heart_rate_bpm": 56.6
+    },
+    {
+      "minute": 1118,
+      "hour_of_day": 18.633,
+      "heart_rate_bpm": 56.4
+    },
+    {
+      "minute": 1119,
+      "hour_of_day": 18.65,
+      "heart_rate_bpm": 55.9
+    },
+    {
+      "minute": 1120,
+      "hour_of_day": 18.667,
+      "heart_rate_bpm": 55.5
+    },
+    {
+      "minute": 1121,
+      "hour_of_day": 18.683,
+      "heart_rate_bpm": 55.4
+    },
+    {
+      "minute": 1122,
+      "hour_of_day": 18.7,
+      "heart_rate_bpm": 55.1
+    },
+    {
+      "minute": 1123,
+      "hour_of_day": 18.717,
+      "heart_rate_bpm": 54.9
+    },
+    {
+      "minute": 1124,
+      "hour_of_day": 18.733,
+      "heart_rate_bpm": 54.7
+    },
+    {
+      "minute": 1125,
+      "hour_of_day": 18.75,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1126,
+      "hour_of_day": 18.767,
+      "heart_rate_bpm": 54.7
+    },
+    {
+      "minute": 1127,
+      "hour_of_day": 18.783,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 1128,
+      "hour_of_day": 18.8,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 1129,
+      "hour_of_day": 18.817,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1130,
+      "hour_of_day": 18.833,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1131,
+      "hour_of_day": 18.85,
+      "heart_rate_bpm": 54.3
+    },
+    {
+      "minute": 1132,
+      "hour_of_day": 18.867,
+      "heart_rate_bpm": 54.3
+    },
+    {
+      "minute": 1133,
+      "hour_of_day": 18.883,
+      "heart_rate_bpm": 54.3
+    },
+    {
+      "minute": 1134,
+      "hour_of_day": 18.9,
+      "heart_rate_bpm": 54.3
+    },
+    {
+      "minute": 1135,
+      "hour_of_day": 18.917,
+      "heart_rate_bpm": 54.4
+    },
+    {
+      "minute": 1136,
+      "hour_of_day": 18.933,
+      "heart_rate_bpm": 54.4
+    },
+    {
+      "minute": 1137,
+      "hour_of_day": 18.95,
+      "heart_rate_bpm": 54.1
+    },
+    {
+      "minute": 1138,
+      "hour_of_day": 18.967,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1139,
+      "hour_of_day": 18.983,
+      "heart_rate_bpm": 54.4
+    },
+    {
+      "minute": 1140,
+      "hour_of_day": 19.0,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1141,
+      "hour_of_day": 19.017,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1142,
+      "hour_of_day": 19.033,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 1143,
+      "hour_of_day": 19.05,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 1144,
+      "hour_of_day": 19.067,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 1145,
+      "hour_of_day": 19.083,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 1146,
+      "hour_of_day": 19.1,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 1147,
+      "hour_of_day": 19.117,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1148,
+      "hour_of_day": 19.133,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1149,
+      "hour_of_day": 19.15,
+      "heart_rate_bpm": 54.1
+    },
+    {
+      "minute": 1150,
+      "hour_of_day": 19.167,
+      "heart_rate_bpm": 54.1
+    },
+    {
+      "minute": 1151,
+      "hour_of_day": 19.183,
+      "heart_rate_bpm": 54.0
+    },
+    {
+      "minute": 1152,
+      "hour_of_day": 19.2,
+      "heart_rate_bpm": 53.8
+    },
+    {
+      "minute": 1153,
+      "hour_of_day": 19.217,
+      "heart_rate_bpm": 53.6
+    },
+    {
+      "minute": 1154,
+      "hour_of_day": 19.233,
+      "heart_rate_bpm": 53.8
+    },
+    {
+      "minute": 1155,
+      "hour_of_day": 19.25,
+      "heart_rate_bpm": 54.6
+    },
+    {
+      "minute": 1156,
+      "hour_of_day": 19.267,
+      "heart_rate_bpm": 54.5
+    },
+    {
+      "minute": 1157,
+      "hour_of_day": 19.283,
+      "heart_rate_bpm": 54.8
+    },
+    {
+      "minute": 1158,
+      "hour_of_day": 19.3,
+      "heart_rate_bpm": 55.1
+    },
+    {
+      "minute": 1159,
+      "hour_of_day": 19.317,
+      "heart_rate_bpm": 55.4
+    },
+    {
+      "minute": 1160,
+      "hour_of_day": 19.333,
+      "heart_rate_bpm": 55.6
+    },
+    {
+      "minute": 1161,
+      "hour_of_day": 19.35,
+      "heart_rate_bpm": 55.9
+    },
+    {
+      "minute": 1162,
+      "hour_of_day": 19.367,
+      "heart_rate_bpm": 56.3
+    },
+    {
+      "minute": 1163,
+      "hour_of_day": 19.383,
+      "heart_rate_bpm": 56.3
+    },
+    {
+      "minute": 1164,
+      "hour_of_day": 19.4,
+      "heart_rate_bpm": 56.6
+    },
+    {
+      "minute": 1165,
+      "hour_of_day": 19.417,
+      "heart_rate_bpm": 56.7
+    },
+    {
+      "minute": 1166,
+      "hour_of_day": 19.433,
+      "heart_rate_bpm": 56.1
+    },
+    {
+      "minute": 1167,
+      "hour_of_day": 19.45,
+      "heart_rate_bpm": 56.2
+    },
+    {
+      "minute": 1168,
+      "hour_of_day": 19.467,
+      "heart_rate_bpm": 55.8
+    },
+    {
+      "minute": 1169,
+      "hour_of_day": 19.483,
+      "heart_rate_bpm": 55.7
+    },
+    {
+      "minute": 1170,
+      "hour_of_day": 19.5,
+      "heart_rate_bpm": 55.8
+    },
+    {
+      "minute": 1171,
+      "hour_of_day": 19.517,
+      "heart_rate_bpm": 55.6
+    },
+    {
+      "minute": 1172,
+      "hour_of_day": 19.533,
+      "heart_rate_bpm": 55.5
+    },
+    {
+      "minute": 1173,
+      "hour_of_day": 19.55,
+      "heart_rate_bpm": 55.2
+    },
+    {
+      "minute": 1174,
+      "hour_of_day": 19.567,
+      "heart_rate_bpm": 55.3
+    },
+    {
+      "minute": 1175,
+      "hour_of_day": 19.583,
+      "heart_rate_bpm": 55.1
+    },
+    {
+      "minute": 1176,
+      "hour_of_day": 19.6,
+      "heart_rate_bpm": 54.8
+    },
+    {
+      "minute": 1177,
+      "hour_of_day": 19.617,
+      "heart_rate_bpm": 55.2
+    },
+    {
+      "minute": 1178,
+      "hour_of_day": 19.633,
+      "heart_rate_bpm": 55.5
+    },
+    {
+      "minute": 1179,
+      "hour_of_day": 19.65,
+      "heart_rate_bpm": 56.0
+    },
+    {
+      "minute": 1180,
+      "hour_of_day": 19.667,
+      "heart_rate_bpm": 56.2
+    },
+    {
+      "minute": 1181,
+      "hour_of_day": 19.683,
+      "heart_rate_bpm": 56.0
+    },
+    {
+      "minute": 1182,
+      "hour_of_day": 19.7,
+      "heart_rate_bpm": 56.1
+    },
+    {
+      "minute": 1183,
+      "hour_of_day": 19.717,
+      "heart_rate_bpm": 56.3
+    },
+    {
+      "minute": 1184,
+      "hour_of_day": 19.733,
+      "heart_rate_bpm": 56.4
+    },
+    {
+      "minute": 1185,
+      "hour_of_day": 19.75,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 1186,
+      "hour_of_day": 19.767,
+      "heart_rate_bpm": 56.6
+    },
+    {
+      "minute": 1187,
+      "hour_of_day": 19.783,
+      "heart_rate_bpm": 56.9
+    },
+    {
+      "minute": 1188,
+      "hour_of_day": 19.8,
+      "heart_rate_bpm": 57.3
+    },
+    {
+      "minute": 1189,
+      "hour_of_day": 19.817,
+      "heart_rate_bpm": 57.1
+    },
+    {
+      "minute": 1190,
+      "hour_of_day": 19.833,
+      "heart_rate_bpm": 56.9
+    },
+    {
+      "minute": 1191,
+      "hour_of_day": 19.85,
+      "heart_rate_bpm": 56.9
+    },
+    {
+      "minute": 1192,
+      "hour_of_day": 19.867,
+      "heart_rate_bpm": 57.1
+    },
+    {
+      "minute": 1193,
+      "hour_of_day": 19.883,
+      "heart_rate_bpm": 57.5
+    },
+    {
+      "minute": 1194,
+      "hour_of_day": 19.9,
+      "heart_rate_bpm": 58.0
+    },
+    {
+      "minute": 1195,
+      "hour_of_day": 19.917,
+      "heart_rate_bpm": 58.1
+    },
+    {
+      "minute": 1196,
+      "hour_of_day": 19.933,
+      "heart_rate_bpm": 58.2
+    },
+    {
+      "minute": 1197,
+      "hour_of_day": 19.95,
+      "heart_rate_bpm": 58.5
+    },
+    {
+      "minute": 1198,
+      "hour_of_day": 19.967,
+      "heart_rate_bpm": 58.4
+    },
+    {
+      "minute": 1199,
+      "hour_of_day": 19.983,
+      "heart_rate_bpm": 57.7
+    },
+    {
+      "minute": 1200,
+      "hour_of_day": 20.0,
+      "heart_rate_bpm": 57.9
+    },
+    {
+      "minute": 1201,
+      "hour_of_day": 20.017,
+      "heart_rate_bpm": 57.8
+    },
+    {
+      "minute": 1202,
+      "hour_of_day": 20.033,
+      "heart_rate_bpm": 57.7
+    },
+    {
+      "minute": 1203,
+      "hour_of_day": 20.05,
+      "heart_rate_bpm": 57.6
+    },
+    {
+      "minute": 1204,
+      "hour_of_day": 20.067,
+      "heart_rate_bpm": 57.2
+    },
+    {
+      "minute": 1205,
+      "hour_of_day": 20.083,
+      "heart_rate_bpm": 56.5
+    },
+    {
+      "minute": 1206,
+      "hour_of_day": 20.1,
+      "heart_rate_bpm": 56.4
+    },
+    {
+      "minute": 1207,
+      "hour_of_day": 20.117,
+      "heart_rate_bpm": 56.1
+    },
+    {
+      "minute": 1208,
+      "hour_of_day": 20.133,
+      "heart_rate_bpm": 56.0
+    },
+    {
+      "minute": 1209,
+      "hour_of_day": 20.15,
+      "heart_rate_bpm": 55.9
+    },
+    {
+      "minute": 1210,
+      "hour_of_day": 20.167,
+      "heart_rate_bpm": 56.2
+    },
+    {
+      "minute": 1211,
+      "hour_of_day": 20.183,
+      "heart_rate_bpm": 53.7
+    },
+    {
+      "minute": 1212,
+      "hour_of_day": 20.2,
+      "heart_rate_bpm": 55.2
+    },
+    {
+      "minute": 1213,
+      "hour_of_day": 20.217,
+      "heart_rate_bpm": 56.3
+    },
+    {
+      "minute": 1214,
+      "hour_of_day": 20.233,
+      "heart_rate_bpm": 53.5
+    },
+    {
+      "minute": 1215,
+      "hour_of_day": 20.25,
+      "heart_rate_bpm": 53.4
+    },
+    {
+      "minute": 1216,
+      "hour_of_day": 20.267,
+      "heart_rate_bpm": 52.7
+    },
+    {
+      "minute": 1217,
+      "hour_of_day": 20.283,
+      "heart_rate_bpm": 53.2
+    },
+    {
+      "minute": 1218,
+      "hour_of_day": 20.3,
+      "heart_rate_bpm": 49.5
+    },
+    {
+      "minute": 1219,
+      "hour_of_day": 20.317,
+      "heart_rate_bpm": 48.5
+    },
+    {
+      "minute": 1220,
+      "hour_of_day": 20.333,
+      "heart_rate_bpm": 48.4
+    },
+    {
+      "minute": 1221,
+      "hour_of_day": 20.35,
+      "heart_rate_bpm": 47.8
+    },
+    {
+      "minute": 1222,
+      "hour_of_day": 20.367,
+      "heart_rate_bpm": 51.5
+    },
+    {
+      "minute": 1223,
+      "hour_of_day": 20.383,
+      "heart_rate_bpm": 51.9
+    },
+    {
+      "minute": 1224,
+      "hour_of_day": 20.4,
+      "heart_rate_bpm": 55.2
+    },
+    {
+      "minute": 1225,
+      "hour_of_day": 20.417,
+      "heart_rate_bpm": 58.3
+    },
+    {
+      "minute": 1226,
+      "hour_of_day": 20.433,
+      "heart_rate_bpm": 60.7
+    },
+    {
+      "minute": 1227,
+      "hour_of_day": 20.45,
+      "heart_rate_bpm": 64.2
+    },
+    {
+      "minute": 1228,
+      "hour_of_day": 20.467,
+      "heart_rate_bpm": 66.7
+    },
+    {
+      "minute": 1229,
+      "hour_of_day": 20.483,
+      "heart_rate_bpm": 73.0
+    },
+    {
+      "minute": 1230,
+      "hour_of_day": 20.5,
+      "heart_rate_bpm": 76.5
+    },
+    {
+      "minute": 1231,
+      "hour_of_day": 20.517,
+      "heart_rate_bpm": 75.7
+    },
+    {
+      "minute": 1232,
+      "hour_of_day": 20.533,
+      "heart_rate_bpm": 76.6
+    },
+    {
+      "minute": 1233,
+      "hour_of_day": 20.55,
+      "heart_rate_bpm": 76.3
+    },
+    {
+      "minute": 1234,
+      "hour_of_day": 20.567,
+      "heart_rate_bpm": 75.4
+    },
+    {
+      "minute": 1235,
+      "hour_of_day": 20.583,
+      "heart_rate_bpm": 71.8
+    },
+    {
+      "minute": 1236,
+      "hour_of_day": 20.6,
+      "heart_rate_bpm": 72.4
+    },
+    {
+      "minute": 1237,
+      "hour_of_day": 20.617,
+      "heart_rate_bpm": 70.9
+    },
+    {
+      "minute": 1238,
+      "hour_of_day": 20.633,
+      "heart_rate_bpm": 69.0
+    },
+    {
+      "minute": 1239,
+      "hour_of_day": 20.65,
+      "heart_rate_bpm": 66.9
+    },
+    {
+      "minute": 1240,
+      "hour_of_day": 20.667,
+      "heart_rate_bpm": 65.3
+    },
+    {
+      "minute": 1241,
+      "hour_of_day": 20.683,
+      "heart_rate_bpm": 63.6
+    },
+    {
+      "minute": 1242,
+      "hour_of_day": 20.7,
+      "heart_rate_bpm": 65.5
+    },
+    {
+      "minute": 1243,
+      "hour_of_day": 20.717,
+      "heart_rate_bpm": 65.7
+    },
+    {
+      "minute": 1244,
+      "hour_of_day": 20.733,
+      "heart_rate_bpm": 65.1
+    },
+    {
+      "minute": 1245,
+      "hour_of_day": 20.75,
+      "heart_rate_bpm": 65.4
+    },
+    {
+      "minute": 1246,
+      "hour_of_day": 20.767,
+      "heart_rate_bpm": 65.2
+    },
+    {
+      "minute": 1247,
+      "hour_of_day": 20.783,
+      "heart_rate_bpm": 64.6
+    },
+    {
+      "minute": 1248,
+      "hour_of_day": 20.8,
+      "heart_rate_bpm": 63.9
+    },
+    {
+      "minute": 1249,
+      "hour_of_day": 20.817,
+      "heart_rate_bpm": 65.0
+    },
+    {
+      "minute": 1250,
+      "hour_of_day": 20.833,
+      "heart_rate_bpm": 67.5
+    },
+    {
+      "minute": 1251,
+      "hour_of_day": 20.85,
+      "heart_rate_bpm": 71.0
+    },
+    {
+      "minute": 1252,
+      "hour_of_day": 20.867,
+      "heart_rate_bpm": 76.3
+    },
+    {
+      "minute": 1253,
+      "hour_of_day": 20.883,
+      "heart_rate_bpm": 76.6
+    },
+    {
+      "minute": 1254,
+      "hour_of_day": 20.9,
+      "heart_rate_bpm": 76.9
+    },
+    {
+      "minute": 1255,
+      "hour_of_day": 20.917,
+      "heart_rate_bpm": 76.6
+    },
+    {
+      "minute": 1256,
+      "hour_of_day": 20.933,
+      "heart_rate_bpm": 76.6
+    },
+    {
+      "minute": 1257,
+      "hour_of_day": 20.95,
+      "heart_rate_bpm": 78.6
+    },
+    {
+      "minute": 1258,
+      "hour_of_day": 20.967,
+      "heart_rate_bpm": 79.5
+    },
+    {
+      "minute": 1259,
+      "hour_of_day": 20.983,
+      "heart_rate_bpm": 82.2
+    },
+    {
+      "minute": 1260,
+      "hour_of_day": 21.0,
+      "heart_rate_bpm": 82.8
+    },
+    {
+      "minute": 1261,
+      "hour_of_day": 21.017,
+      "heart_rate_bpm": 81.6
+    },
+    {
+      "minute": 1262,
+      "hour_of_day": 21.033,
+      "heart_rate_bpm": 78.7
+    },
+    {
+      "minute": 1263,
+      "hour_of_day": 21.05,
+      "heart_rate_bpm": 73.5
+    },
+    {
+      "minute": 1264,
+      "hour_of_day": 21.067,
+      "heart_rate_bpm": 73.9
+    },
+    {
+      "minute": 1265,
+      "hour_of_day": 21.083,
+      "heart_rate_bpm": 73.7
+    },
+    {
+      "minute": 1266,
+      "hour_of_day": 21.1,
+      "heart_rate_bpm": 75.3
+    },
+    {
+      "minute": 1267,
+      "hour_of_day": 21.117,
+      "heart_rate_bpm": 75.5
+    },
+    {
+      "minute": 1268,
+      "hour_of_day": 21.133,
+      "heart_rate_bpm": 74.2
+    },
+    {
+      "minute": 1269,
+      "hour_of_day": 21.15,
+      "heart_rate_bpm": 74.6
+    },
+    {
+      "minute": 1270,
+      "hour_of_day": 21.167,
+      "heart_rate_bpm": 72.9
+    },
+    {
+      "minute": 1271,
+      "hour_of_day": 21.183,
+      "heart_rate_bpm": 71.5
+    },
+    {
+      "minute": 1272,
+      "hour_of_day": 21.2,
+      "heart_rate_bpm": 70.5
+    },
+    {
+      "minute": 1273,
+      "hour_of_day": 21.217,
+      "heart_rate_bpm": 70.2
+    },
+    {
+      "minute": 1274,
+      "hour_of_day": 21.233,
+      "heart_rate_bpm": 70.7
+    },
+    {
+      "minute": 1275,
+      "hour_of_day": 21.25,
+      "heart_rate_bpm": 70.2
+    },
+    {
+      "minute": 1276,
+      "hour_of_day": 21.267,
+      "heart_rate_bpm": 71.5
+    },
+    {
+      "minute": 1277,
+      "hour_of_day": 21.283,
+      "heart_rate_bpm": 72.6
+    },
+    {
+      "minute": 1278,
+      "hour_of_day": 21.3,
+      "heart_rate_bpm": 73.4
+    },
+    {
+      "minute": 1279,
+      "hour_of_day": 21.317,
+      "heart_rate_bpm": 73.9
+    },
+    {
+      "minute": 1280,
+      "hour_of_day": 21.333,
+      "heart_rate_bpm": 74.0
+    },
+    {
+      "minute": 1281,
+      "hour_of_day": 21.35,
+      "heart_rate_bpm": 74.7
+    },
+    {
+      "minute": 1282,
+      "hour_of_day": 21.367,
+      "heart_rate_bpm": 75.0
+    },
+    {
+      "minute": 1283,
+      "hour_of_day": 21.383,
+      "heart_rate_bpm": 74.9
+    },
+    {
+      "minute": 1284,
+      "hour_of_day": 21.4,
+      "heart_rate_bpm": 75.6
+    },
+    {
+      "minute": 1285,
+      "hour_of_day": 21.417,
+      "heart_rate_bpm": 75.5
+    },
+    {
+      "minute": 1286,
+      "hour_of_day": 21.433,
+      "heart_rate_bpm": 76.4
+    },
+    {
+      "minute": 1287,
+      "hour_of_day": 21.45,
+      "heart_rate_bpm": 76.0
+    },
+    {
+      "minute": 1288,
+      "hour_of_day": 21.467,
+      "heart_rate_bpm": 73.5
+    },
+    {
+      "minute": 1289,
+      "hour_of_day": 21.483,
+      "heart_rate_bpm": 71.7
+    },
+    {
+      "minute": 1290,
+      "hour_of_day": 21.5,
+      "heart_rate_bpm": 69.3
+    },
+    {
+      "minute": 1291,
+      "hour_of_day": 21.517,
+      "heart_rate_bpm": 65.4
+    },
+    {
+      "minute": 1292,
+      "hour_of_day": 21.533,
+      "heart_rate_bpm": 65.9
+    },
+    {
+      "minute": 1293,
+      "hour_of_day": 21.55,
+      "heart_rate_bpm": 66.8
+    },
+    {
+      "minute": 1294,
+      "hour_of_day": 21.567,
+      "heart_rate_bpm": 67.1
+    },
+    {
+      "minute": 1295,
+      "hour_of_day": 21.583,
+      "heart_rate_bpm": 60.5
+    },
+    {
+      "minute": 1296,
+      "hour_of_day": 21.6,
+      "heart_rate_bpm": 59.3
+    },
+    {
+      "minute": 1297,
+      "hour_of_day": 21.617,
+      "heart_rate_bpm": 60.4
+    },
+    {
+      "minute": 1298,
+      "hour_of_day": 21.633,
+      "heart_rate_bpm": 60.6
+    },
+    {
+      "minute": 1299,
+      "hour_of_day": 21.65,
+      "heart_rate_bpm": 61.7
+    },
+    {
+      "minute": 1300,
+      "hour_of_day": 21.667,
+      "heart_rate_bpm": 62.5
+    },
+    {
+      "minute": 1301,
+      "hour_of_day": 21.683,
+      "heart_rate_bpm": 64.7
+    },
+    {
+      "minute": 1302,
+      "hour_of_day": 21.7,
+      "heart_rate_bpm": 68.8
+    },
+    {
+      "minute": 1303,
+      "hour_of_day": 21.717,
+      "heart_rate_bpm": 68.7
+    },
+    {
+      "minute": 1304,
+      "hour_of_day": 21.733,
+      "heart_rate_bpm": 69.3
+    },
+    {
+      "minute": 1305,
+      "hour_of_day": 21.75,
+      "heart_rate_bpm": 69.9
+    },
+    {
+      "minute": 1306,
+      "hour_of_day": 21.767,
+      "heart_rate_bpm": 77.0
+    },
+    {
+      "minute": 1307,
+      "hour_of_day": 21.783,
+      "heart_rate_bpm": 78.9
+    },
+    {
+      "minute": 1308,
+      "hour_of_day": 21.8,
+      "heart_rate_bpm": 78.2
+    },
+    {
+      "minute": 1309,
+      "hour_of_day": 21.817,
+      "heart_rate_bpm": 75.3
+    },
+    {
+      "minute": 1310,
+      "hour_of_day": 21.833,
+      "heart_rate_bpm": 76.0
+    },
+    {
+      "minute": 1311,
+      "hour_of_day": 21.85,
+      "heart_rate_bpm": 77.4
+    },
+    {
+      "minute": 1312,
+      "hour_of_day": 21.867,
+      "heart_rate_bpm": 77.5
+    },
+    {
+      "minute": 1313,
+      "hour_of_day": 21.883,
+      "heart_rate_bpm": 77.4
+    },
+    {
+      "minute": 1314,
+      "hour_of_day": 21.9,
+      "heart_rate_bpm": 74.4
+    },
+    {
+      "minute": 1315,
+      "hour_of_day": 21.917,
+      "heart_rate_bpm": 72.3
+    },
+    {
+      "minute": 1316,
+      "hour_of_day": 21.933,
+      "heart_rate_bpm": 69.8
+    },
+    {
+      "minute": 1317,
+      "hour_of_day": 21.95,
+      "heart_rate_bpm": 69.3
+    },
+    {
+      "minute": 1318,
+      "hour_of_day": 21.967,
+      "heart_rate_bpm": 69.0
+    },
+    {
+      "minute": 1319,
+      "hour_of_day": 21.983,
+      "heart_rate_bpm": 68.8
+    },
+    {
+      "minute": 1320,
+      "hour_of_day": 22.0,
+      "heart_rate_bpm": 71.8
+    },
+    {
+      "minute": 1321,
+      "hour_of_day": 22.017,
+      "heart_rate_bpm": 71.5
+    },
+    {
+      "minute": 1322,
+      "hour_of_day": 22.033,
+      "heart_rate_bpm": 69.6
+    },
+    {
+      "minute": 1323,
+      "hour_of_day": 22.05,
+      "heart_rate_bpm": 69.5
+    },
+    {
+      "minute": 1324,
+      "hour_of_day": 22.067,
+      "heart_rate_bpm": 69.4
+    },
+    {
+      "minute": 1325,
+      "hour_of_day": 22.083,
+      "heart_rate_bpm": 71.5
+    },
+    {
+      "minute": 1326,
+      "hour_of_day": 22.1,
+      "heart_rate_bpm": 72.6
+    },
+    {
+      "minute": 1327,
+      "hour_of_day": 22.117,
+      "heart_rate_bpm": 74.8
+    },
+    {
+      "minute": 1328,
+      "hour_of_day": 22.133,
+      "heart_rate_bpm": 75.0
+    },
+    {
+      "minute": 1329,
+      "hour_of_day": 22.15,
+      "heart_rate_bpm": 75.3
+    },
+    {
+      "minute": 1330,
+      "hour_of_day": 22.167,
+      "heart_rate_bpm": 74.8
+    },
+    {
+      "minute": 1331,
+      "hour_of_day": 22.183,
+      "heart_rate_bpm": 73.0
+    },
+    {
+      "minute": 1332,
+      "hour_of_day": 22.2,
+      "heart_rate_bpm": 73.3
+    },
+    {
+      "minute": 1333,
+      "hour_of_day": 22.217,
+      "heart_rate_bpm": 73.8
+    },
+    {
+      "minute": 1334,
+      "hour_of_day": 22.233,
+      "heart_rate_bpm": 74.3
+    },
+    {
+      "minute": 1335,
+      "hour_of_day": 22.25,
+      "heart_rate_bpm": 73.5
+    },
+    {
+      "minute": 1336,
+      "hour_of_day": 22.267,
+      "heart_rate_bpm": 73.9
+    },
+    {
+      "minute": 1337,
+      "hour_of_day": 22.283,
+      "heart_rate_bpm": 73.5
+    },
+    {
+      "minute": 1338,
+      "hour_of_day": 22.3,
+      "heart_rate_bpm": 72.7
+    },
+    {
+      "minute": 1339,
+      "hour_of_day": 22.317,
+      "heart_rate_bpm": 72.4
+    },
+    {
+      "minute": 1340,
+      "hour_of_day": 22.333,
+      "heart_rate_bpm": 71.8
+    },
+    {
+      "minute": 1341,
+      "hour_of_day": 22.35,
+      "heart_rate_bpm": 71.8
+    },
+    {
+      "minute": 1342,
+      "hour_of_day": 22.367,
+      "heart_rate_bpm": 73.1
+    },
+    {
+      "minute": 1343,
+      "hour_of_day": 22.383,
+      "heart_rate_bpm": 72.5
+    },
+    {
+      "minute": 1344,
+      "hour_of_day": 22.4,
+      "heart_rate_bpm": 72.3
+    },
+    {
+      "minute": 1345,
+      "hour_of_day": 22.417,
+      "heart_rate_bpm": 71.6
+    },
+    {
+      "minute": 1346,
+      "hour_of_day": 22.433,
+      "heart_rate_bpm": 72.7
+    },
+    {
+      "minute": 1347,
+      "hour_of_day": 22.45,
+      "heart_rate_bpm": 72.9
+    },
+    {
+      "minute": 1348,
+      "hour_of_day": 22.467,
+      "heart_rate_bpm": 72.6
+    },
+    {
+      "minute": 1349,
+      "hour_of_day": 22.483,
+      "heart_rate_bpm": 72.6
+    },
+    {
+      "minute": 1350,
+      "hour_of_day": 22.5,
+      "heart_rate_bpm": 72.3
+    },
+    {
+      "minute": 1351,
+      "hour_of_day": 22.517,
+      "heart_rate_bpm": 72.5
+    },
+    {
+      "minute": 1352,
+      "hour_of_day": 22.533,
+      "heart_rate_bpm": 72.1
+    },
+    {
+      "minute": 1353,
+      "hour_of_day": 22.55,
+      "heart_rate_bpm": 72.0
+    },
+    {
+      "minute": 1354,
+      "hour_of_day": 22.567,
+      "heart_rate_bpm": 70.9
+    },
+    {
+      "minute": 1355,
+      "hour_of_day": 22.583,
+      "heart_rate_bpm": 71.4
+    },
+    {
+      "minute": 1356,
+      "hour_of_day": 22.6,
+      "heart_rate_bpm": 70.1
+    },
+    {
+      "minute": 1357,
+      "hour_of_day": 22.617,
+      "heart_rate_bpm": 69.6
+    },
+    {
+      "minute": 1358,
+      "hour_of_day": 22.633,
+      "heart_rate_bpm": 68.5
+    },
+    {
+      "minute": 1359,
+      "hour_of_day": 22.65,
+      "heart_rate_bpm": 68.6
+    },
+    {
+      "minute": 1360,
+      "hour_of_day": 22.667,
+      "heart_rate_bpm": 69.0
+    },
+    {
+      "minute": 1361,
+      "hour_of_day": 22.683,
+      "heart_rate_bpm": 69.7
+    },
+    {
+      "minute": 1362,
+      "hour_of_day": 22.7,
+      "heart_rate_bpm": 69.0
+    },
+    {
+      "minute": 1363,
+      "hour_of_day": 22.717,
+      "heart_rate_bpm": 69.5
+    },
+    {
+      "minute": 1364,
+      "hour_of_day": 22.733,
+      "heart_rate_bpm": 69.4
+    },
+    {
+      "minute": 1365,
+      "hour_of_day": 22.75,
+      "heart_rate_bpm": 70.5
+    },
+    {
+      "minute": 1366,
+      "hour_of_day": 22.767,
+      "heart_rate_bpm": 70.0
+    },
+    {
+      "minute": 1367,
+      "hour_of_day": 22.783,
+      "heart_rate_bpm": 71.1
+    },
+    {
+      "minute": 1368,
+      "hour_of_day": 22.8,
+      "heart_rate_bpm": 69.4
+    },
+    {
+      "minute": 1369,
+      "hour_of_day": 22.817,
+      "heart_rate_bpm": 69.8
+    },
+    {
+      "minute": 1370,
+      "hour_of_day": 22.833,
+      "heart_rate_bpm": 69.2
+    },
+    {
+      "minute": 1371,
+      "hour_of_day": 22.85,
+      "heart_rate_bpm": 69.1
+    },
+    {
+      "minute": 1372,
+      "hour_of_day": 22.867,
+      "heart_rate_bpm": 67.8
+    },
+    {
+      "minute": 1373,
+      "hour_of_day": 22.883,
+      "heart_rate_bpm": 68.1
+    },
+    {
+      "minute": 1374,
+      "hour_of_day": 22.9,
+      "heart_rate_bpm": 67.0
+    },
+    {
+      "minute": 1375,
+      "hour_of_day": 22.917,
+      "heart_rate_bpm": 66.8
+    },
+    {
+      "minute": 1376,
+      "hour_of_day": 22.933,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 1377,
+      "hour_of_day": 22.95,
+      "heart_rate_bpm": 65.8
+    },
+    {
+      "minute": 1378,
+      "hour_of_day": 22.967,
+      "heart_rate_bpm": 65.9
+    },
+    {
+      "minute": 1379,
+      "hour_of_day": 22.983,
+      "heart_rate_bpm": 67.0
+    },
+    {
+      "minute": 1380,
+      "hour_of_day": 23.0,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 1381,
+      "hour_of_day": 23.017,
+      "heart_rate_bpm": 67.1
+    },
+    {
+      "minute": 1382,
+      "hour_of_day": 23.033,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 1383,
+      "hour_of_day": 23.05,
+      "heart_rate_bpm": 67.1
+    },
+    {
+      "minute": 1384,
+      "hour_of_day": 23.067,
+      "heart_rate_bpm": 67.1
+    },
+    {
+      "minute": 1385,
+      "hour_of_day": 23.083,
+      "heart_rate_bpm": 67.4
+    },
+    {
+      "minute": 1386,
+      "hour_of_day": 23.1,
+      "heart_rate_bpm": 66.6
+    },
+    {
+      "minute": 1387,
+      "hour_of_day": 23.117,
+      "heart_rate_bpm": 67.1
+    },
+    {
+      "minute": 1388,
+      "hour_of_day": 23.133,
+      "heart_rate_bpm": 67.6
+    },
+    {
+      "minute": 1389,
+      "hour_of_day": 23.15,
+      "heart_rate_bpm": 67.7
+    },
+    {
+      "minute": 1390,
+      "hour_of_day": 23.167,
+      "heart_rate_bpm": 69.0
+    },
+    {
+      "minute": 1391,
+      "hour_of_day": 23.183,
+      "heart_rate_bpm": 69.3
+    },
+    {
+      "minute": 1392,
+      "hour_of_day": 23.2,
+      "heart_rate_bpm": 68.0
+    },
+    {
+      "minute": 1393,
+      "hour_of_day": 23.217,
+      "heart_rate_bpm": 68.5
+    },
+    {
+      "minute": 1394,
+      "hour_of_day": 23.233,
+      "heart_rate_bpm": 68.0
+    },
+    {
+      "minute": 1395,
+      "hour_of_day": 23.25,
+      "heart_rate_bpm": 68.1
+    },
+    {
+      "minute": 1396,
+      "hour_of_day": 23.267,
+      "heart_rate_bpm": 68.4
+    },
+    {
+      "minute": 1397,
+      "hour_of_day": 23.283,
+      "heart_rate_bpm": 68.7
+    },
+    {
+      "minute": 1398,
+      "hour_of_day": 23.3,
+      "heart_rate_bpm": 68.5
+    },
+    {
+      "minute": 1399,
+      "hour_of_day": 23.317,
+      "heart_rate_bpm": 69.1
+    },
+    {
+      "minute": 1400,
+      "hour_of_day": 23.333,
+      "heart_rate_bpm": 68.5
+    },
+    {
+      "minute": 1401,
+      "hour_of_day": 23.35,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 1402,
+      "hour_of_day": 23.367,
+      "heart_rate_bpm": 66.5
+    },
+    {
+      "minute": 1403,
+      "hour_of_day": 23.383,
+      "heart_rate_bpm": 67.6
+    },
+    {
+      "minute": 1404,
+      "hour_of_day": 23.4,
+      "heart_rate_bpm": 68.0
+    },
+    {
+      "minute": 1405,
+      "hour_of_day": 23.417,
+      "heart_rate_bpm": 67.9
+    },
+    {
+      "minute": 1406,
+      "hour_of_day": 23.433,
+      "heart_rate_bpm": 66.7
+    }
+  ],
+  "source": {
+    "name": "PhysioNet \u2014 MIT-BIH Normal Sinus Rhythm Database",
+    "url": "https://physionet.org/content/nsrdb/1.0.0/16272",
+    "fetched_at": "2026-04-24T19:31:53.560077+00:00"
+  }
+}

@@ -1,0 +1,3470 @@
+{
+  "dim": "mei_index",
+  "name": "Multivariate ENSO Index (MEI v2)",
+  "description": "Two-month running mean of combined SST, sea-level pressure, zonal & meridional surface wind, and OLR over the tropical Pacific.",
+  "unit": "standardized (dimensionless, ~\u00b13 range)",
+  "cadence": "bi-monthly (reported as monthly rolling)",
+  "rows": [
+    {
+      "year": 1979,
+      "month": 1,
+      "decdate": 1979.0417,
+      "mei_index": 0.46
+    },
+    {
+      "year": 1979,
+      "month": 2,
+      "decdate": 1979.125,
+      "mei_index": 0.29
+    },
+    {
+      "year": 1979,
+      "month": 3,
+      "decdate": 1979.2083,
+      "mei_index": -0.05
+    },
+    {
+      "year": 1979,
+      "month": 4,
+      "decdate": 1979.2917,
+      "mei_index": 0.22
+    },
+    {
+      "year": 1979,
+      "month": 5,
+      "decdate": 1979.375,
+      "mei_index": 0.27
+    },
+    {
+      "year": 1979,
+      "month": 6,
+      "decdate": 1979.4583,
+      "mei_index": -0.11
+    },
+    {
+      "year": 1979,
+      "month": 7,
+      "decdate": 1979.5417,
+      "mei_index": -0.1
+    },
+    {
+      "year": 1979,
+      "month": 8,
+      "decdate": 1979.625,
+      "mei_index": 0.47
+    },
+    {
+      "year": 1979,
+      "month": 9,
+      "decdate": 1979.7083,
+      "mei_index": 0.38
+    },
+    {
+      "year": 1979,
+      "month": 10,
+      "decdate": 1979.7917,
+      "mei_index": 0.23
+    },
+    {
+      "year": 1979,
+      "month": 11,
+      "decdate": 1979.875,
+      "mei_index": 0.53
+    },
+    {
+      "year": 1979,
+      "month": 12,
+      "decdate": 1979.9583,
+      "mei_index": 0.63
+    },
+    {
+      "year": 1980,
+      "month": 1,
+      "decdate": 1980.0417,
+      "mei_index": 0.33
+    },
+    {
+      "year": 1980,
+      "month": 2,
+      "decdate": 1980.125,
+      "mei_index": 0.21
+    },
+    {
+      "year": 1980,
+      "month": 3,
+      "decdate": 1980.2083,
+      "mei_index": 0.39
+    },
+    {
+      "year": 1980,
+      "month": 4,
+      "decdate": 1980.2917,
+      "mei_index": 0.5
+    },
+    {
+      "year": 1980,
+      "month": 5,
+      "decdate": 1980.375,
+      "mei_index": 0.45
+    },
+    {
+      "year": 1980,
+      "month": 6,
+      "decdate": 1980.4583,
+      "mei_index": 0.55
+    },
+    {
+      "year": 1980,
+      "month": 7,
+      "decdate": 1980.5417,
+      "mei_index": 0.47
+    },
+    {
+      "year": 1980,
+      "month": 8,
+      "decdate": 1980.625,
+      "mei_index": 0.03
+    },
+    {
+      "year": 1980,
+      "month": 9,
+      "decdate": 1980.7083,
+      "mei_index": 0.12
+    },
+    {
+      "year": 1980,
+      "month": 10,
+      "decdate": 1980.7917,
+      "mei_index": 0.03
+    },
+    {
+      "year": 1980,
+      "month": 11,
+      "decdate": 1980.875,
+      "mei_index": -0.08
+    },
+    {
+      "year": 1980,
+      "month": 12,
+      "decdate": 1980.9583,
+      "mei_index": -0.12
+    },
+    {
+      "year": 1981,
+      "month": 1,
+      "decdate": 1981.0417,
+      "mei_index": -0.35
+    },
+    {
+      "year": 1981,
+      "month": 2,
+      "decdate": 1981.125,
+      "mei_index": -0.23
+    },
+    {
+      "year": 1981,
+      "month": 3,
+      "decdate": 1981.2083,
+      "mei_index": 0.33
+    },
+    {
+      "year": 1981,
+      "month": 4,
+      "decdate": 1981.2917,
+      "mei_index": 0.42
+    },
+    {
+      "year": 1981,
+      "month": 5,
+      "decdate": 1981.375,
+      "mei_index": -0.24
+    },
+    {
+      "year": 1981,
+      "month": 6,
+      "decdate": 1981.4583,
+      "mei_index": -0.69
+    },
+    {
+      "year": 1981,
+      "month": 7,
+      "decdate": 1981.5417,
+      "mei_index": -0.6
+    },
+    {
+      "year": 1981,
+      "month": 8,
+      "decdate": 1981.625,
+      "mei_index": -0.33
+    },
+    {
+      "year": 1981,
+      "month": 9,
+      "decdate": 1981.7083,
+      "mei_index": -0.06
+    },
+    {
+      "year": 1981,
+      "month": 10,
+      "decdate": 1981.7917,
+      "mei_index": -0.16
+    },
+    {
+      "year": 1981,
+      "month": 11,
+      "decdate": 1981.875,
+      "mei_index": -0.27
+    },
+    {
+      "year": 1981,
+      "month": 12,
+      "decdate": 1981.9583,
+      "mei_index": -0.2
+    },
+    {
+      "year": 1982,
+      "month": 1,
+      "decdate": 1982.0417,
+      "mei_index": -0.43
+    },
+    {
+      "year": 1982,
+      "month": 2,
+      "decdate": 1982.125,
+      "mei_index": -0.5
+    },
+    {
+      "year": 1982,
+      "month": 3,
+      "decdate": 1982.2083,
+      "mei_index": -0.28
+    },
+    {
+      "year": 1982,
+      "month": 4,
+      "decdate": 1982.2917,
+      "mei_index": -0.37
+    },
+    {
+      "year": 1982,
+      "month": 5,
+      "decdate": 1982.375,
+      "mei_index": -0.11
+    },
+    {
+      "year": 1982,
+      "month": 6,
+      "decdate": 1982.4583,
+      "mei_index": 0.63
+    },
+    {
+      "year": 1982,
+      "month": 7,
+      "decdate": 1982.5417,
+      "mei_index": 1.65
+    },
+    {
+      "year": 1982,
+      "month": 8,
+      "decdate": 1982.625,
+      "mei_index": 1.91
+    },
+    {
+      "year": 1982,
+      "month": 9,
+      "decdate": 1982.7083,
+      "mei_index": 1.68
+    },
+    {
+      "year": 1982,
+      "month": 10,
+      "decdate": 1982.7917,
+      "mei_index": 1.77
+    },
+    {
+      "year": 1982,
+      "month": 11,
+      "decdate": 1982.875,
+      "mei_index": 2.13
+    },
+    {
+      "year": 1982,
+      "month": 12,
+      "decdate": 1982.9583,
+      "mei_index": 2.36
+    },
+    {
+      "year": 1983,
+      "month": 1,
+      "decdate": 1983.0417,
+      "mei_index": 2.47
+    },
+    {
+      "year": 1983,
+      "month": 2,
+      "decdate": 1983.125,
+      "mei_index": 2.66
+    },
+    {
+      "year": 1983,
+      "month": 3,
+      "decdate": 1983.2083,
+      "mei_index": 2.6
+    },
+    {
+      "year": 1983,
+      "month": 4,
+      "decdate": 1983.2917,
+      "mei_index": 2.75
+    },
+    {
+      "year": 1983,
+      "month": 5,
+      "decdate": 1983.375,
+      "mei_index": 2.85
+    },
+    {
+      "year": 1983,
+      "month": 6,
+      "decdate": 1983.4583,
+      "mei_index": 1.96
+    },
+    {
+      "year": 1983,
+      "month": 7,
+      "decdate": 1983.5417,
+      "mei_index": 0.63
+    },
+    {
+      "year": 1983,
+      "month": 8,
+      "decdate": 1983.625,
+      "mei_index": -0.17
+    },
+    {
+      "year": 1983,
+      "month": 9,
+      "decdate": 1983.7083,
+      "mei_index": -0.5
+    },
+    {
+      "year": 1983,
+      "month": 10,
+      "decdate": 1983.7917,
+      "mei_index": -0.53
+    },
+    {
+      "year": 1983,
+      "month": 11,
+      "decdate": 1983.875,
+      "mei_index": -0.47
+    },
+    {
+      "year": 1983,
+      "month": 12,
+      "decdate": 1983.9583,
+      "mei_index": -0.5
+    },
+    {
+      "year": 1984,
+      "month": 1,
+      "decdate": 1984.0417,
+      "mei_index": -0.55
+    },
+    {
+      "year": 1984,
+      "month": 2,
+      "decdate": 1984.125,
+      "mei_index": -0.56
+    },
+    {
+      "year": 1984,
+      "month": 3,
+      "decdate": 1984.2083,
+      "mei_index": -0.17
+    },
+    {
+      "year": 1984,
+      "month": 4,
+      "decdate": 1984.2917,
+      "mei_index": 0.06
+    },
+    {
+      "year": 1984,
+      "month": 5,
+      "decdate": 1984.375,
+      "mei_index": -0.46
+    },
+    {
+      "year": 1984,
+      "month": 6,
+      "decdate": 1984.4583,
+      "mei_index": -0.69
+    },
+    {
+      "year": 1984,
+      "month": 7,
+      "decdate": 1984.5417,
+      "mei_index": -0.35
+    },
+    {
+      "year": 1984,
+      "month": 8,
+      "decdate": 1984.625,
+      "mei_index": -0.19
+    },
+    {
+      "year": 1984,
+      "month": 9,
+      "decdate": 1984.7083,
+      "mei_index": -0.14
+    },
+    {
+      "year": 1984,
+      "month": 10,
+      "decdate": 1984.7917,
+      "mei_index": -0.19
+    },
+    {
+      "year": 1984,
+      "month": 11,
+      "decdate": 1984.875,
+      "mei_index": -0.58
+    },
+    {
+      "year": 1984,
+      "month": 12,
+      "decdate": 1984.9583,
+      "mei_index": -0.29
+    },
+    {
+      "year": 1985,
+      "month": 1,
+      "decdate": 1985.0417,
+      "mei_index": -0.26
+    },
+    {
+      "year": 1985,
+      "month": 2,
+      "decdate": 1985.125,
+      "mei_index": -0.58
+    },
+    {
+      "year": 1985,
+      "month": 3,
+      "decdate": 1985.2083,
+      "mei_index": -0.6
+    },
+    {
+      "year": 1985,
+      "month": 4,
+      "decdate": 1985.2917,
+      "mei_index": -0.77
+    },
+    {
+      "year": 1985,
+      "month": 5,
+      "decdate": 1985.375,
+      "mei_index": -1.23
+    },
+    {
+      "year": 1985,
+      "month": 6,
+      "decdate": 1985.4583,
+      "mei_index": -0.67
+    },
+    {
+      "year": 1985,
+      "month": 7,
+      "decdate": 1985.5417,
+      "mei_index": -0.1
+    },
+    {
+      "year": 1985,
+      "month": 8,
+      "decdate": 1985.625,
+      "mei_index": -0.49
+    },
+    {
+      "year": 1985,
+      "month": 9,
+      "decdate": 1985.7083,
+      "mei_index": -0.56
+    },
+    {
+      "year": 1985,
+      "month": 10,
+      "decdate": 1985.7917,
+      "mei_index": -0.08
+    },
+    {
+      "year": 1985,
+      "month": 11,
+      "decdate": 1985.875,
+      "mei_index": -0.06
+    },
+    {
+      "year": 1985,
+      "month": 12,
+      "decdate": 1985.9583,
+      "mei_index": -0.42
+    },
+    {
+      "year": 1986,
+      "month": 1,
+      "decdate": 1986.0417,
+      "mei_index": -0.4
+    },
+    {
+      "year": 1986,
+      "month": 2,
+      "decdate": 1986.125,
+      "mei_index": -0.34
+    },
+    {
+      "year": 1986,
+      "month": 3,
+      "decdate": 1986.2083,
+      "mei_index": -0.39
+    },
+    {
+      "year": 1986,
+      "month": 4,
+      "decdate": 1986.2917,
+      "mei_index": -0.53
+    },
+    {
+      "year": 1986,
+      "month": 5,
+      "decdate": 1986.375,
+      "mei_index": -0.26
+    },
+    {
+      "year": 1986,
+      "month": 6,
+      "decdate": 1986.4583,
+      "mei_index": 0.02
+    },
+    {
+      "year": 1986,
+      "month": 7,
+      "decdate": 1986.5417,
+      "mei_index": 0.41
+    },
+    {
+      "year": 1986,
+      "month": 8,
+      "decdate": 1986.625,
+      "mei_index": 0.97
+    },
+    {
+      "year": 1986,
+      "month": 9,
+      "decdate": 1986.7083,
+      "mei_index": 1.29
+    },
+    {
+      "year": 1986,
+      "month": 10,
+      "decdate": 1986.7917,
+      "mei_index": 0.56
+    },
+    {
+      "year": 1986,
+      "month": 11,
+      "decdate": 1986.875,
+      "mei_index": 0.64
+    },
+    {
+      "year": 1986,
+      "month": 12,
+      "decdate": 1986.9583,
+      "mei_index": 1.06
+    },
+    {
+      "year": 1987,
+      "month": 1,
+      "decdate": 1987.0417,
+      "mei_index": 1.03
+    },
+    {
+      "year": 1987,
+      "month": 2,
+      "decdate": 1987.125,
+      "mei_index": 1.16
+    },
+    {
+      "year": 1987,
+      "month": 3,
+      "decdate": 1987.2083,
+      "mei_index": 1.57
+    },
+    {
+      "year": 1987,
+      "month": 4,
+      "decdate": 1987.2917,
+      "mei_index": 1.75
+    },
+    {
+      "year": 1987,
+      "month": 5,
+      "decdate": 1987.375,
+      "mei_index": 1.97
+    },
+    {
+      "year": 1987,
+      "month": 6,
+      "decdate": 1987.4583,
+      "mei_index": 2.07
+    },
+    {
+      "year": 1987,
+      "month": 7,
+      "decdate": 1987.5417,
+      "mei_index": 1.88
+    },
+    {
+      "year": 1987,
+      "month": 8,
+      "decdate": 1987.625,
+      "mei_index": 1.46
+    },
+    {
+      "year": 1987,
+      "month": 9,
+      "decdate": 1987.7083,
+      "mei_index": 1.26
+    },
+    {
+      "year": 1987,
+      "month": 10,
+      "decdate": 1987.7917,
+      "mei_index": 1.18
+    },
+    {
+      "year": 1987,
+      "month": 11,
+      "decdate": 1987.875,
+      "mei_index": 0.91
+    },
+    {
+      "year": 1987,
+      "month": 12,
+      "decdate": 1987.9583,
+      "mei_index": 0.79
+    },
+    {
+      "year": 1988,
+      "month": 1,
+      "decdate": 1988.0417,
+      "mei_index": 0.63
+    },
+    {
+      "year": 1988,
+      "month": 2,
+      "decdate": 1988.125,
+      "mei_index": 0.33
+    },
+    {
+      "year": 1988,
+      "month": 3,
+      "decdate": 1988.2083,
+      "mei_index": 0.17
+    },
+    {
+      "year": 1988,
+      "month": 4,
+      "decdate": 1988.2917,
+      "mei_index": -0.01
+    },
+    {
+      "year": 1988,
+      "month": 5,
+      "decdate": 1988.375,
+      "mei_index": -0.39
+    },
+    {
+      "year": 1988,
+      "month": 6,
+      "decdate": 1988.4583,
+      "mei_index": -1.18
+    },
+    {
+      "year": 1988,
+      "month": 7,
+      "decdate": 1988.5417,
+      "mei_index": -1.77
+    },
+    {
+      "year": 1988,
+      "month": 8,
+      "decdate": 1988.625,
+      "mei_index": -1.81
+    },
+    {
+      "year": 1988,
+      "month": 9,
+      "decdate": 1988.7083,
+      "mei_index": -1.81
+    },
+    {
+      "year": 1988,
+      "month": 10,
+      "decdate": 1988.7917,
+      "mei_index": -1.6
+    },
+    {
+      "year": 1988,
+      "month": 11,
+      "decdate": 1988.875,
+      "mei_index": -1.71
+    },
+    {
+      "year": 1988,
+      "month": 12,
+      "decdate": 1988.9583,
+      "mei_index": -1.55
+    },
+    {
+      "year": 1989,
+      "month": 1,
+      "decdate": 1989.0417,
+      "mei_index": -1.12
+    },
+    {
+      "year": 1989,
+      "month": 2,
+      "decdate": 1989.125,
+      "mei_index": -1.1
+    },
+    {
+      "year": 1989,
+      "month": 3,
+      "decdate": 1989.2083,
+      "mei_index": -1.24
+    },
+    {
+      "year": 1989,
+      "month": 4,
+      "decdate": 1989.2917,
+      "mei_index": -1.09
+    },
+    {
+      "year": 1989,
+      "month": 5,
+      "decdate": 1989.375,
+      "mei_index": -1.03
+    },
+    {
+      "year": 1989,
+      "month": 6,
+      "decdate": 1989.4583,
+      "mei_index": -1.0
+    },
+    {
+      "year": 1989,
+      "month": 7,
+      "decdate": 1989.5417,
+      "mei_index": -1.08
+    },
+    {
+      "year": 1989,
+      "month": 8,
+      "decdate": 1989.625,
+      "mei_index": -0.66
+    },
+    {
+      "year": 1989,
+      "month": 9,
+      "decdate": 1989.7083,
+      "mei_index": -0.53
+    },
+    {
+      "year": 1989,
+      "month": 10,
+      "decdate": 1989.7917,
+      "mei_index": -0.49
+    },
+    {
+      "year": 1989,
+      "month": 11,
+      "decdate": 1989.875,
+      "mei_index": -0.36
+    },
+    {
+      "year": 1989,
+      "month": 12,
+      "decdate": 1989.9583,
+      "mei_index": -0.07
+    },
+    {
+      "year": 1990,
+      "month": 1,
+      "decdate": 1990.0417,
+      "mei_index": 0.13
+    },
+    {
+      "year": 1990,
+      "month": 2,
+      "decdate": 1990.125,
+      "mei_index": 0.45
+    },
+    {
+      "year": 1990,
+      "month": 3,
+      "decdate": 1990.2083,
+      "mei_index": 0.61
+    },
+    {
+      "year": 1990,
+      "month": 4,
+      "decdate": 1990.2917,
+      "mei_index": 0.17
+    },
+    {
+      "year": 1990,
+      "month": 5,
+      "decdate": 1990.375,
+      "mei_index": 0.08
+    },
+    {
+      "year": 1990,
+      "month": 6,
+      "decdate": 1990.4583,
+      "mei_index": 0.04
+    },
+    {
+      "year": 1990,
+      "month": 7,
+      "decdate": 1990.5417,
+      "mei_index": 0.13
+    },
+    {
+      "year": 1990,
+      "month": 8,
+      "decdate": 1990.625,
+      "mei_index": 0.02
+    },
+    {
+      "year": 1990,
+      "month": 9,
+      "decdate": 1990.7083,
+      "mei_index": 0.23
+    },
+    {
+      "year": 1990,
+      "month": 10,
+      "decdate": 1990.7917,
+      "mei_index": -0.06
+    },
+    {
+      "year": 1990,
+      "month": 11,
+      "decdate": 1990.875,
+      "mei_index": 0.12
+    },
+    {
+      "year": 1990,
+      "month": 12,
+      "decdate": 1990.9583,
+      "mei_index": 0.31
+    },
+    {
+      "year": 1991,
+      "month": 1,
+      "decdate": 1991.0417,
+      "mei_index": 0.19
+    },
+    {
+      "year": 1991,
+      "month": 2,
+      "decdate": 1991.125,
+      "mei_index": 0.09
+    },
+    {
+      "year": 1991,
+      "month": 3,
+      "decdate": 1991.2083,
+      "mei_index": 0.21
+    },
+    {
+      "year": 1991,
+      "month": 4,
+      "decdate": 1991.2917,
+      "mei_index": 0.2
+    },
+    {
+      "year": 1991,
+      "month": 5,
+      "decdate": 1991.375,
+      "mei_index": 0.36
+    },
+    {
+      "year": 1991,
+      "month": 6,
+      "decdate": 1991.4583,
+      "mei_index": 0.97
+    },
+    {
+      "year": 1991,
+      "month": 7,
+      "decdate": 1991.5417,
+      "mei_index": 0.91
+    },
+    {
+      "year": 1991,
+      "month": 8,
+      "decdate": 1991.625,
+      "mei_index": 0.37
+    },
+    {
+      "year": 1991,
+      "month": 9,
+      "decdate": 1991.7083,
+      "mei_index": 0.53
+    },
+    {
+      "year": 1991,
+      "month": 10,
+      "decdate": 1991.7917,
+      "mei_index": 0.97
+    },
+    {
+      "year": 1991,
+      "month": 11,
+      "decdate": 1991.875,
+      "mei_index": 1.04
+    },
+    {
+      "year": 1991,
+      "month": 12,
+      "decdate": 1991.9583,
+      "mei_index": 1.23
+    },
+    {
+      "year": 1992,
+      "month": 1,
+      "decdate": 1992.0417,
+      "mei_index": 1.68
+    },
+    {
+      "year": 1992,
+      "month": 2,
+      "decdate": 1992.125,
+      "mei_index": 1.59
+    },
+    {
+      "year": 1992,
+      "month": 3,
+      "decdate": 1992.2083,
+      "mei_index": 1.72
+    },
+    {
+      "year": 1992,
+      "month": 4,
+      "decdate": 1992.2917,
+      "mei_index": 1.98
+    },
+    {
+      "year": 1992,
+      "month": 5,
+      "decdate": 1992.375,
+      "mei_index": 1.68
+    },
+    {
+      "year": 1992,
+      "month": 6,
+      "decdate": 1992.4583,
+      "mei_index": 1.51
+    },
+    {
+      "year": 1992,
+      "month": 7,
+      "decdate": 1992.5417,
+      "mei_index": 0.61
+    },
+    {
+      "year": 1992,
+      "month": 8,
+      "decdate": 1992.625,
+      "mei_index": -0.02
+    },
+    {
+      "year": 1992,
+      "month": 9,
+      "decdate": 1992.7083,
+      "mei_index": 0.4
+    },
+    {
+      "year": 1992,
+      "month": 10,
+      "decdate": 1992.7917,
+      "mei_index": 0.67
+    },
+    {
+      "year": 1992,
+      "month": 11,
+      "decdate": 1992.875,
+      "mei_index": 0.62
+    },
+    {
+      "year": 1992,
+      "month": 12,
+      "decdate": 1992.9583,
+      "mei_index": 0.73
+    },
+    {
+      "year": 1993,
+      "month": 1,
+      "decdate": 1993.0417,
+      "mei_index": 0.79
+    },
+    {
+      "year": 1993,
+      "month": 2,
+      "decdate": 1993.125,
+      "mei_index": 0.9
+    },
+    {
+      "year": 1993,
+      "month": 3,
+      "decdate": 1993.2083,
+      "mei_index": 0.77
+    },
+    {
+      "year": 1993,
+      "month": 4,
+      "decdate": 1993.2917,
+      "mei_index": 0.99
+    },
+    {
+      "year": 1993,
+      "month": 5,
+      "decdate": 1993.375,
+      "mei_index": 1.48
+    },
+    {
+      "year": 1993,
+      "month": 6,
+      "decdate": 1993.4583,
+      "mei_index": 1.52
+    },
+    {
+      "year": 1993,
+      "month": 7,
+      "decdate": 1993.5417,
+      "mei_index": 0.9
+    },
+    {
+      "year": 1993,
+      "month": 8,
+      "decdate": 1993.625,
+      "mei_index": 0.6
+    },
+    {
+      "year": 1993,
+      "month": 9,
+      "decdate": 1993.7083,
+      "mei_index": 0.61
+    },
+    {
+      "year": 1993,
+      "month": 10,
+      "decdate": 1993.7917,
+      "mei_index": 0.96
+    },
+    {
+      "year": 1993,
+      "month": 11,
+      "decdate": 1993.875,
+      "mei_index": 0.71
+    },
+    {
+      "year": 1993,
+      "month": 12,
+      "decdate": 1993.9583,
+      "mei_index": 0.27
+    },
+    {
+      "year": 1994,
+      "month": 1,
+      "decdate": 1994.0417,
+      "mei_index": -0.01
+    },
+    {
+      "year": 1994,
+      "month": 2,
+      "decdate": 1994.125,
+      "mei_index": -0.21
+    },
+    {
+      "year": 1994,
+      "month": 3,
+      "decdate": 1994.2083,
+      "mei_index": -0.22
+    },
+    {
+      "year": 1994,
+      "month": 4,
+      "decdate": 1994.2917,
+      "mei_index": 0.02
+    },
+    {
+      "year": 1994,
+      "month": 5,
+      "decdate": 1994.375,
+      "mei_index": -0.02
+    },
+    {
+      "year": 1994,
+      "month": 6,
+      "decdate": 1994.4583,
+      "mei_index": 0.26
+    },
+    {
+      "year": 1994,
+      "month": 7,
+      "decdate": 1994.5417,
+      "mei_index": 0.96
+    },
+    {
+      "year": 1994,
+      "month": 8,
+      "decdate": 1994.625,
+      "mei_index": 0.88
+    },
+    {
+      "year": 1994,
+      "month": 9,
+      "decdate": 1994.7083,
+      "mei_index": 1.1
+    },
+    {
+      "year": 1994,
+      "month": 10,
+      "decdate": 1994.7917,
+      "mei_index": 1.52
+    },
+    {
+      "year": 1994,
+      "month": 11,
+      "decdate": 1994.875,
+      "mei_index": 1.01
+    },
+    {
+      "year": 1994,
+      "month": 12,
+      "decdate": 1994.9583,
+      "mei_index": 0.92
+    },
+    {
+      "year": 1995,
+      "month": 1,
+      "decdate": 1995.0417,
+      "mei_index": 0.83
+    },
+    {
+      "year": 1995,
+      "month": 2,
+      "decdate": 1995.125,
+      "mei_index": 0.54
+    },
+    {
+      "year": 1995,
+      "month": 3,
+      "decdate": 1995.2083,
+      "mei_index": 0.18
+    },
+    {
+      "year": 1995,
+      "month": 4,
+      "decdate": 1995.2917,
+      "mei_index": 0.14
+    },
+    {
+      "year": 1995,
+      "month": 5,
+      "decdate": 1995.375,
+      "mei_index": 0.14
+    },
+    {
+      "year": 1995,
+      "month": 6,
+      "decdate": 1995.4583,
+      "mei_index": 0.02
+    },
+    {
+      "year": 1995,
+      "month": 7,
+      "decdate": 1995.5417,
+      "mei_index": -0.28
+    },
+    {
+      "year": 1995,
+      "month": 8,
+      "decdate": 1995.625,
+      "mei_index": -0.71
+    },
+    {
+      "year": 1995,
+      "month": 9,
+      "decdate": 1995.7083,
+      "mei_index": -0.94
+    },
+    {
+      "year": 1995,
+      "month": 10,
+      "decdate": 1995.7917,
+      "mei_index": -0.74
+    },
+    {
+      "year": 1995,
+      "month": 11,
+      "decdate": 1995.875,
+      "mei_index": -0.77
+    },
+    {
+      "year": 1995,
+      "month": 12,
+      "decdate": 1995.9583,
+      "mei_index": -0.9
+    },
+    {
+      "year": 1996,
+      "month": 1,
+      "decdate": 1996.0417,
+      "mei_index": -0.85
+    },
+    {
+      "year": 1996,
+      "month": 2,
+      "decdate": 1996.125,
+      "mei_index": -0.8
+    },
+    {
+      "year": 1996,
+      "month": 3,
+      "decdate": 1996.2083,
+      "mei_index": -0.66
+    },
+    {
+      "year": 1996,
+      "month": 4,
+      "decdate": 1996.2917,
+      "mei_index": -0.76
+    },
+    {
+      "year": 1996,
+      "month": 5,
+      "decdate": 1996.375,
+      "mei_index": -0.85
+    },
+    {
+      "year": 1996,
+      "month": 6,
+      "decdate": 1996.4583,
+      "mei_index": -0.91
+    },
+    {
+      "year": 1996,
+      "month": 7,
+      "decdate": 1996.5417,
+      "mei_index": -0.83
+    },
+    {
+      "year": 1996,
+      "month": 8,
+      "decdate": 1996.625,
+      "mei_index": -0.64
+    },
+    {
+      "year": 1996,
+      "month": 9,
+      "decdate": 1996.7083,
+      "mei_index": -0.32
+    },
+    {
+      "year": 1996,
+      "month": 10,
+      "decdate": 1996.7917,
+      "mei_index": -0.37
+    },
+    {
+      "year": 1996,
+      "month": 11,
+      "decdate": 1996.875,
+      "mei_index": -0.34
+    },
+    {
+      "year": 1996,
+      "month": 12,
+      "decdate": 1996.9583,
+      "mei_index": -0.47
+    },
+    {
+      "year": 1997,
+      "month": 1,
+      "decdate": 1997.0417,
+      "mei_index": -0.65
+    },
+    {
+      "year": 1997,
+      "month": 2,
+      "decdate": 1997.125,
+      "mei_index": -0.71
+    },
+    {
+      "year": 1997,
+      "month": 3,
+      "decdate": 1997.2083,
+      "mei_index": -0.3
+    },
+    {
+      "year": 1997,
+      "month": 4,
+      "decdate": 1997.2917,
+      "mei_index": 0.15
+    },
+    {
+      "year": 1997,
+      "month": 5,
+      "decdate": 1997.375,
+      "mei_index": 0.71
+    },
+    {
+      "year": 1997,
+      "month": 6,
+      "decdate": 1997.4583,
+      "mei_index": 2.34
+    },
+    {
+      "year": 1997,
+      "month": 7,
+      "decdate": 1997.5417,
+      "mei_index": 2.27
+    },
+    {
+      "year": 1997,
+      "month": 8,
+      "decdate": 1997.625,
+      "mei_index": 2.27
+    },
+    {
+      "year": 1997,
+      "month": 9,
+      "decdate": 1997.7083,
+      "mei_index": 2.2
+    },
+    {
+      "year": 1997,
+      "month": 10,
+      "decdate": 1997.7917,
+      "mei_index": 2.06
+    },
+    {
+      "year": 1997,
+      "month": 11,
+      "decdate": 1997.875,
+      "mei_index": 2.14
+    },
+    {
+      "year": 1997,
+      "month": 12,
+      "decdate": 1997.9583,
+      "mei_index": 2.11
+    },
+    {
+      "year": 1998,
+      "month": 1,
+      "decdate": 1998.0417,
+      "mei_index": 2.29
+    },
+    {
+      "year": 1998,
+      "month": 2,
+      "decdate": 1998.125,
+      "mei_index": 2.45
+    },
+    {
+      "year": 1998,
+      "month": 3,
+      "decdate": 1998.2083,
+      "mei_index": 2.28
+    },
+    {
+      "year": 1998,
+      "month": 4,
+      "decdate": 1998.2917,
+      "mei_index": 2.61
+    },
+    {
+      "year": 1998,
+      "month": 5,
+      "decdate": 1998.375,
+      "mei_index": 2.32
+    },
+    {
+      "year": 1998,
+      "month": 6,
+      "decdate": 1998.4583,
+      "mei_index": 0.41
+    },
+    {
+      "year": 1998,
+      "month": 7,
+      "decdate": 1998.5417,
+      "mei_index": -1.54
+    },
+    {
+      "year": 1998,
+      "month": 8,
+      "decdate": 1998.625,
+      "mei_index": -1.82
+    },
+    {
+      "year": 1998,
+      "month": 9,
+      "decdate": 1998.7083,
+      "mei_index": -1.4
+    },
+    {
+      "year": 1998,
+      "month": 10,
+      "decdate": 1998.7917,
+      "mei_index": -1.29
+    },
+    {
+      "year": 1998,
+      "month": 11,
+      "decdate": 1998.875,
+      "mei_index": -1.34
+    },
+    {
+      "year": 1998,
+      "month": 12,
+      "decdate": 1998.9583,
+      "mei_index": -1.29
+    },
+    {
+      "year": 1999,
+      "month": 1,
+      "decdate": 1999.0417,
+      "mei_index": -1.28
+    },
+    {
+      "year": 1999,
+      "month": 2,
+      "decdate": 1999.125,
+      "mei_index": -1.2
+    },
+    {
+      "year": 1999,
+      "month": 3,
+      "decdate": 1999.2083,
+      "mei_index": -1.15
+    },
+    {
+      "year": 1999,
+      "month": 4,
+      "decdate": 1999.2917,
+      "mei_index": -1.17
+    },
+    {
+      "year": 1999,
+      "month": 5,
+      "decdate": 1999.375,
+      "mei_index": -1.34
+    },
+    {
+      "year": 1999,
+      "month": 6,
+      "decdate": 1999.4583,
+      "mei_index": -1.26
+    },
+    {
+      "year": 1999,
+      "month": 7,
+      "decdate": 1999.5417,
+      "mei_index": -1.17
+    },
+    {
+      "year": 1999,
+      "month": 8,
+      "decdate": 1999.625,
+      "mei_index": -1.03
+    },
+    {
+      "year": 1999,
+      "month": 9,
+      "decdate": 1999.7083,
+      "mei_index": -1.15
+    },
+    {
+      "year": 1999,
+      "month": 10,
+      "decdate": 1999.7917,
+      "mei_index": -1.33
+    },
+    {
+      "year": 1999,
+      "month": 11,
+      "decdate": 1999.875,
+      "mei_index": -1.33
+    },
+    {
+      "year": 1999,
+      "month": 12,
+      "decdate": 1999.9583,
+      "mei_index": -1.43
+    },
+    {
+      "year": 2000,
+      "month": 1,
+      "decdate": 2000.0417,
+      "mei_index": -1.25
+    },
+    {
+      "year": 2000,
+      "month": 2,
+      "decdate": 2000.125,
+      "mei_index": -1.26
+    },
+    {
+      "year": 2000,
+      "month": 3,
+      "decdate": 2000.2083,
+      "mei_index": -1.37
+    },
+    {
+      "year": 2000,
+      "month": 4,
+      "decdate": 2000.2917,
+      "mei_index": -0.9
+    },
+    {
+      "year": 2000,
+      "month": 5,
+      "decdate": 2000.375,
+      "mei_index": -0.94
+    },
+    {
+      "year": 2000,
+      "month": 6,
+      "decdate": 2000.4583,
+      "mei_index": -1.18
+    },
+    {
+      "year": 2000,
+      "month": 7,
+      "decdate": 2000.5417,
+      "mei_index": -0.61
+    },
+    {
+      "year": 2000,
+      "month": 8,
+      "decdate": 2000.625,
+      "mei_index": -0.08
+    },
+    {
+      "year": 2000,
+      "month": 9,
+      "decdate": 2000.7083,
+      "mei_index": -0.36
+    },
+    {
+      "year": 2000,
+      "month": 10,
+      "decdate": 2000.7917,
+      "mei_index": -0.52
+    },
+    {
+      "year": 2000,
+      "month": 11,
+      "decdate": 2000.875,
+      "mei_index": -0.86
+    },
+    {
+      "year": 2000,
+      "month": 12,
+      "decdate": 2000.9583,
+      "mei_index": -0.79
+    },
+    {
+      "year": 2001,
+      "month": 1,
+      "decdate": 2001.0417,
+      "mei_index": -0.84
+    },
+    {
+      "year": 2001,
+      "month": 2,
+      "decdate": 2001.125,
+      "mei_index": -0.86
+    },
+    {
+      "year": 2001,
+      "month": 3,
+      "decdate": 2001.2083,
+      "mei_index": -0.78
+    },
+    {
+      "year": 2001,
+      "month": 4,
+      "decdate": 2001.2917,
+      "mei_index": -0.55
+    },
+    {
+      "year": 2001,
+      "month": 5,
+      "decdate": 2001.375,
+      "mei_index": -0.52
+    },
+    {
+      "year": 2001,
+      "month": 6,
+      "decdate": 2001.4583,
+      "mei_index": -0.73
+    },
+    {
+      "year": 2001,
+      "month": 7,
+      "decdate": 2001.5417,
+      "mei_index": 0.03
+    },
+    {
+      "year": 2001,
+      "month": 8,
+      "decdate": 2001.625,
+      "mei_index": 0.38
+    },
+    {
+      "year": 2001,
+      "month": 9,
+      "decdate": 2001.7083,
+      "mei_index": -0.06
+    },
+    {
+      "year": 2001,
+      "month": 10,
+      "decdate": 2001.7917,
+      "mei_index": -0.23
+    },
+    {
+      "year": 2001,
+      "month": 11,
+      "decdate": 2001.875,
+      "mei_index": -0.28
+    },
+    {
+      "year": 2001,
+      "month": 12,
+      "decdate": 2001.9583,
+      "mei_index": 0.06
+    },
+    {
+      "year": 2002,
+      "month": 1,
+      "decdate": 2002.0417,
+      "mei_index": 0.09
+    },
+    {
+      "year": 2002,
+      "month": 2,
+      "decdate": 2002.125,
+      "mei_index": -0.26
+    },
+    {
+      "year": 2002,
+      "month": 3,
+      "decdate": 2002.2083,
+      "mei_index": -0.2
+    },
+    {
+      "year": 2002,
+      "month": 4,
+      "decdate": 2002.2917,
+      "mei_index": -0.36
+    },
+    {
+      "year": 2002,
+      "month": 5,
+      "decdate": 2002.375,
+      "mei_index": -0.14
+    },
+    {
+      "year": 2002,
+      "month": 6,
+      "decdate": 2002.4583,
+      "mei_index": 0.34
+    },
+    {
+      "year": 2002,
+      "month": 7,
+      "decdate": 2002.5417,
+      "mei_index": 0.43
+    },
+    {
+      "year": 2002,
+      "month": 8,
+      "decdate": 2002.625,
+      "mei_index": 1.01
+    },
+    {
+      "year": 2002,
+      "month": 9,
+      "decdate": 2002.7083,
+      "mei_index": 0.88
+    },
+    {
+      "year": 2002,
+      "month": 10,
+      "decdate": 2002.7917,
+      "mei_index": 0.84
+    },
+    {
+      "year": 2002,
+      "month": 11,
+      "decdate": 2002.875,
+      "mei_index": 0.84
+    },
+    {
+      "year": 2002,
+      "month": 12,
+      "decdate": 2002.9583,
+      "mei_index": 0.91
+    },
+    {
+      "year": 2003,
+      "month": 1,
+      "decdate": 2003.0417,
+      "mei_index": 0.82
+    },
+    {
+      "year": 2003,
+      "month": 2,
+      "decdate": 2003.125,
+      "mei_index": 0.63
+    },
+    {
+      "year": 2003,
+      "month": 3,
+      "decdate": 2003.2083,
+      "mei_index": 0.53
+    },
+    {
+      "year": 2003,
+      "month": 4,
+      "decdate": 2003.2917,
+      "mei_index": -0.11
+    },
+    {
+      "year": 2003,
+      "month": 5,
+      "decdate": 2003.375,
+      "mei_index": -0.61
+    },
+    {
+      "year": 2003,
+      "month": 6,
+      "decdate": 2003.4583,
+      "mei_index": -0.1
+    },
+    {
+      "year": 2003,
+      "month": 7,
+      "decdate": 2003.5417,
+      "mei_index": 0.01
+    },
+    {
+      "year": 2003,
+      "month": 8,
+      "decdate": 2003.625,
+      "mei_index": 0.05
+    },
+    {
+      "year": 2003,
+      "month": 9,
+      "decdate": 2003.7083,
+      "mei_index": 0.18
+    },
+    {
+      "year": 2003,
+      "month": 10,
+      "decdate": 2003.7917,
+      "mei_index": 0.28
+    },
+    {
+      "year": 2003,
+      "month": 11,
+      "decdate": 2003.875,
+      "mei_index": 0.3
+    },
+    {
+      "year": 2003,
+      "month": 12,
+      "decdate": 2003.9583,
+      "mei_index": 0.14
+    },
+    {
+      "year": 2004,
+      "month": 1,
+      "decdate": 2004.0417,
+      "mei_index": 0.19
+    },
+    {
+      "year": 2004,
+      "month": 2,
+      "decdate": 2004.125,
+      "mei_index": -0.04
+    },
+    {
+      "year": 2004,
+      "month": 3,
+      "decdate": 2004.2083,
+      "mei_index": -0.43
+    },
+    {
+      "year": 2004,
+      "month": 4,
+      "decdate": 2004.2917,
+      "mei_index": -0.23
+    },
+    {
+      "year": 2004,
+      "month": 5,
+      "decdate": 2004.375,
+      "mei_index": -0.46
+    },
+    {
+      "year": 2004,
+      "month": 6,
+      "decdate": 2004.4583,
+      "mei_index": -0.38
+    },
+    {
+      "year": 2004,
+      "month": 7,
+      "decdate": 2004.5417,
+      "mei_index": 0.46
+    },
+    {
+      "year": 2004,
+      "month": 8,
+      "decdate": 2004.625,
+      "mei_index": 0.76
+    },
+    {
+      "year": 2004,
+      "month": 9,
+      "decdate": 2004.7083,
+      "mei_index": 0.58
+    },
+    {
+      "year": 2004,
+      "month": 10,
+      "decdate": 2004.7917,
+      "mei_index": 0.4
+    },
+    {
+      "year": 2004,
+      "month": 11,
+      "decdate": 2004.875,
+      "mei_index": 0.56
+    },
+    {
+      "year": 2004,
+      "month": 12,
+      "decdate": 2004.9583,
+      "mei_index": 0.48
+    },
+    {
+      "year": 2005,
+      "month": 1,
+      "decdate": 2005.0417,
+      "mei_index": 0.09
+    },
+    {
+      "year": 2005,
+      "month": 2,
+      "decdate": 2005.125,
+      "mei_index": 0.61
+    },
+    {
+      "year": 2005,
+      "month": 3,
+      "decdate": 2005.2083,
+      "mei_index": 0.83
+    },
+    {
+      "year": 2005,
+      "month": 4,
+      "decdate": 2005.2917,
+      "mei_index": 0.14
+    },
+    {
+      "year": 2005,
+      "month": 5,
+      "decdate": 2005.375,
+      "mei_index": 0.19
+    },
+    {
+      "year": 2005,
+      "month": 6,
+      "decdate": 2005.4583,
+      "mei_index": 0.21
+    },
+    {
+      "year": 2005,
+      "month": 7,
+      "decdate": 2005.5417,
+      "mei_index": -0.0
+    },
+    {
+      "year": 2005,
+      "month": 8,
+      "decdate": 2005.625,
+      "mei_index": 0.02
+    },
+    {
+      "year": 2005,
+      "month": 9,
+      "decdate": 2005.7083,
+      "mei_index": -0.02
+    },
+    {
+      "year": 2005,
+      "month": 10,
+      "decdate": 2005.7917,
+      "mei_index": -0.66
+    },
+    {
+      "year": 2005,
+      "month": 11,
+      "decdate": 2005.875,
+      "mei_index": -0.7
+    },
+    {
+      "year": 2005,
+      "month": 12,
+      "decdate": 2005.9583,
+      "mei_index": -0.7
+    },
+    {
+      "year": 2006,
+      "month": 1,
+      "decdate": 2006.0417,
+      "mei_index": -0.64
+    },
+    {
+      "year": 2006,
+      "month": 2,
+      "decdate": 2006.125,
+      "mei_index": -0.49
+    },
+    {
+      "year": 2006,
+      "month": 3,
+      "decdate": 2006.2083,
+      "mei_index": -0.62
+    },
+    {
+      "year": 2006,
+      "month": 4,
+      "decdate": 2006.2917,
+      "mei_index": -0.84
+    },
+    {
+      "year": 2006,
+      "month": 5,
+      "decdate": 2006.375,
+      "mei_index": -0.42
+    },
+    {
+      "year": 2006,
+      "month": 6,
+      "decdate": 2006.4583,
+      "mei_index": -0.17
+    },
+    {
+      "year": 2006,
+      "month": 7,
+      "decdate": 2006.5417,
+      "mei_index": 0.22
+    },
+    {
+      "year": 2006,
+      "month": 8,
+      "decdate": 2006.625,
+      "mei_index": 0.59
+    },
+    {
+      "year": 2006,
+      "month": 9,
+      "decdate": 2006.7083,
+      "mei_index": 0.65
+    },
+    {
+      "year": 2006,
+      "month": 10,
+      "decdate": 2006.7917,
+      "mei_index": 0.77
+    },
+    {
+      "year": 2006,
+      "month": 11,
+      "decdate": 2006.875,
+      "mei_index": 1.0
+    },
+    {
+      "year": 2006,
+      "month": 12,
+      "decdate": 2006.9583,
+      "mei_index": 0.64
+    },
+    {
+      "year": 2007,
+      "month": 1,
+      "decdate": 2007.0417,
+      "mei_index": 0.64
+    },
+    {
+      "year": 2007,
+      "month": 2,
+      "decdate": 2007.125,
+      "mei_index": 0.4
+    },
+    {
+      "year": 2007,
+      "month": 3,
+      "decdate": 2007.2083,
+      "mei_index": -0.19
+    },
+    {
+      "year": 2007,
+      "month": 4,
+      "decdate": 2007.2917,
+      "mei_index": -0.32
+    },
+    {
+      "year": 2007,
+      "month": 5,
+      "decdate": 2007.375,
+      "mei_index": -0.41
+    },
+    {
+      "year": 2007,
+      "month": 6,
+      "decdate": 2007.4583,
+      "mei_index": -0.83
+    },
+    {
+      "year": 2007,
+      "month": 7,
+      "decdate": 2007.5417,
+      "mei_index": -0.76
+    },
+    {
+      "year": 2007,
+      "month": 8,
+      "decdate": 2007.625,
+      "mei_index": -0.91
+    },
+    {
+      "year": 2007,
+      "month": 9,
+      "decdate": 2007.7083,
+      "mei_index": -1.06
+    },
+    {
+      "year": 2007,
+      "month": 10,
+      "decdate": 2007.7917,
+      "mei_index": -1.13
+    },
+    {
+      "year": 2007,
+      "month": 11,
+      "decdate": 2007.875,
+      "mei_index": -1.12
+    },
+    {
+      "year": 2007,
+      "month": 12,
+      "decdate": 2007.9583,
+      "mei_index": -1.19
+    },
+    {
+      "year": 2008,
+      "month": 1,
+      "decdate": 2008.0417,
+      "mei_index": -1.07
+    },
+    {
+      "year": 2008,
+      "month": 2,
+      "decdate": 2008.125,
+      "mei_index": -1.27
+    },
+    {
+      "year": 2008,
+      "month": 3,
+      "decdate": 2008.2083,
+      "mei_index": -1.52
+    },
+    {
+      "year": 2008,
+      "month": 4,
+      "decdate": 2008.2917,
+      "mei_index": -1.1
+    },
+    {
+      "year": 2008,
+      "month": 5,
+      "decdate": 2008.375,
+      "mei_index": -0.99
+    },
+    {
+      "year": 2008,
+      "month": 6,
+      "decdate": 2008.4583,
+      "mei_index": -0.79
+    },
+    {
+      "year": 2008,
+      "month": 7,
+      "decdate": 2008.5417,
+      "mei_index": -0.78
+    },
+    {
+      "year": 2008,
+      "month": 8,
+      "decdate": 2008.625,
+      "mei_index": -1.01
+    },
+    {
+      "year": 2008,
+      "month": 9,
+      "decdate": 2008.7083,
+      "mei_index": -1.02
+    },
+    {
+      "year": 2008,
+      "month": 10,
+      "decdate": 2008.7917,
+      "mei_index": -1.09
+    },
+    {
+      "year": 2008,
+      "month": 11,
+      "decdate": 2008.875,
+      "mei_index": -0.98
+    },
+    {
+      "year": 2008,
+      "month": 12,
+      "decdate": 2008.9583,
+      "mei_index": -1.01
+    },
+    {
+      "year": 2009,
+      "month": 1,
+      "decdate": 2009.0417,
+      "mei_index": -1.01
+    },
+    {
+      "year": 2009,
+      "month": 2,
+      "decdate": 2009.125,
+      "mei_index": -0.85
+    },
+    {
+      "year": 2009,
+      "month": 3,
+      "decdate": 2009.2083,
+      "mei_index": -0.95
+    },
+    {
+      "year": 2009,
+      "month": 4,
+      "decdate": 2009.2917,
+      "mei_index": -0.81
+    },
+    {
+      "year": 2009,
+      "month": 5,
+      "decdate": 2009.375,
+      "mei_index": -0.72
+    },
+    {
+      "year": 2009,
+      "month": 6,
+      "decdate": 2009.4583,
+      "mei_index": -0.05
+    },
+    {
+      "year": 2009,
+      "month": 7,
+      "decdate": 2009.5417,
+      "mei_index": 0.56
+    },
+    {
+      "year": 2009,
+      "month": 8,
+      "decdate": 2009.625,
+      "mei_index": 0.56
+    },
+    {
+      "year": 2009,
+      "month": 9,
+      "decdate": 2009.7083,
+      "mei_index": 0.42
+    },
+    {
+      "year": 2009,
+      "month": 10,
+      "decdate": 2009.7917,
+      "mei_index": 0.56
+    },
+    {
+      "year": 2009,
+      "month": 11,
+      "decdate": 2009.875,
+      "mei_index": 1.04
+    },
+    {
+      "year": 2009,
+      "month": 12,
+      "decdate": 2009.9583,
+      "mei_index": 0.95
+    },
+    {
+      "year": 2010,
+      "month": 1,
+      "decdate": 2010.0417,
+      "mei_index": 0.93
+    },
+    {
+      "year": 2010,
+      "month": 2,
+      "decdate": 2010.125,
+      "mei_index": 1.28
+    },
+    {
+      "year": 2010,
+      "month": 3,
+      "decdate": 2010.2083,
+      "mei_index": 1.33
+    },
+    {
+      "year": 2010,
+      "month": 4,
+      "decdate": 2010.2917,
+      "mei_index": 0.49
+    },
+    {
+      "year": 2010,
+      "month": 5,
+      "decdate": 2010.375,
+      "mei_index": -0.12
+    },
+    {
+      "year": 2010,
+      "month": 6,
+      "decdate": 2010.4583,
+      "mei_index": -1.29
+    },
+    {
+      "year": 2010,
+      "month": 7,
+      "decdate": 2010.5417,
+      "mei_index": -2.42
+    },
+    {
+      "year": 2010,
+      "month": 8,
+      "decdate": 2010.625,
+      "mei_index": -2.38
+    },
+    {
+      "year": 2010,
+      "month": 9,
+      "decdate": 2010.7083,
+      "mei_index": -2.26
+    },
+    {
+      "year": 2010,
+      "month": 10,
+      "decdate": 2010.7917,
+      "mei_index": -2.16
+    },
+    {
+      "year": 2010,
+      "month": 11,
+      "decdate": 2010.875,
+      "mei_index": -2.01
+    },
+    {
+      "year": 2010,
+      "month": 12,
+      "decdate": 2010.9583,
+      "mei_index": -1.85
+    },
+    {
+      "year": 2011,
+      "month": 1,
+      "decdate": 2011.0417,
+      "mei_index": -1.77
+    },
+    {
+      "year": 2011,
+      "month": 2,
+      "decdate": 2011.125,
+      "mei_index": -1.59
+    },
+    {
+      "year": 2011,
+      "month": 3,
+      "decdate": 2011.2083,
+      "mei_index": -1.75
+    },
+    {
+      "year": 2011,
+      "month": 4,
+      "decdate": 2011.2917,
+      "mei_index": -1.69
+    },
+    {
+      "year": 2011,
+      "month": 5,
+      "decdate": 2011.375,
+      "mei_index": -1.24
+    },
+    {
+      "year": 2011,
+      "month": 6,
+      "decdate": 2011.4583,
+      "mei_index": -1.03
+    },
+    {
+      "year": 2011,
+      "month": 7,
+      "decdate": 2011.5417,
+      "mei_index": -0.75
+    },
+    {
+      "year": 2011,
+      "month": 8,
+      "decdate": 2011.625,
+      "mei_index": -0.81
+    },
+    {
+      "year": 2011,
+      "month": 9,
+      "decdate": 2011.7083,
+      "mei_index": -1.08
+    },
+    {
+      "year": 2011,
+      "month": 10,
+      "decdate": 2011.7917,
+      "mei_index": -1.3
+    },
+    {
+      "year": 2011,
+      "month": 11,
+      "decdate": 2011.875,
+      "mei_index": -1.14
+    },
+    {
+      "year": 2011,
+      "month": 12,
+      "decdate": 2011.9583,
+      "mei_index": -1.18
+    },
+    {
+      "year": 2012,
+      "month": 1,
+      "decdate": 2012.0417,
+      "mei_index": -1.07
+    },
+    {
+      "year": 2012,
+      "month": 2,
+      "decdate": 2012.125,
+      "mei_index": -0.68
+    },
+    {
+      "year": 2012,
+      "month": 3,
+      "decdate": 2012.2083,
+      "mei_index": -0.59
+    },
+    {
+      "year": 2012,
+      "month": 4,
+      "decdate": 2012.2917,
+      "mei_index": -0.38
+    },
+    {
+      "year": 2012,
+      "month": 5,
+      "decdate": 2012.375,
+      "mei_index": -0.32
+    },
+    {
+      "year": 2012,
+      "month": 6,
+      "decdate": 2012.4583,
+      "mei_index": -0.28
+    },
+    {
+      "year": 2012,
+      "month": 7,
+      "decdate": 2012.5417,
+      "mei_index": 0.34
+    },
+    {
+      "year": 2012,
+      "month": 8,
+      "decdate": 2012.625,
+      "mei_index": -0.02
+    },
+    {
+      "year": 2012,
+      "month": 9,
+      "decdate": 2012.7083,
+      "mei_index": -0.29
+    },
+    {
+      "year": 2012,
+      "month": 10,
+      "decdate": 2012.7917,
+      "mei_index": -0.19
+    },
+    {
+      "year": 2012,
+      "month": 11,
+      "decdate": 2012.875,
+      "mei_index": -0.03
+    },
+    {
+      "year": 2012,
+      "month": 12,
+      "decdate": 2012.9583,
+      "mei_index": -0.03
+    },
+    {
+      "year": 2013,
+      "month": 1,
+      "decdate": 2013.0417,
+      "mei_index": -0.06
+    },
+    {
+      "year": 2013,
+      "month": 2,
+      "decdate": 2013.125,
+      "mei_index": -0.08
+    },
+    {
+      "year": 2013,
+      "month": 3,
+      "decdate": 2013.2083,
+      "mei_index": -0.13
+    },
+    {
+      "year": 2013,
+      "month": 4,
+      "decdate": 2013.2917,
+      "mei_index": -0.35
+    },
+    {
+      "year": 2013,
+      "month": 5,
+      "decdate": 2013.375,
+      "mei_index": -0.68
+    },
+    {
+      "year": 2013,
+      "month": 6,
+      "decdate": 2013.4583,
+      "mei_index": -1.14
+    },
+    {
+      "year": 2013,
+      "month": 7,
+      "decdate": 2013.5417,
+      "mei_index": -0.79
+    },
+    {
+      "year": 2013,
+      "month": 8,
+      "decdate": 2013.625,
+      "mei_index": -0.45
+    },
+    {
+      "year": 2013,
+      "month": 9,
+      "decdate": 2013.7083,
+      "mei_index": -0.33
+    },
+    {
+      "year": 2013,
+      "month": 10,
+      "decdate": 2013.7917,
+      "mei_index": -0.13
+    },
+    {
+      "year": 2013,
+      "month": 11,
+      "decdate": 2013.875,
+      "mei_index": -0.16
+    },
+    {
+      "year": 2013,
+      "month": 12,
+      "decdate": 2013.9583,
+      "mei_index": -0.33
+    },
+    {
+      "year": 2014,
+      "month": 1,
+      "decdate": 2014.0417,
+      "mei_index": -0.5
+    },
+    {
+      "year": 2014,
+      "month": 2,
+      "decdate": 2014.125,
+      "mei_index": -0.42
+    },
+    {
+      "year": 2014,
+      "month": 3,
+      "decdate": 2014.2083,
+      "mei_index": -0.05
+    },
+    {
+      "year": 2014,
+      "month": 4,
+      "decdate": 2014.2917,
+      "mei_index": -0.17
+    },
+    {
+      "year": 2014,
+      "month": 5,
+      "decdate": 2014.375,
+      "mei_index": -0.17
+    },
+    {
+      "year": 2014,
+      "month": 6,
+      "decdate": 2014.4583,
+      "mei_index": 0.0
+    },
+    {
+      "year": 2014,
+      "month": 7,
+      "decdate": 2014.5417,
+      "mei_index": 0.41
+    },
+    {
+      "year": 2014,
+      "month": 8,
+      "decdate": 2014.625,
+      "mei_index": 0.23
+    },
+    {
+      "year": 2014,
+      "month": 9,
+      "decdate": 2014.7083,
+      "mei_index": -0.1
+    },
+    {
+      "year": 2014,
+      "month": 10,
+      "decdate": 2014.7917,
+      "mei_index": 0.11
+    },
+    {
+      "year": 2014,
+      "month": 11,
+      "decdate": 2014.875,
+      "mei_index": 0.37
+    },
+    {
+      "year": 2014,
+      "month": 12,
+      "decdate": 2014.9583,
+      "mei_index": 0.35
+    },
+    {
+      "year": 2015,
+      "month": 1,
+      "decdate": 2015.0417,
+      "mei_index": 0.23
+    },
+    {
+      "year": 2015,
+      "month": 2,
+      "decdate": 2015.125,
+      "mei_index": 0.06
+    },
+    {
+      "year": 2015,
+      "month": 3,
+      "decdate": 2015.2083,
+      "mei_index": 0.15
+    },
+    {
+      "year": 2015,
+      "month": 4,
+      "decdate": 2015.2917,
+      "mei_index": 0.31
+    },
+    {
+      "year": 2015,
+      "month": 5,
+      "decdate": 2015.375,
+      "mei_index": 0.95
+    },
+    {
+      "year": 2015,
+      "month": 6,
+      "decdate": 2015.4583,
+      "mei_index": 1.9
+    },
+    {
+      "year": 2015,
+      "month": 7,
+      "decdate": 2015.5417,
+      "mei_index": 1.79
+    },
+    {
+      "year": 2015,
+      "month": 8,
+      "decdate": 2015.625,
+      "mei_index": 1.95
+    },
+    {
+      "year": 2015,
+      "month": 9,
+      "decdate": 2015.7083,
+      "mei_index": 2.24
+    },
+    {
+      "year": 2015,
+      "month": 10,
+      "decdate": 2015.7917,
+      "mei_index": 2.15
+    },
+    {
+      "year": 2015,
+      "month": 11,
+      "decdate": 2015.875,
+      "mei_index": 1.93
+    },
+    {
+      "year": 2015,
+      "month": 12,
+      "decdate": 2015.9583,
+      "mei_index": 1.93
+    },
+    {
+      "year": 2016,
+      "month": 1,
+      "decdate": 2016.0417,
+      "mei_index": 1.93
+    },
+    {
+      "year": 2016,
+      "month": 2,
+      "decdate": 2016.125,
+      "mei_index": 1.8
+    },
+    {
+      "year": 2016,
+      "month": 3,
+      "decdate": 2016.2083,
+      "mei_index": 1.32
+    },
+    {
+      "year": 2016,
+      "month": 4,
+      "decdate": 2016.2917,
+      "mei_index": 1.32
+    },
+    {
+      "year": 2016,
+      "month": 5,
+      "decdate": 2016.375,
+      "mei_index": 1.24
+    },
+    {
+      "year": 2016,
+      "month": 6,
+      "decdate": 2016.4583,
+      "mei_index": 0.35
+    },
+    {
+      "year": 2016,
+      "month": 7,
+      "decdate": 2016.5417,
+      "mei_index": -0.54
+    },
+    {
+      "year": 2016,
+      "month": 8,
+      "decdate": 2016.625,
+      "mei_index": -0.26
+    },
+    {
+      "year": 2016,
+      "month": 9,
+      "decdate": 2016.7083,
+      "mei_index": -0.29
+    },
+    {
+      "year": 2016,
+      "month": 10,
+      "decdate": 2016.7917,
+      "mei_index": -0.53
+    },
+    {
+      "year": 2016,
+      "month": 11,
+      "decdate": 2016.875,
+      "mei_index": -0.47
+    },
+    {
+      "year": 2016,
+      "month": 12,
+      "decdate": 2016.9583,
+      "mei_index": -0.37
+    },
+    {
+      "year": 2017,
+      "month": 1,
+      "decdate": 2017.0417,
+      "mei_index": -0.42
+    },
+    {
+      "year": 2017,
+      "month": 2,
+      "decdate": 2017.125,
+      "mei_index": -0.41
+    },
+    {
+      "year": 2017,
+      "month": 3,
+      "decdate": 2017.2083,
+      "mei_index": -0.58
+    },
+    {
+      "year": 2017,
+      "month": 4,
+      "decdate": 2017.2917,
+      "mei_index": -0.19
+    },
+    {
+      "year": 2017,
+      "month": 5,
+      "decdate": 2017.375,
+      "mei_index": 0.2
+    },
+    {
+      "year": 2017,
+      "month": 6,
+      "decdate": 2017.4583,
+      "mei_index": -0.23
+    },
+    {
+      "year": 2017,
+      "month": 7,
+      "decdate": 2017.5417,
+      "mei_index": -0.63
+    },
+    {
+      "year": 2017,
+      "month": 8,
+      "decdate": 2017.625,
+      "mei_index": -0.72
+    },
+    {
+      "year": 2017,
+      "month": 9,
+      "decdate": 2017.7083,
+      "mei_index": -0.73
+    },
+    {
+      "year": 2017,
+      "month": 10,
+      "decdate": 2017.7917,
+      "mei_index": -0.59
+    },
+    {
+      "year": 2017,
+      "month": 11,
+      "decdate": 2017.875,
+      "mei_index": -0.62
+    },
+    {
+      "year": 2017,
+      "month": 12,
+      "decdate": 2017.9583,
+      "mei_index": -0.74
+    },
+    {
+      "year": 2018,
+      "month": 1,
+      "decdate": 2018.0417,
+      "mei_index": -0.79
+    },
+    {
+      "year": 2018,
+      "month": 2,
+      "decdate": 2018.125,
+      "mei_index": -0.71
+    },
+    {
+      "year": 2018,
+      "month": 3,
+      "decdate": 2018.2083,
+      "mei_index": -0.8
+    },
+    {
+      "year": 2018,
+      "month": 4,
+      "decdate": 2018.2917,
+      "mei_index": -1.32
+    },
+    {
+      "year": 2018,
+      "month": 5,
+      "decdate": 2018.375,
+      "mei_index": -0.94
+    },
+    {
+      "year": 2018,
+      "month": 6,
+      "decdate": 2018.4583,
+      "mei_index": -0.51
+    },
+    {
+      "year": 2018,
+      "month": 7,
+      "decdate": 2018.5417,
+      "mei_index": -0.05
+    },
+    {
+      "year": 2018,
+      "month": 8,
+      "decdate": 2018.625,
+      "mei_index": 0.47
+    },
+    {
+      "year": 2018,
+      "month": 9,
+      "decdate": 2018.7083,
+      "mei_index": 0.62
+    },
+    {
+      "year": 2018,
+      "month": 10,
+      "decdate": 2018.7917,
+      "mei_index": 0.52
+    },
+    {
+      "year": 2018,
+      "month": 11,
+      "decdate": 2018.875,
+      "mei_index": 0.33
+    },
+    {
+      "year": 2018,
+      "month": 12,
+      "decdate": 2018.9583,
+      "mei_index": 0.18
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "decdate": 2019.0417,
+      "mei_index": 0.09
+    },
+    {
+      "year": 2019,
+      "month": 2,
+      "decdate": 2019.125,
+      "mei_index": 0.5
+    },
+    {
+      "year": 2019,
+      "month": 3,
+      "decdate": 2019.2083,
+      "mei_index": 0.76
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "decdate": 2019.2917,
+      "mei_index": 0.3
+    },
+    {
+      "year": 2019,
+      "month": 5,
+      "decdate": 2019.375,
+      "mei_index": 0.23
+    },
+    {
+      "year": 2019,
+      "month": 6,
+      "decdate": 2019.4583,
+      "mei_index": 0.35
+    },
+    {
+      "year": 2019,
+      "month": 7,
+      "decdate": 2019.5417,
+      "mei_index": 0.3
+    },
+    {
+      "year": 2019,
+      "month": 8,
+      "decdate": 2019.625,
+      "mei_index": 0.32
+    },
+    {
+      "year": 2019,
+      "month": 9,
+      "decdate": 2019.7083,
+      "mei_index": 0.16
+    },
+    {
+      "year": 2019,
+      "month": 10,
+      "decdate": 2019.7917,
+      "mei_index": 0.31
+    },
+    {
+      "year": 2019,
+      "month": 11,
+      "decdate": 2019.875,
+      "mei_index": 0.47
+    },
+    {
+      "year": 2019,
+      "month": 12,
+      "decdate": 2019.9583,
+      "mei_index": 0.36
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "decdate": 2020.0417,
+      "mei_index": 0.24
+    },
+    {
+      "year": 2020,
+      "month": 2,
+      "decdate": 2020.125,
+      "mei_index": 0.26
+    },
+    {
+      "year": 2020,
+      "month": 3,
+      "decdate": 2020.2083,
+      "mei_index": 0.13
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "decdate": 2020.2917,
+      "mei_index": -0.15
+    },
+    {
+      "year": 2020,
+      "month": 5,
+      "decdate": 2020.375,
+      "mei_index": -0.23
+    },
+    {
+      "year": 2020,
+      "month": 6,
+      "decdate": 2020.4583,
+      "mei_index": -0.68
+    },
+    {
+      "year": 2020,
+      "month": 7,
+      "decdate": 2020.5417,
+      "mei_index": -0.94
+    },
+    {
+      "year": 2020,
+      "month": 8,
+      "decdate": 2020.625,
+      "mei_index": -0.96
+    },
+    {
+      "year": 2020,
+      "month": 9,
+      "decdate": 2020.7083,
+      "mei_index": -1.15
+    },
+    {
+      "year": 2020,
+      "month": 10,
+      "decdate": 2020.7917,
+      "mei_index": -1.17
+    },
+    {
+      "year": 2020,
+      "month": 11,
+      "decdate": 2020.875,
+      "mei_index": -1.13
+    },
+    {
+      "year": 2020,
+      "month": 12,
+      "decdate": 2020.9583,
+      "mei_index": -1.14
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "decdate": 2021.0417,
+      "mei_index": -1.2
+    },
+    {
+      "year": 2021,
+      "month": 2,
+      "decdate": 2021.125,
+      "mei_index": -0.96
+    },
+    {
+      "year": 2021,
+      "month": 3,
+      "decdate": 2021.2083,
+      "mei_index": -0.79
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "decdate": 2021.2917,
+      "mei_index": -0.95
+    },
+    {
+      "year": 2021,
+      "month": 5,
+      "decdate": 2021.375,
+      "mei_index": -1.07
+    },
+    {
+      "year": 2021,
+      "month": 6,
+      "decdate": 2021.4583,
+      "mei_index": -1.05
+    },
+    {
+      "year": 2021,
+      "month": 7,
+      "decdate": 2021.5417,
+      "mei_index": -1.44
+    },
+    {
+      "year": 2021,
+      "month": 8,
+      "decdate": 2021.625,
+      "mei_index": -1.29
+    },
+    {
+      "year": 2021,
+      "month": 9,
+      "decdate": 2021.7083,
+      "mei_index": -1.37
+    },
+    {
+      "year": 2021,
+      "month": 10,
+      "decdate": 2021.7917,
+      "mei_index": -1.46
+    },
+    {
+      "year": 2021,
+      "month": 11,
+      "decdate": 2021.875,
+      "mei_index": -1.39
+    },
+    {
+      "year": 2021,
+      "month": 12,
+      "decdate": 2021.9583,
+      "mei_index": -1.2
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "decdate": 2022.0417,
+      "mei_index": -1.01
+    },
+    {
+      "year": 2022,
+      "month": 2,
+      "decdate": 2022.125,
+      "mei_index": -0.98
+    },
+    {
+      "year": 2022,
+      "month": 3,
+      "decdate": 2022.2083,
+      "mei_index": -1.31
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "decdate": 2022.2917,
+      "mei_index": -1.6
+    },
+    {
+      "year": 2022,
+      "month": 5,
+      "decdate": 2022.375,
+      "mei_index": -1.63
+    },
+    {
+      "year": 2022,
+      "month": 6,
+      "decdate": 2022.4583,
+      "mei_index": -1.9
+    },
+    {
+      "year": 2022,
+      "month": 7,
+      "decdate": 2022.5417,
+      "mei_index": -2.17
+    },
+    {
+      "year": 2022,
+      "month": 8,
+      "decdate": 2022.625,
+      "mei_index": -1.75
+    },
+    {
+      "year": 2022,
+      "month": 9,
+      "decdate": 2022.7083,
+      "mei_index": -1.73
+    },
+    {
+      "year": 2022,
+      "month": 10,
+      "decdate": 2022.7917,
+      "mei_index": -1.72
+    },
+    {
+      "year": 2022,
+      "month": 11,
+      "decdate": 2022.875,
+      "mei_index": -1.53
+    },
+    {
+      "year": 2022,
+      "month": 12,
+      "decdate": 2022.9583,
+      "mei_index": -1.27
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "decdate": 2023.0417,
+      "mei_index": -1.11
+    },
+    {
+      "year": 2023,
+      "month": 2,
+      "decdate": 2023.125,
+      "mei_index": -0.91
+    },
+    {
+      "year": 2023,
+      "month": 3,
+      "decdate": 2023.2083,
+      "mei_index": -0.76
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "decdate": 2023.2917,
+      "mei_index": -0.36
+    },
+    {
+      "year": 2023,
+      "month": 5,
+      "decdate": 2023.375,
+      "mei_index": -0.06
+    },
+    {
+      "year": 2023,
+      "month": 6,
+      "decdate": 2023.4583,
+      "mei_index": 0.43
+    },
+    {
+      "year": 2023,
+      "month": 7,
+      "decdate": 2023.5417,
+      "mei_index": 0.51
+    },
+    {
+      "year": 2023,
+      "month": 8,
+      "decdate": 2023.625,
+      "mei_index": 0.51
+    },
+    {
+      "year": 2023,
+      "month": 9,
+      "decdate": 2023.7083,
+      "mei_index": 0.69
+    },
+    {
+      "year": 2023,
+      "month": 10,
+      "decdate": 2023.7917,
+      "mei_index": 0.48
+    },
+    {
+      "year": 2023,
+      "month": 11,
+      "decdate": 2023.875,
+      "mei_index": 0.91
+    },
+    {
+      "year": 2023,
+      "month": 12,
+      "decdate": 2023.9583,
+      "mei_index": 1.13
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "decdate": 2024.0417,
+      "mei_index": 0.7
+    },
+    {
+      "year": 2024,
+      "month": 2,
+      "decdate": 2024.125,
+      "mei_index": 0.68
+    },
+    {
+      "year": 2024,
+      "month": 3,
+      "decdate": 2024.2083,
+      "mei_index": 0.78
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "decdate": 2024.2917,
+      "mei_index": 0.34
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "decdate": 2024.375,
+      "mei_index": 0.12
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "decdate": 2024.4583,
+      "mei_index": -0.24
+    },
+    {
+      "year": 2024,
+      "month": 7,
+      "decdate": 2024.5417,
+      "mei_index": -0.72
+    },
+    {
+      "year": 2024,
+      "month": 8,
+      "decdate": 2024.625,
+      "mei_index": -0.73
+    },
+    {
+      "year": 2024,
+      "month": 9,
+      "decdate": 2024.7083,
+      "mei_index": -0.65
+    },
+    {
+      "year": 2024,
+      "month": 10,
+      "decdate": 2024.7917,
+      "mei_index": -0.51
+    },
+    {
+      "year": 2024,
+      "month": 11,
+      "decdate": 2024.875,
+      "mei_index": -0.68
+    },
+    {
+      "year": 2024,
+      "month": 12,
+      "decdate": 2024.9583,
+      "mei_index": -0.91
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "decdate": 2025.0417,
+      "mei_index": -1.0
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "decdate": 2025.125,
+      "mei_index": -0.83
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "decdate": 2025.2083,
+      "mei_index": -0.68
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "decdate": 2025.2917,
+      "mei_index": -0.38
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "decdate": 2025.375,
+      "mei_index": -0.36
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "decdate": 2025.4583,
+      "mei_index": -1.17
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "decdate": 2025.5417,
+      "mei_index": -1.22
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "decdate": 2025.625,
+      "mei_index": -0.87
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "decdate": 2025.7083,
+      "mei_index": -1.12
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "decdate": 2025.7917,
+      "mei_index": -1.19
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "decdate": 2025.875,
+      "mei_index": -1.06
+    },
+    {
+      "year": 2025,
+      "month": 12,
+      "decdate": 2025.9583,
+      "mei_index": -0.77
+    },
+    {
+      "year": 2026,
+      "month": 1,
+      "decdate": 2026.0417,
+      "mei_index": -0.76
+    },
+    {
+      "year": 2026,
+      "month": 2,
+      "decdate": 2026.125,
+      "mei_index": -0.95
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "decdate": 2026.2083,
+      "mei_index": -1.03
+    },
+    {
+      "year": 2026,
+      "month": 4,
+      "decdate": 2026.2917,
+      "mei_index": null
+    },
+    {
+      "year": 2026,
+      "month": 5,
+      "decdate": 2026.375,
+      "mei_index": null
+    },
+    {
+      "year": 2026,
+      "month": 6,
+      "decdate": 2026.4583,
+      "mei_index": null
+    },
+    {
+      "year": 2026,
+      "month": 7,
+      "decdate": 2026.5417,
+      "mei_index": null
+    },
+    {
+      "year": 2026,
+      "month": 8,
+      "decdate": 2026.625,
+      "mei_index": null
+    },
+    {
+      "year": 2026,
+      "month": 9,
+      "decdate": 2026.7083,
+      "mei_index": null
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "decdate": 2026.7917,
+      "mei_index": null
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "decdate": 2026.875,
+      "mei_index": null
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "decdate": 2026.9583,
+      "mei_index": null
+    }
+  ],
+  "source": {
+    "name": "NOAA PSL \u2014 Multivariate ENSO Index v2",
+    "url": "https://psl.noaa.gov/enso/mei/data/meiv2.data",
+    "fetched_at": "2026-04-24T19:31:53.560077+00:00"
+  }
+}

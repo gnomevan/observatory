@@ -1,0 +1,202 @@
+{
+  "source": "NASA JPL Horizons (EPHEM_TYPE=ELEMENTS at J2000 epoch)",
+  "fetched_at": "2026-04-24T19:31:53.560077+00:00",
+  "epoch": "A.D. 2000-Jan-01 00:00:00.0000 TDB",
+  "frame": "Ecliptic of J2000.0",
+  "units": {
+    "a": "AU",
+    "angles": "degrees",
+    "period": "days"
+  },
+  "bodies": {
+    "mercury": {
+      "epoch": "2000-Jan-01 00:00:00.0000",
+      "frame": "Ecliptic of J2000.0, heliocentric (geocentric for Moon)",
+      "units": {
+        "a": "AU",
+        "angles": "degrees",
+        "period": "days"
+      },
+      "eccentricity": 0.2056303352076274,
+      "periapsis_distance_au": 0.307499066549881,
+      "inclination_deg": 7.005014243043073,
+      "ascending_node_lon_deg": 48.33053830775425,
+      "argument_perihelion_deg": 29.1242839692192,
+      "time_of_periapsis_jd": 2451502.287124805,
+      "mean_motion_deg_per_day": 4.092346363208057,
+      "mean_anomaly_deg": 176.8420526468162,
+      "true_anomaly_deg": 177.8735921496334,
+      "semi_major_axis_au": 0.387098198960371,
+      "apoapsis_distance_au": 0.4666973313708609,
+      "sidereal_period_days": 87.96909353434836
+    },
+    "venus": {
+      "epoch": "2000-Jan-01 00:00:00.0000",
+      "frame": "Ecliptic of J2000.0, heliocentric (geocentric for Moon)",
+      "units": {
+        "a": "AU",
+        "angles": "degrees",
+        "period": "days"
+      },
+      "eccentricity": 0.006755874674809859,
+      "periapsis_distance_au": 0.7184402978829967,
+      "inclination_deg": 3.394589666122545,
+      "ascending_node_lon_deg": 76.67837313232353,
+      "argument_perihelion_deg": 55.18651483600246,
+      "time_of_periapsis_jd": 2451513.7206006194,
+      "mean_motion_deg_per_day": 1.602147832607249,
+      "mean_anomaly_deg": 50.91529583879937,
+      "true_anomaly_deg": 51.51941971795721,
+      "semi_major_axis_au": 0.7233270044741295,
+      "apoapsis_distance_au": 0.7282137110652623,
+      "sidereal_period_days": 224.6983659517583
+    },
+    "earth": {
+      "epoch": "2000-Jan-01 00:00:00.0000",
+      "frame": "Ecliptic of J2000.0, heliocentric (geocentric for Moon)",
+      "units": {
+        "a": "AU",
+        "angles": "degrees",
+        "period": "days"
+      },
+      "eccentricity": 0.01718972656490264,
+      "periapsis_distance_au": 0.9833220116525051,
+      "inclination_deg": 0.0006120232970871821,
+      "ascending_node_lon_deg": 123.365002671345,
+      "argument_perihelion_deg": 338.5240420205138,
+      "time_of_periapsis_jd": 2451546.4824169707,
+      "mean_motion_deg_per_day": 0.9848398561129829,
+      "mean_anomaly_deg": 359.0324766119141,
+      "true_anomaly_deg": 358.998485651143,
+      "semi_major_axis_au": 1.000520688714027,
+      "apoapsis_distance_au": 1.017719365775549,
+      "sidereal_period_days": 365.5416642263715
+    },
+    "moon": {
+      "epoch": "2000-Jan-01 00:00:00.0000",
+      "frame": "Ecliptic of J2000.0, heliocentric (geocentric for Moon)",
+      "units": {
+        "a": "AU",
+        "angles": "degrees",
+        "period": "days"
+      },
+      "eccentricity": 0.06138230553059994,
+      "periapsis_distance_au": 0.002400531519485854,
+      "inclination_deg": 5.240851060847142,
+      "ascending_node_lon_deg": 123.9292303105386,
+      "argument_perihelion_deg": 309.8177085902286,
+      "time_of_periapsis_jd": 2451534.0259907665,
+      "mean_motion_deg_per_day": 13.28751458421206,
+      "mean_anomaly_deg": 152.4610650276343,
+      "true_anomaly_deg": 155.5041370238814,
+      "semi_major_axis_au": 0.002557517862310142,
+      "apoapsis_distance_au": 0.00271450420513443,
+      "sidereal_period_days": 27.0931029063738
+    },
+    "mars": {
+      "epoch": "2000-Jan-01 00:00:00.0000",
+      "frame": "Ecliptic of J2000.0, heliocentric (geocentric for Moon)",
+      "units": {
+        "a": "AU",
+        "angles": "degrees",
+        "period": "days"
+      },
+      "eccentricity": 0.09331559915110843,
+      "periapsis_distance_au": 1.381496708552638,
+      "inclination_deg": 1.849876214939856,
+      "ascending_node_lon_deg": 49.56201532827923,
+      "argument_perihelion_deg": 286.5374017903962,
+      "time_of_periapsis_jd": 2451508.062977268,
+      "mean_motion_deg_per_day": 0.5240389623923146,
+      "mean_anomaly_deg": 19.61845854766959,
+      "true_anomaly_deg": 23.64603313747026,
+      "semi_major_axis_au": 1.523679802210338,
+      "apoapsis_distance_au": 1.665862895868038,
+      "sidereal_period_days": 686.9718204855365
+    },
+    "jupiter": {
+      "epoch": "2000-Jan-01 00:00:00.0000",
+      "frame": "Ecliptic of J2000.0, heliocentric (geocentric for Moon)",
+      "units": {
+        "a": "AU",
+        "angles": "degrees",
+        "period": "days"
+      },
+      "eccentricity": 0.04887836929456633,
+      "periapsis_distance_au": 4.95039168189046,
+      "inclination_deg": 1.304691993063943,
+      "ascending_node_lon_deg": 100.4855754276872,
+      "argument_perihelion_deg": 275.066999785265,
+      "time_of_periapsis_jd": 2451318.382241803,
+      "mean_motion_deg_per_day": 0.0830435692510661,
+      "mean_anomaly_deg": 18.8606692809576,
+      "true_anomaly_deg": 20.7817619482668,
+      "semi_major_axis_au": 5.204793500720642,
+      "apoapsis_distance_au": 5.459195319550823,
+      "sidereal_period_days": 4335.073784119393
+    },
+    "saturn": {
+      "epoch": "2000-Jan-01 00:00:00.0000",
+      "frame": "Ecliptic of J2000.0, heliocentric (geocentric for Moon)",
+      "units": {
+        "a": "AU",
+        "angles": "degrees",
+        "period": "days"
+      },
+      "eccentricity": 0.05567442698696572,
+      "periapsis_distance_au": 9.048877318535794,
+      "inclination_deg": 2.484143381343265,
+      "ascending_node_lon_deg": 113.7058815570842,
+      "argument_perihelion_deg": 335.8331260952918,
+      "time_of_periapsis_jd": 2452735.0449389857,
+      "mean_motion_deg_per_day": 0.03323201726961866,
+      "mean_anomaly_deg": 320.4690220446457,
+      "true_anomaly_deg": 316.1825602421466,
+      "semi_major_axis_au": 9.582370293821215,
+      "apoapsis_distance_au": 10.11586326910664,
+      "sidereal_period_days": 10832.92648409637
+    },
+    "uranus": {
+      "epoch": "2000-Jan-01 00:00:00.0000",
+      "frame": "Ecliptic of J2000.0, heliocentric (geocentric for Moon)",
+      "units": {
+        "a": "AU",
+        "angles": "degrees",
+        "period": "days"
+      },
+      "eccentricity": 0.0444005410397699,
+      "periapsis_distance_au": 18.37618776870327,
+      "inclination_deg": 0.7733680843041333,
+      "ascending_node_lon_deg": 74.10277681556636,
+      "argument_perihelion_deg": 96.4881846882632,
+      "time_of_periapsis_jd": 2439319.605067839,
+      "mean_motion_deg_per_day": 0.0116881093726288,
+      "mean_anomaly_deg": 142.8975971453696,
+      "true_anomaly_deg": 145.8352572759382,
+      "semi_major_axis_au": 19.23001064556698,
+      "apoapsis_distance_au": 20.08383352243069,
+      "sidereal_period_days": 30800.53313353205
+    },
+    "neptune": {
+      "epoch": "2000-Jan-01 00:00:00.0000",
+      "frame": "Ecliptic of J2000.0, heliocentric (geocentric for Moon)",
+      "units": {
+        "a": "AU",
+        "angles": "degrees",
+        "period": "days"
+      },
+      "eccentricity": 0.01126113210891215,
+      "periapsis_distance_au": 29.75477032669096,
+      "inclination_deg": 1.766348518944057,
+      "ascending_node_lon_deg": 131.8011838318915,
+      "argument_perihelion_deg": 267.3232160780388,
+      "time_of_periapsis_jd": 2467274.817017894,
+      "mean_motion_deg_per_day": 0.005970390865085185,
+      "mean_anomaly_deg": 266.0898293623384,
+      "true_anomaly_deg": 264.8037452164675,
+      "semi_major_axis_au": 30.09365899628872,
+      "apoapsis_distance_au": 30.43254766588648,
+      "sidereal_period_days": 60297.55976367949
+    }
+  }
+}

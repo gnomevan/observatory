@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (in case anyone adds tooling later)
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# Python (the fetch script)
+__pycache__/
+*.pyc
+.python-version
+.venv/
+venv/
+
+# Browser-side artifacts
+.observatory-*
